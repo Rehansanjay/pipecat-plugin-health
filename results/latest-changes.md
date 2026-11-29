@@ -1,4 +1,0 @@
-- **Deepdub** is new in the docs: ok
-- **Harny** is new in the docs: ok
-- **MeshLite** is new in the docs: ok
-- **Ormem** is new in the docs: ok
