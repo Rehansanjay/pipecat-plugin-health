@@ -22,8 +22,8 @@ automatically.
 
 ## Status
 
-- **pipecat-ai 1.17.0** (2026-11-29): 77 works, 1 partial, 6 broken, 5 needs older pipecat, 4 can't install, 1 needs a licensed SDK
-- **pipecat-ai main@199565549** (2026-11-29): 76 works, 1 partial, 6 broken, 6 needs older pipecat, 4 can't install, 1 needs a licensed SDK
+- **pipecat-ai 1.17.0** (2026-11-30): 77 works, 1 partial, 6 broken, 5 needs older pipecat, 4 can't install, 1 needs a licensed SDK
+- **pipecat-ai main@199565549** (2026-11-30): 76 works, 1 partial, 6 broken, 6 needs older pipecat, 4 can't install, 1 needs a licensed SDK
 
 | Plugin | Category | pipecat 1.17.0 | pipecat main@199565549 | Why |
 |---|---|---|---|---|
