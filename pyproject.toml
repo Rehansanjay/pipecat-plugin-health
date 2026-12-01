@@ -16,6 +16,7 @@ select = ["E", "F", "W", "I", "B", "UP"]
 "tests/*" = ["E501"]
 # The page templates are HTML inside f-strings; wrapping them would change the output.
 "health/site.py" = ["E501"]
+"health/lk_site.py" = ["E501"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

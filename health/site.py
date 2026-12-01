@@ -346,6 +346,7 @@ def render(latest: dict, main: dict | None, offline: bool = False, rs: list[dict
     return f"""{_head(title, description, SITE_URL + "/")}
 <body>
 <main>
+  <p class="muted"><a href="./">Pipecat integrations</a> &middot; <a href="livekit/">LiveKit Agents plugins</a></p>
   <h1>Pipecat integration status</h1>
   <p class="lede">Every night, each community integration listed in Pipecat's docs is installed with the latest Pipecat release and with the code that becomes the next release, then loaded and checked. Last run {_e(date)}, Pipecat {_e(version)}.</p>
 

@@ -61,7 +61,7 @@ def plugin_distributions(specs: list[str]) -> list[tuple[md.Distribution, bool]]
     return list(found.values())
 
 
-def installed_modules(dist: md.Distribution) -> tuple[list[str], list[str]]:
+def installed_modules(dist: md.Distribution, host: str = "pipecat") -> tuple[list[str], list[str]]:
     """(roots, submodules): the importable modules made from the files this distribution installed.
 
     Built from the file list rather than by walking packages, so a plugin that
@@ -87,8 +87,9 @@ def installed_modules(dist: md.Distribution) -> tuple[list[str], list[str]]:
         top = name.split(".")[0]
         # pipecat_bey/transport.py with no pipecat_bey/__init__.py is a namespace package
         # of the plugin's own: import pipecat_bey as the root, check transport as a submodule.
-        # pipecat's own namespace belongs to the host, so modules installed into it stay roots.
-        roots.add(name if top == "pipecat" else top)
+        # The host framework's namespace (pipecat, or livekit for livekit.plugins.*) belongs
+        # to the host, so modules installed into it stay roots.
+        roots.add(name if top == host else top)
     return sorted(roots), sorted(names - roots)
 
 
