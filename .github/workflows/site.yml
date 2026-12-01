@@ -5,7 +5,7 @@ name: site
 on:
   push:
     branches: [main]
-    paths: ["health/site.py", "static/**"]
+    paths: ["health/site.py", "health/lk_site.py", "static/**"]
   workflow_dispatch:
 
 permissions:
@@ -28,6 +28,10 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           STATUS_CONTACT_EMAIL: ${{ vars.STATUS_CONTACT_EMAIL }}
         run: python -m health.site
+      - name: Build LiveKit status page
+        env:
+          STATUS_CONTACT_EMAIL: ${{ vars.STATUS_CONTACT_EMAIL }}
+        run: if [ -f results/livekit-latest.json ]; then python -m health.lk_site; fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

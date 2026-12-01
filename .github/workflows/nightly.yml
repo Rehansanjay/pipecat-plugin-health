@@ -48,8 +48,41 @@ jobs:
           path: results/${{ matrix.target }}*
           if-no-files-found: error
 
+  livekit:
+    name: check (livekit)
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: astral-sh/setup-uv@v6
+
+      - name: Check every LiveKit Agents plugin published outside livekit/agents
+        # The list is rebuilt from PyPI each night; the token reads livekit/agents'
+        # own plugin folder so those are left out.
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -m health.lk_run --workers 8
+
+      - name: List the plugin PRs waiting on livekit/agents
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -m health.lk_prs
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results-livekit
+          path: results/livekit-*
+          if-no-files-found: error
+
   publish:
-    needs: check
+    needs: [check, livekit]
+    # A LiveKit failure must not stop the Pipecat page from publishing, and the reverse.
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -73,6 +106,11 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           STATUS_CONTACT_EMAIL: ${{ vars.STATUS_CONTACT_EMAIL }}
         run: python -m health.site
+
+      - name: Build LiveKit status page
+        env:
+          STATUS_CONTACT_EMAIL: ${{ vars.STATUS_CONTACT_EMAIL }}
+        run: if [ -f results/livekit-latest.json ]; then python -m health.lk_site; fi
 
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -101,6 +139,9 @@ jobs:
               body+=$'\n'"### pipecat ${target}"$'\n\n'"$(cat "$f")"$'\n'
             fi
           done
+          if [ -s results/livekit-latest-changes.md ]; then
+            body+=$'\n'"### livekit-agents"$'\n\n'"$(cat results/livekit-latest-changes.md)"$'\n'
+          fi
           if [ -n "$body" ]; then
             gh issue create --title "Plugin status changes $(date -u +%Y-%m-%d)" --body "$body"
           fi
