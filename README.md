@@ -23,9 +23,9 @@ automatically.
 ## Status
 
 - **pipecat-ai 1.17.0** (2026-12-01): 77 works, 1 partial, 6 broken, 5 needs older pipecat, 4 can't install, 1 needs a licensed SDK
-- **pipecat-ai main@1e9aed1bf** (2026-12-01): 76 works, 1 partial, 6 broken, 6 needs older pipecat, 4 can't install, 1 needs a licensed SDK
+- **pipecat-ai main@09c754e9f** (2026-12-01): 76 works, 1 partial, 6 broken, 6 needs older pipecat, 4 can't install, 1 needs a licensed SDK
 
-| Plugin | Category | pipecat 1.17.0 | pipecat main@1e9aed1bf | Why |
+| Plugin | Category | pipecat 1.17.0 | pipecat main@09c754e9f | Why |
 |---|---|---|---|---|
 | [AwaazAI](https://docs.pipecat.ai/api-reference/server/services/serializers/awaazai) | Serializers | ❌ broken | ❌ broken | import pipecat_awaazai: ImportError: cannot import name 'StartInterruptionFrame' from 'pipecat.frames.frames' |
 | [FIRE RED VAD](https://docs.pipecat.ai/api-reference/server/services/vad/fire-vad) | VAD | ❌ broken | ❌ broken | import pipecat_firered_vad: ModuleNotFoundError: FireRedVAD is not installed. |
