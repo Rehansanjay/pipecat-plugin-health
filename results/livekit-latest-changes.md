@@ -1,0 +1,2 @@
+- **meshagent-livekit**: uninstallable → pinned (Because meshagent-livekit>=0.59.0 depends on livekit==1.0.20 and livekit-agents==1.9.0 depends on livekit==1.2.1, we can conclude that livekit-agents==1.9.0 and meshagent-livekit>=0.59.0 are incompatible.)
+- **livekit-plugins-facemode**: uninstallable → ok
