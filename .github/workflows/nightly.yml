@@ -57,7 +57,8 @@ jobs:
 
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          # 3.13: some plugins (facemode, meshagent) require it, and livekit-agents supports it.
+          python-version: "3.13"
 
       - uses: astral-sh/setup-uv@v6
 

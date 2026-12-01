@@ -24,12 +24,15 @@ GRAPHQL = "https://api.github.com/graphql"
 NEW_PLUGIN = re.compile(r"^livekit-plugins/([^/]+)/pyproject\.toml$")
 TEAM = {"MEMBER", "OWNER", "COLLABORATOR"}
 
+# The repository's own PR list, not `search`: the Actions token is a GitHub App
+# installation token, and search with one only covers the installation's own
+# repositories, so the same query that finds 85 PRs locally found 0 in the nightly.
 QUERY = """
 query($cursor: String) {
-  search(query: "repo:livekit/agents is:pr is:open", type: ISSUE, first: 40, after: $cursor) {
-    pageInfo { hasNextPage endCursor }
-    nodes {
-      ... on PullRequest {
+  search: repository(owner: "livekit", name: "agents") {
+    pullRequests(states: OPEN, first: 40, after: $cursor, orderBy: {field: CREATED_AT, direction: ASC}) {
+      pageInfo { hasNextPage endCursor }
+      nodes {
         number title url createdAt isDraft mergeable
         author { login }
         reviews(first: 100) { nodes { author { login __typename } authorAssociation } }
@@ -100,7 +103,7 @@ def fetch(today: dt.date | None = None) -> list[dict]:
     today = today or dt.datetime.now(dt.timezone.utc).date()
     out, cursor = [], None
     while True:
-        page = _graphql(QUERY, {"cursor": cursor})["search"]
+        page = _graphql(QUERY, {"cursor": cursor})["search"]["pullRequests"]
         for pr in page["nodes"]:
             if pr and (row := summarise(pr, today)):
                 out.append(row)
