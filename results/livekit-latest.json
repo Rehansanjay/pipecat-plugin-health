@@ -1,0 +1,4336 @@
+{
+  "target": "latest",
+  "livekit_agents": "1.9.0",
+  "checked_at": "2026-12-01T09:47:33Z",
+  "python": "3.12.16",
+  "seconds": 164,
+  "plugins": [
+    {
+      "name": "fireworks-livekit",
+      "version": "1.1.17",
+      "summary": "Fireworks AI Livekit Plugin",
+      "requirement": "livekit-agents>=1.1.3",
+      "released": "2026-02-27",
+      "links": {},
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "fireworks-livekit==1.1.17",
+        "packages": [
+          "fireworks_livekit"
+        ],
+        "top_level_errors": [
+          {
+            "module": "fireworks_livekit",
+            "type": "ModuleNotFoundError",
+            "message": "No module named 'dotenv'"
+          }
+        ],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "broken",
+      "reason": "import fireworks_livekit: ModuleNotFoundError: No module named 'dotenv'",
+      "seconds": 9.8
+    },
+    {
+      "name": "fireworks-livekit-voice-agent",
+      "version": "0.1.5",
+      "summary": "Fireworks AI Livekit Voice Agent Plugin",
+      "requirement": "livekit-agents>=1.1.3",
+      "released": "2025-07-23",
+      "links": {},
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "fireworks-livekit-voice-agent==0.1.5",
+        "packages": [
+          "fireworks_livekit_voice_agent"
+        ],
+        "top_level_errors": [
+          {
+            "module": "fireworks_livekit_voice_agent",
+            "type": "ModuleNotFoundError",
+            "message": "No module named 'dotenv'"
+          }
+        ],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "broken",
+      "reason": "import fireworks_livekit_voice_agent: ModuleNotFoundError: No module named 'dotenv'",
+      "seconds": 10.8
+    },
+    {
+      "name": "livekit-plugins-alicloud",
+      "version": "1.6.2",
+      "summary": "Aliyun implementation for LiveKit Agents",
+      "requirement": "livekit-agents[openai]>=1.6.2",
+      "released": "2026-06-22",
+      "links": {},
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-alicloud==1.6.2",
+        "packages": [
+          "livekit.plugins.aliyun"
+        ],
+        "top_level_errors": [
+          {
+            "module": "livekit.plugins.aliyun",
+            "type": "ModuleNotFoundError",
+            "message": "No module named 'httpx'"
+          }
+        ],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "broken",
+      "reason": "import livekit.plugins.aliyun: ModuleNotFoundError: No module named 'httpx'",
+      "seconds": 6.8
+    },
+    {
+      "name": "livekit-plugins-dify",
+      "version": "0.3.0",
+      "summary": "Dify plugin for LiveKit Agents",
+      "requirement": "livekit-agents>=0.8.0.dev0",
+      "released": "2024-10-29",
+      "links": {
+        "Documentation": "https://docs.livekit.io",
+        "Homepage": "https://github.com/livekit/agents",
+        "Source": "https://github.com/livekit/agents",
+        "Website": "https://livekit.io/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-dify==0.3.0",
+        "packages": [
+          "livekit.plugins.dify"
+        ],
+        "top_level_errors": [
+          {
+            "module": "livekit.plugins.dify",
+            "type": "ModuleNotFoundError",
+            "message": "No module named 'httpx'"
+          }
+        ],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "broken",
+      "reason": "import livekit.plugins.dify: ModuleNotFoundError: No module named 'httpx'",
+      "seconds": 8.9
+    },
+    {
+      "name": "livekit-plugins-directai",
+      "version": "0.2.0",
+      "summary": "Agent Framework plugin for accessing vision models from DirectAI",
+      "requirement": "livekit-agents >=0.3.0",
+      "released": "2024-02-20",
+      "links": {
+        "Documentation": "https://docs.livekit.io",
+        "Homepage": "https://github.com/livekit/agents",
+        "Source": "https://github.com/livekit/agents",
+        "Website": "https://livekit.io/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-directai==0.2.0",
+        "packages": [
+          "livekit.plugins.directai"
+        ],
+        "top_level_errors": [
+          {
+            "module": "livekit.plugins.directai",
+            "type": "TypeError",
+            "message": "Plugin.__init__() missing 1 required positional argument: 'package'"
+          }
+        ],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "broken",
+      "reason": "import livekit.plugins.directai: TypeError: Plugin.__init__() missing 1 required positional argument: 'package'",
+      "seconds": 6.8
+    },
+    {
+      "name": "livekit-plugins-floe-v1",
+      "version": "1.6.10",
+      "summary": "Floe metered-inference + budget-guard plugin for LiveKit Agents",
+      "requirement": "livekit-agents[openai]>=1.6.10",
+      "released": "2026-08-25",
+      "links": {
+        "Documentation": "https://floe-labs.gitbook.io/docs",
+        "Homepage": "https://floelabs.xyz",
+        "Source": "https://github.com/Floe-Labs/livekit-plugins-floe"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-floe-v1==1.6.10",
+        "packages": [
+          "livekit.plugins.floe"
+        ],
+        "top_level_errors": [
+          {
+            "module": "livekit.plugins.floe",
+            "type": "ModuleNotFoundError",
+            "message": "No module named 'httpx'"
+          }
+        ],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "broken",
+      "reason": "import livekit.plugins.floe: ModuleNotFoundError: No module named 'httpx'",
+      "seconds": 9.7
+    },
+    {
+      "name": "livekit-plugins-lehui",
+      "version": "0.0.5",
+      "summary": "Provider integrations for LiveKit Agents maintained by Lehui",
+      "requirement": "livekit-agents[openai]>=1.6.2",
+      "released": "2026-11-08",
+      "links": {},
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-lehui==0.0.5",
+        "packages": [
+          "livekit.plugins.aliyun",
+          "livekit.plugins.breezeblue"
+        ],
+        "top_level_errors": [
+          {
+            "module": "livekit.plugins.aliyun",
+            "type": "ModuleNotFoundError",
+            "message": "No module named 'httpx'"
+          }
+        ],
+        "submodule_errors": [],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.breezeblue.tts.TTS",
+          "livekit.plugins.breezeblue.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "broken",
+      "reason": "import livekit.plugins.aliyun: ModuleNotFoundError: No module named 'httpx'",
+      "seconds": 8.4
+    },
+    {
+      "name": "livekit-plugins-nextevi",
+      "version": "0.1.0",
+      "summary": "LiveKit Agents plugin for NextEVI voice AI platform with real-time speech-to-speech capabilities",
+      "requirement": "livekit-agents[codecs,images]>=1.2.8",
+      "released": "2025-09-13",
+      "links": {
+        "Documentation": "https://docs.nextevi.com",
+        "Issues": "https://github.com/nextevi/livekit-nextevi/issues",
+        "Source": "https://github.com/nextevi/livekit-nextevi",
+        "Website": "https://nextevi.com"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-nextevi==0.1.0",
+        "packages": [
+          "livekit_nextevi"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "Realtime",
+          "STT"
+        ],
+        "classes": [
+          "livekit_nextevi.nextevi_stt.NextEVISTT",
+          "livekit_nextevi.nextevi_stt.NextEVISTTStream",
+          "livekit_nextevi.realtime.nextevi_realtime_model.NextEVIRealtimeModel"
+        ],
+        "abstract_classes": [
+          {
+            "class": "livekit_nextevi.nextevi_stt.NextEVISTTStream",
+            "missing": [
+              "_run"
+            ]
+          }
+        ]
+      },
+      "kinds": [
+        "Realtime",
+        "STT"
+      ],
+      "status": "broken",
+      "reason": "livekit_nextevi.nextevi_stt.NextEVISTTStream cannot be created, missing: _run",
+      "seconds": 8.3
+    },
+    {
+      "name": "livekit-plugins-volcenginee",
+      "version": "1.8.3",
+      "summary": "LiveKit Agent Plugins for Volcengine",
+      "requirement": "livekit-agents>=1.8.2",
+      "released": "2026-09-23",
+      "links": {},
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-volcenginee==1.8.3",
+        "packages": [
+          "livekit.plugins.volcengine"
+        ],
+        "top_level_errors": [
+          {
+            "module": "livekit.plugins.volcengine",
+            "type": "ModuleNotFoundError",
+            "message": "No module named 'httpx'"
+          }
+        ],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "broken",
+      "reason": "import livekit.plugins.volcengine: ModuleNotFoundError: No module named 'httpx'",
+      "seconds": 8.7
+    },
+    {
+      "name": "livekit-ai-note-taker",
+      "version": "0.1.8",
+      "summary": "AI note taker for LiveKit that listens to meeting audio, transcribes with Deepgram,AWS and streams concise summaries via Groq/OpenRouter(ollama)/OpenAI.",
+      "requirement": "livekit-agents==1.3.2",
+      "released": "2025-12-06",
+      "links": {
+        "Homepage": "https://github.com/abiola814/Livekit-AI-note-taker",
+        "Issues": "https://github.com/abiola814/Livekit-AI-note-taker/issues"
+      },
+      "status": "pinned",
+      "reason": "Because livekit-ai-note-taker>=0.1.8 depends on opentelemetry-sdk>=1.34.1,<1.39 and livekit-agents==1.9.0 depends on opentelemetry-sdk>=1.45,<1.46, we can conclude that livekit-agents==1.9.0 and livekit-ai-note-taker>=0.1.8 are incompatible.",
+      "pin": "unknown",
+      "pin_reason": "would not install even with the livekit-agents pin lifted",
+      "seconds": 0.6
+    },
+    {
+      "name": "livekit-plugins-aliyun",
+      "version": "1.8.13",
+      "summary": "LiveKit Agent Plugins for Alibaba Cloud",
+      "requirement": "livekit-agents<1.9,>=1.8.13",
+      "released": "2026-11-20",
+      "links": {},
+      "status": "pinned",
+      "reason": "requires livekit-agents>=1.8.13,<1.9",
+      "pin": "compatible",
+      "pin_reason": "imports and creates its classes; only the version range blocks it",
+      "seconds": 9.7
+    },
+    {
+      "name": "livekit-plugins-baidu",
+      "version": "1.3.0",
+      "summary": "LiveKit Agent Plugins for Xunfei",
+      "requirement": "livekit-agents==1.2.9",
+      "released": "2025-12-30",
+      "links": {},
+      "status": "pinned",
+      "reason": "requires livekit-agents==1.2.9",
+      "pin": "compatible",
+      "pin_reason": "imports and creates its classes; only the version range blocks it",
+      "seconds": 9.1
+    },
+    {
+      "name": "livekit-plugins-chinese",
+      "version": "0.1.0",
+      "summary": "",
+      "requirement": "livekit-agents==1.1.2",
+      "released": "2025-06-21",
+      "links": {},
+      "status": "pinned",
+      "reason": "requires livekit-agents==1.1.2",
+      "pin": "unknown",
+      "pin_reason": "could not tell: import publish: ModuleNotFoundError: No module named 'dotenv'",
+      "seconds": 7.7
+    },
+    {
+      "name": "livekit-plugins-difyai",
+      "version": "1.8.13",
+      "summary": "LiveKit Agent Plugins for Dify",
+      "requirement": "livekit-agents<1.9,>=1.8.13",
+      "released": "2026-11-20",
+      "links": {},
+      "status": "pinned",
+      "reason": "requires livekit-agents>=1.8.13,<1.9",
+      "pin": "compatible",
+      "pin_reason": "imports and creates its classes; only the version range blocks it",
+      "seconds": 8.4
+    },
+    {
+      "name": "livekit-plugins-flashtts",
+      "version": "1.8.13",
+      "summary": "LiveKit Agent Plugins for FlashTTS",
+      "requirement": "livekit-agents<1.9,>=1.8.13",
+      "released": "2026-11-20",
+      "links": {},
+      "status": "pinned",
+      "reason": "requires livekit-agents>=1.8.13,<1.9",
+      "pin": "compatible",
+      "pin_reason": "imports and creates its classes; only the version range blocks it",
+      "seconds": 11.7
+    },
+    {
+      "name": "livekit-plugins-llama-index",
+      "version": "0.2.4",
+      "summary": "Llama Index plugin for LiveKit Agents",
+      "requirement": "livekit-agents<1.0.0,>=0.12.20",
+      "released": "2025-05-19",
+      "links": {
+        "Documentation": "https://docs.livekit.io",
+        "Homepage": "https://github.com/livekit/agents",
+        "Source": "https://github.com/livekit/agents",
+        "Website": "https://livekit.io/"
+      },
+      "status": "pinned",
+      "reason": "requires livekit-agents>=0.12.20,<1.0.0",
+      "pin": "unknown",
+      "pin_reason": "could not tell: import livekit.plugins.llama_index: ModuleNotFoundError: No module named 'llama_index'",
+      "seconds": 6.6
+    },
+    {
+      "name": "livekit-plugins-satham",
+      "version": "0.1.10",
+      "summary": "satham realtime speech-to-speech and kural-1 text to speech for LiveKit Agents",
+      "requirement": "livekit-agents~=1.8.12",
+      "released": "2026-12-01",
+      "links": {
+        "Homepage": "https://satham.ai"
+      },
+      "status": "pinned",
+      "reason": "requires livekit-agents>=1.8.12,<1.9.dev0",
+      "pin": "compatible",
+      "pin_reason": "imports and creates its classes; only the version range blocks it",
+      "seconds": 8.2
+    },
+    {
+      "name": "livekit-plugins-stepfun",
+      "version": "1.8.13",
+      "summary": "LiveKit Agent Plugins for Stepfun",
+      "requirement": "livekit-agents<1.9,>=1.8.13",
+      "released": "2026-11-20",
+      "links": {},
+      "status": "pinned",
+      "reason": "requires livekit-agents>=1.8.13,<1.9",
+      "pin": "compatible",
+      "pin_reason": "imports and creates its classes; only the version range blocks it",
+      "seconds": 10.4
+    },
+    {
+      "name": "livekit-plugins-tencent",
+      "version": "1.3.0",
+      "summary": "LiveKit Agent Plugins for Tencent",
+      "requirement": "livekit-agents==1.2.9",
+      "released": "2025-12-30",
+      "links": {},
+      "status": "pinned",
+      "reason": "requires livekit-agents==1.2.9",
+      "pin": "compatible",
+      "pin_reason": "imports and creates its classes; only the version range blocks it",
+      "seconds": 8.6
+    },
+    {
+      "name": "livekit-plugins-tenms",
+      "version": "0.1.1",
+      "summary": "Tenms (Focus noise/echo/speaker isolation, Turn end-of-turn + interruption classification, Pulse quality) for LiveKit Agents",
+      "requirement": "livekit-agents<1.9,>=1.8",
+      "released": "2026-11-08",
+      "links": {
+        "Documentation": "https://tenms.cloud/docs",
+        "Homepage": "https://tenms.cloud"
+      },
+      "status": "pinned",
+      "reason": "requires livekit-agents>=1.8,<1.9",
+      "pin": "compatible",
+      "pin_reason": "imports and creates its classes; only the version range blocks it",
+      "seconds": 8.8
+    },
+    {
+      "name": "livekit-plugins-voicemem",
+      "version": "0.2.2",
+      "summary": "Long-term memory for LiveKit voice agents, backed by PostgreSQL and pgvector.",
+      "requirement": "livekit-agents<1.8,>=1.6.0",
+      "released": "2026-09-01",
+      "links": {
+        "Changelog": "https://github.com/mahimailabs/livekit-plugins-voicemem/blob/main/CHANGELOG.md",
+        "Homepage": "https://github.com/mahimailabs/livekit-plugins-voicemem",
+        "Issues": "https://github.com/mahimailabs/livekit-plugins-voicemem/issues",
+        "Source": "https://github.com/mahimailabs/livekit-plugins-voicemem"
+      },
+      "status": "pinned",
+      "reason": "requires livekit-agents>=1.6.0,<1.8",
+      "pin": "compatible",
+      "pin_reason": "imports and creates its classes; only the version range blocks it",
+      "seconds": 10.1
+    },
+    {
+      "name": "livekit-plugins-volcengine",
+      "version": "1.8.13",
+      "summary": "LiveKit Agent Plugins for Volcengine",
+      "requirement": "livekit-agents<1.9,>=1.8.13",
+      "released": "2026-11-20",
+      "links": {},
+      "status": "pinned",
+      "reason": "requires livekit-agents>=1.8.13,<1.9",
+      "pin": "compatible",
+      "pin_reason": "imports and creates its classes; only the version range blocks it",
+      "seconds": 8.4
+    },
+    {
+      "name": "livekit-plugins-wuba",
+      "version": "1.3.0",
+      "summary": "LiveKit Agents Plugin for 58-LBG voice server",
+      "requirement": "livekit-agents==1.2.9",
+      "released": "2025-12-30",
+      "links": {},
+      "status": "pinned",
+      "reason": "requires livekit-agents==1.2.9",
+      "pin": "compatible",
+      "pin_reason": "imports and creates its classes; only the version range blocks it",
+      "seconds": 8.0
+    },
+    {
+      "name": "livekit-plugins-xunfei",
+      "version": "1.3.0",
+      "summary": "LiveKit Agent Plugins for Xunfei",
+      "requirement": "livekit-agents==1.2.9",
+      "released": "2025-12-30",
+      "links": {},
+      "status": "pinned",
+      "reason": "requires livekit-agents==1.2.9",
+      "pin": "compatible",
+      "pin_reason": "imports and creates its classes; only the version range blocks it",
+      "seconds": 7.0
+    },
+    {
+      "name": "livekit-plugins-zhipu",
+      "version": "1.3.0",
+      "summary": "LiveKit Agent Plugins for Zhipu",
+      "requirement": "livekit-agents==1.2.9",
+      "released": "2025-12-30",
+      "links": {},
+      "status": "pinned",
+      "reason": "requires livekit-agents==1.2.9",
+      "pin": "unknown",
+      "pin_reason": "could not tell: import livekit.plugins.zhipu: ModuleNotFoundError: No module named 'httpx'",
+      "seconds": 8.1
+    },
+    {
+      "name": "livekit_openai_agents",
+      "version": "0.2.5",
+      "summary": "An adapter to integrate OpenAI Agents as LLM providers for LiveKit.",
+      "requirement": "livekit-agents==1.1.3",
+      "released": "2025-06-24",
+      "links": {
+        "Bug Tracker": "https://github.com/anilaltuner/livekit-openai-agents",
+        "Homepage": "https://github.com/anilaltuner/livekit-openai-agents"
+      },
+      "status": "pinned",
+      "reason": "requires livekit-agents==1.1.3",
+      "pin": "compatible",
+      "pin_reason": "imports and creates its classes; only the version range blocks it",
+      "seconds": 11.8
+    },
+    {
+      "name": "tw-livekit",
+      "version": "0.2.2",
+      "summary": "TeenageWorks streaming TTS for LiveKit Agents",
+      "requirement": "livekit-agents==1.8.1",
+      "released": "2026-11-28",
+      "links": {},
+      "status": "pinned",
+      "reason": "requires livekit-agents==1.8.1",
+      "pin": "compatible",
+      "pin_reason": "imports and creates its classes; only the version range blocks it",
+      "seconds": 7.2
+    },
+    {
+      "name": "livekit-lkscaler",
+      "version": "0.1.0",
+      "summary": "LiveKit Agent SDK integration for LKScaler",
+      "requirement": "livekit-agents>=1.6.2",
+      "released": "2026-06-20",
+      "links": {
+        "Homepage": "https://github.com/jmedina/lkscaler",
+        "Issues": "https://github.com/jmedina/lkscaler/issues",
+        "Repository": "https://github.com/jmedina/lkscaler"
+      },
+      "status": "uninstallable",
+      "reason": "Because lkscaler-core was not found in the package registry and all versions of livekit-lkscaler depend on lkscaler-core>=0.1.0, we can conclude that all versions of livekit-lkscaler cannot be used.",
+      "seconds": 0.5
+    },
+    {
+      "name": "livekit-plugins-facemode",
+      "version": "0.3.2",
+      "summary": "FaceMode avatar integration for LiveKit Agents",
+      "requirement": "livekit-agents<2,>=1.7",
+      "released": "2026-11-30",
+      "links": {
+        "Homepage": "https://facemode.io",
+        "Repository": "https://github.com/facemode-by-infinitylevel/facemode-integrations"
+      },
+      "status": "uninstallable",
+      "reason": "Because the current Python version (3.12.16) does not satisfy Python>=3.13 and livekit-plugins-facemode==0.3.2 depends on Python>=3.13, we can conclude that livekit-plugins-facemode==0.3.2 cannot be used.",
+      "seconds": 0.4
+    },
+    {
+      "name": "livekit-plugins-realtimestt",
+      "version": "0.1.1",
+      "summary": "RealtimeSTT plugin for LiveKit",
+      "requirement": "livekit-agents>=1.0.14",
+      "released": "2025-04-25",
+      "links": {},
+      "status": "uninstallable",
+      "reason": "`pyaudio` (v0.2.14) was included because `livekit-plugins-realtimestt` (v0.1.1) depends on `realtimestt` (v1.2.0) which depends on `pyaudio`",
+      "seconds": 2.5
+    },
+    {
+      "name": "meshagent-livekit",
+      "version": "0.59.0",
+      "summary": "Livekit support for Meshagent",
+      "requirement": "livekit-agents~=1.3",
+      "released": "2026-12-01",
+      "links": {
+        "Documentation": "https://docs.meshagent.com",
+        "Source": "https://www.meshagent.com",
+        "Website": "https://www.meshagent.com"
+      },
+      "status": "uninstallable",
+      "reason": "Because the current Python version (3.12.16) does not satisfy Python>=3.13 and meshagent-livekit==0.59.0 depends on Python>=3.13, we can conclude that meshagent-livekit==0.59.0 cannot be used.",
+      "seconds": 0.4
+    },
+    {
+      "name": "ai-coustics-livekit-extras",
+      "version": "0.26.0",
+      "summary": "ai-coustics voice activity detection and audio analysis for LiveKit Agents",
+      "requirement": "livekit-agents<2,>=1.4.2",
+      "released": "2026-11-06",
+      "links": {},
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "ai-coustics-livekit-extras==0.26.0",
+        "packages": [
+          "ai_coustics"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "VAD"
+        ],
+        "classes": [
+          "ai_coustics.livekit.vad.VAD",
+          "ai_coustics.livekit.vad.VADStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "VAD"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 10.6
+    },
+    {
+      "name": "ai-coustics-livekit-plugin",
+      "version": "0.3.0",
+      "summary": "Deprecated: use ai-coustics-livekit-extras. ai-coustics noise cancellation for LiveKit Agents",
+      "requirement": "livekit-agents<2,>=1.4.2",
+      "released": "2026-10-10",
+      "links": {},
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "ai-coustics-livekit-plugin==0.3.0",
+        "packages": [
+          "livekit.plugins.ai_coustics"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "VAD"
+        ],
+        "classes": [
+          "livekit.plugins.ai_coustics.vad.VAD",
+          "livekit.plugins.ai_coustics.vad.VADStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "VAD"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 10.6
+    },
+    {
+      "name": "alexein-livekit",
+      "version": "0.3.0",
+      "summary": "Long-term memory for LiveKit voice agents, from Alexein: recalled before each reply, every turn saved.",
+      "requirement": "livekit-agents<2,>=1.5.1",
+      "released": "2026-11-04",
+      "links": {
+        "Changelog": "https://github.com/Alexein-AI/sdk/blob/main/integrations/livekit/CHANGELOG.md",
+        "Documentation": "https://docs.alexein.ai/integrations/livekit",
+        "Homepage": "https://alexein.ai",
+        "Repository": "https://github.com/Alexein-AI/sdk"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "alexein-livekit==0.3.0",
+        "packages": [
+          "alexein_livekit"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 10.4
+    },
+    {
+      "name": "callva-livekit",
+      "version": "0.1.74",
+      "summary": "Drop-in call webhooks and per-call configuration for any LiveKit agent.",
+      "requirement": "livekit-agents>=1.5.7",
+      "released": "2026-11-04",
+      "links": {
+        "Homepage": "https://github.com/callva-io/callva-livekit",
+        "Source": "https://github.com/callva-io/callva-livekit"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "callva-livekit==0.1.74",
+        "packages": [
+          "callva"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 9.4
+    },
+    {
+      "name": "dataspike-livekit-plugins",
+      "version": "1.2.17",
+      "summary": "Dataspike deepfake detection plugin for LiveKit Agents",
+      "requirement": "livekit-agents>=1.2.15",
+      "released": "2025-12-14",
+      "links": {
+        "Documentation": "https://docs.dataspike.io",
+        "Source": "https://github.com/dataspike-io/agents",
+        "Website": "https://dataspike.io/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "dataspike-livekit-plugins==1.2.17",
+        "packages": [
+          "livekit.plugins.dataspike"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 11.0
+    },
+    {
+      "name": "deepslate-livekit",
+      "version": "0.1.24",
+      "summary": "LiveKit plugin for deepslate.eu",
+      "requirement": "livekit-agents>=1.7.1",
+      "released": "2026-11-26",
+      "links": {
+        "Documentation": "https://docs.deepslate.eu/",
+        "Source": "https://github.com/deepslate-labs/deepslate-sdks",
+        "Website": "https://deepslate.eu/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "deepslate-livekit==0.1.24",
+        "packages": [
+          "deepslate"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "Realtime"
+        ],
+        "classes": [
+          "deepslate.livekit.realtime._model.RealtimeModel",
+          "deepslate.livekit.realtime._model.DeepslateRealtimeSession"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "Realtime"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 9.6
+    },
+    {
+      "name": "hindsight-livekit",
+      "version": "0.2.0",
+      "summary": "LiveKit Agents integration for Hindsight - persistent memory for voice AI agents",
+      "requirement": "livekit-agents<2.0,>=1.2",
+      "released": "2026-11-06",
+      "links": {
+        "Hindsight": "https://github.com/vectorize-io/hindsight",
+        "Homepage": "https://github.com/namandidthis/hindsight-livekit",
+        "Issues": "https://github.com/namandidthis/hindsight-livekit/issues",
+        "Repository": "https://github.com/namandidthis/hindsight-livekit"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "hindsight-livekit==0.2.0",
+        "packages": [
+          "hindsight_livekit"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 11.4
+    },
+    {
+      "name": "laidline-livekit",
+      "version": "1.2.1",
+      "summary": "LiveKit Agents `tts_node` wrapper: marks audio frames with streaming AudioSeal; one evidence entry per call.",
+      "requirement": "livekit-agents<2,>=1.8",
+      "released": "2026-11-28",
+      "links": {
+        "Changelog": "https://laidline.com/docs/changelog",
+        "Documentation": "https://laidline.com/docs/quickstart",
+        "Homepage": "https://laidline.com"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "laidline-livekit==1.2.1",
+        "packages": [
+          "laidline_livekit"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 16.0
+    },
+    {
+      "name": "lampgo-livekit-agent-sdk",
+      "version": "0.3.0",
+      "summary": "Business-facing Lampgo LiveKit Agent SDK.",
+      "requirement": "livekit-agents[codecs]<2,>=1.5.5",
+      "released": "2026-06-04",
+      "links": {},
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "lampgo-livekit-agent-sdk==0.3.0",
+        "packages": [
+          "lampgo_livekit_agent",
+          "livekit.plugins.volcengine"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "STT",
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.volcengine.stt.STT",
+          "livekit.plugins.volcengine.stt.SpeechStream",
+          "livekit.plugins.volcengine.tts.TTS",
+          "livekit.plugins.volcengine.tts.ChunkedStream",
+          "livekit.plugins.volcengine.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "STT",
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 9.6
+    },
+    {
+      "name": "livekit-agents-adapter",
+      "version": "0.1.1",
+      "summary": "Bridge external AI agent frameworks (LangChain, LangGraph, Strands, ADK, custom) to the LiveKit Agent runtime.",
+      "requirement": "livekit-agents>=1.4",
+      "released": "2026-04-04",
+      "links": {
+        "Changelog": "https://github.com/guttume/livekit_agents_adapter/blob/main/CHANGELOG.md",
+        "Homepage": "https://github.com/guttume/livekit_agents_adapter",
+        "Issues": "https://github.com/guttume/livekit_agents_adapter/issues",
+        "Repository": "https://github.com/guttume/livekit_agents_adapter"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-agents-adapter==0.1.1",
+        "packages": [
+          "livekit_agents_adapter"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "LLM"
+        ],
+        "classes": [
+          "livekit_agents_adapter.base._AdapterLLM"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "LLM"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 9.4
+    },
+    {
+      "name": "livekit-agents-datacircle",
+      "version": "0.1.0",
+      "summary": "LiveKit Agents function tools for the Datacircle API: find the best GTM APIs",
+      "requirement": "livekit-agents>=1.0.15",
+      "released": "2026-11-23",
+      "links": {
+        "Documentation": "https://api.datacircle.dev/v1/openapi.json",
+        "Homepage": "https://datacircle.dev",
+        "Repository": "https://github.com/waynehamadi/livekit-agents-datacircle"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-agents-datacircle==0.1.0",
+        "packages": [
+          "livekit_agents_datacircle"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 6.4
+    },
+    {
+      "name": "livekit-ai-switchboard",
+      "version": "0.0.1",
+      "summary": "Intelligent LLM routing for LiveKit voice agents",
+      "requirement": "livekit-agents>=1.0",
+      "released": "2026-03-17",
+      "links": {
+        "Homepage": "https://github.com/vantxlab/livekit-ai-switchboard",
+        "Issues": "https://github.com/vantxlab/livekit-ai-switchboard/issues",
+        "Repository": "https://github.com/vantxlab/livekit-ai-switchboard"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-ai-switchboard==0.0.1",
+        "packages": [
+          "ai_switchboard"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "LLM"
+        ],
+        "classes": [
+          "ai_switchboard.switchboard.Switchboard"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "LLM"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 9.5
+    },
+    {
+      "name": "livekit-akapulu",
+      "version": "0.1.9",
+      "summary": "LiveKit Agents avatar session that sends assistant audio to an Akapulu Labs avatar.",
+      "requirement": "livekit-agents~=1.8",
+      "released": "2026-11-29",
+      "links": {
+        "Documentation": "https://docs.akapulu.com",
+        "Homepage": "https://akapulu.com",
+        "Repository": "https://github.com/Akapulu/livekit-akapulu"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-akapulu==0.1.9",
+        "packages": [
+          "livekit_akapulu"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.8
+    },
+    {
+      "name": "livekit-blynt",
+      "version": "0.2.0",
+      "summary": "Blynt STT plugin for LiveKit Agents - Real-time speech recognition with Blynt API",
+      "requirement": "livekit-agents>=1.2",
+      "released": "2026-08-28",
+      "links": {},
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-blynt==0.2.0",
+        "packages": [
+          "livekit_blynt"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "STT"
+        ],
+        "classes": [
+          "livekit_blynt.stt.BlyntSTT",
+          "livekit_blynt.stt.SpeechStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "STT"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 9.2
+    },
+    {
+      "name": "livekit-browser",
+      "version": "0.1.4",
+      "summary": "Chromium Embedded Framework (CEF) bindings for LiveKit",
+      "requirement": "livekit-agents>=1.0.0",
+      "released": "2026-02-17",
+      "links": {
+        "Documentation": "https://docs.livekit.io",
+        "Source": "https://github.com/livekit/cloud-browser",
+        "Website": "https://livekit.io/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-browser==0.1.4",
+        "packages": [
+          "livekit.browser"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.8
+    },
+    {
+      "name": "livekit-evals",
+      "version": "0.4.0",
+      "summary": "Track and evaluate LiveKit agent sessions with automatic metrics, transcripts, and usage analytics",
+      "requirement": "livekit-agents>=1.6.7",
+      "released": "2026-10-31",
+      "links": {
+        "Documentation": "https://github.com/superbryndev/livekit-evals#readme",
+        "Homepage": "https://github.com/superbryndev/livekit-evals",
+        "Issues": "https://github.com/superbryndev/livekit-evals/issues",
+        "Repository": "https://github.com/superbryndev/livekit-evals"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-evals==0.4.0",
+        "packages": [
+          "livekit_evals"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.4
+    },
+    {
+      "name": "livekit-flows",
+      "version": "0.1.0",
+      "summary": "A library for building declarative agent flows with LiveKit.",
+      "requirement": "livekit-agents>=1.2.14",
+      "released": "2025-10-26",
+      "links": {
+        "Homepage": "https://github.com/mateuszkulpa/livekit-flows",
+        "Repository": "https://github.com/mateuszkulpa/livekit-flows"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-flows==0.1.0",
+        "packages": [
+          "livekit_flows"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 9.1
+    },
+    {
+      "name": "livekit-gmicloud",
+      "version": "0.1.2",
+      "summary": "A community LiveKit Agents TTS plugin for GMI Cloud",
+      "requirement": "livekit-agents[codecs]>=1.8.12",
+      "released": "2026-11-17",
+      "links": {},
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-gmicloud==0.1.2",
+        "packages": [
+          "livekit_gmicloud"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit_gmicloud.tts.TTS",
+          "livekit_gmicloud.tts.ChunkedStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.7
+    },
+    {
+      "name": "livekit-memorysync",
+      "version": "1.1.1",
+      "summary": "MemorySync for LiveKit Agents: voice agents that remember callers \u2014 budgeted recall injection (never a stalled reply), fact capture from the caller's turns with idempotency seeds, and background prefe",
+      "requirement": "livekit-agents<2,>=1.0.0",
+      "released": "2026-10-01",
+      "links": {
+        "Documentation": "https://docs.memorysync.io/guides/livekit",
+        "Homepage": "https://docs.memorysync.io/guides/livekit",
+        "Repository": "https://github.com/memorysyncio/memorysync-plugins"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-memorysync==1.1.1",
+        "packages": [
+          "livekit_memorysync"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.7
+    },
+    {
+      "name": "livekit-murf",
+      "version": "0.2.1",
+      "summary": "LiveKit Agents Plugin for Murf (TTS, STT; optional BVC via [bvc])",
+      "requirement": "livekit-agents>=1.5.2",
+      "released": "2026-11-18",
+      "links": {
+        "Issues": "https://github.com/murf-ai/livekit-murf/issues",
+        "Repository": "https://github.com/murf-ai/livekit-murf"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-murf==0.2.1",
+        "packages": [
+          "livekit.plugins.murf"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "STT",
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.murf.stt.STT",
+          "livekit.plugins.murf.stt.SpeechStream",
+          "livekit.plugins.murf.tts.TTS",
+          "livekit.plugins.murf.tts.ChunkedStream",
+          "livekit.plugins.murf.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "STT",
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 9.5
+    },
+    {
+      "name": "livekit-piopiy",
+      "version": "0.1.2",
+      "summary": "Piopiy (TeleCMI) telephony for LiveKit Agents: take calls, transfer them, hang up",
+      "requirement": "livekit-agents<2,>=1.7.0",
+      "released": "2026-09-04",
+      "links": {
+        "Documentation": "https://github.com/telecmi/livekit-piopiy#readme",
+        "Homepage": "https://piopiy.com",
+        "Repository": "https://github.com/telecmi/livekit-piopiy"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-piopiy==0.1.2",
+        "packages": [
+          "livekit_piopiy"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.6
+    },
+    {
+      "name": "livekit-plugins-addisai",
+      "version": "0.1.2",
+      "summary": "AddisAI STT and TTS plugin for LiveKit Agents",
+      "requirement": "livekit-agents>=1.5.1",
+      "released": "2026-11-11",
+      "links": {
+        "Homepage": "https://github.com/DagmawiSolomon/livekit-plugins-addisai.git"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-addisai==0.1.2",
+        "packages": [
+          "livekit.plugins.addisai"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "LLM",
+          "STT",
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.addisai.llm.LLM",
+          "livekit.plugins.addisai.llm.LLMStream",
+          "livekit.plugins.addisai.stt.STT",
+          "livekit.plugins.addisai.tts.TTS",
+          "livekit.plugins.addisai.tts.ChunkedStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "LLM",
+        "STT",
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 9.5
+    },
+    {
+      "name": "livekit-plugins-ai-coustics",
+      "version": "0.3.6",
+      "summary": "LiveKit AI Coustics noise filtering plugin",
+      "requirement": "livekit-agents>=1.4.2",
+      "released": "2026-11-18",
+      "links": {},
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-ai-coustics==0.3.6",
+        "packages": [
+          "livekit.plugins.ai_coustics"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "VAD"
+        ],
+        "classes": [
+          "livekit.plugins.ai_coustics.vad.VAD",
+          "livekit.plugins.ai_coustics.vad.VADStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "VAD"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 9.6
+    },
+    {
+      "name": "livekit-plugins-alkove",
+      "version": "2.1.0",
+      "summary": "Alkove for LiveKit Agents: Focus keeps the user's voice (noise cancellation), Cue finds speech (VAD), on the agent's CPU",
+      "requirement": "livekit-agents<2,>=1.8.8",
+      "released": "2026-11-30",
+      "links": {
+        "Homepage": "https://alkove.ai",
+        "Repository": "https://github.com/alkove-ai/alkove"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-alkove==2.1.0",
+        "packages": [
+          "livekit.plugins.alkove"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "VAD"
+        ],
+        "classes": [
+          "livekit.plugins.alkove.vad.VAD",
+          "livekit.plugins.alkove.vad.VADStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "VAD"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.8
+    },
+    {
+      "name": "livekit-plugins-anva",
+      "version": "0.1.0",
+      "summary": "Anva avatar plugin for LiveKit Agents: a lip-synced video avatar for your voice agent.",
+      "requirement": "livekit-agents>=1.8.2",
+      "released": "2026-09-20",
+      "links": {
+        "Documentation": "https://anva.ai/docs#livekit",
+        "Homepage": "https://anva.ai",
+        "Source": "https://github.com/Anva-avatars/anva-sdk"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-anva==0.1.0",
+        "packages": [
+          "livekit.plugins.anva"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.2
+    },
+    {
+      "name": "livekit-plugins-avarole",
+      "version": "0.1.2",
+      "summary": "Avarole plugin for LiveKit Agents: a live avatar that talks, listens and acts inside your LiveKit room",
+      "requirement": "livekit-agents>=1.0",
+      "released": "2026-11-20",
+      "links": {
+        "Documentation": "https://github.com/Sbaig3229/livekit-plugins-avarole#readme",
+        "Homepage": "https://avarole.com",
+        "Source": "https://github.com/Sbaig3229/livekit-plugins-avarole"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-avarole==0.1.2",
+        "packages": [
+          "livekit.plugins.avarole"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.0
+    },
+    {
+      "name": "livekit-plugins-avatarioai",
+      "version": "1.0.22",
+      "summary": "Agent Framework plugin for services from Avatario",
+      "requirement": "livekit-agents>=1.0.20",
+      "released": "2025-06-03",
+      "links": {
+        "Documentation": "https://docs.livekit.io",
+        "Source": "https://github.com/livekit/agents",
+        "Website": "https://livekit.io/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-avatarioai==1.0.22",
+        "packages": [
+          "livekit.plugins.avatarioai"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 9.6
+    },
+    {
+      "name": "livekit-plugins-bakbak",
+      "version": "1.0.0rc3",
+      "summary": "LiveKit Agents plugin for Bakbak text-to-speech: low-latency streaming speech for Indian languages.",
+      "requirement": "livekit-agents<2,>=1.8.7",
+      "released": "2026-11-22",
+      "links": {
+        "Changelog": "https://github.com/raya-voice-ai/livekit-plugins-bakbak/blob/main/CHANGELOG.md",
+        "Documentation": "https://docs.bakbak.si/integrations/livekit",
+        "Homepage": "https://getraya.app/",
+        "Issues": "https://github.com/raya-voice-ai/livekit-plugins-bakbak/issues",
+        "Source": "https://github.com/raya-voice-ai/livekit-plugins-bakbak"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-bakbak==1.0.0-rc.3",
+        "packages": [
+          "livekit.plugins.bakbak"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.bakbak.tts.TTS",
+          "livekit.plugins.bakbak.tts.ChunkedStream",
+          "livekit.plugins.bakbak.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 6.5
+    },
+    {
+      "name": "livekit-plugins-bodhi",
+      "version": "0.1.0",
+      "summary": "LiveKit Agents plugin for Bodhi (Navana Tech) STT and TTS",
+      "requirement": "livekit-agents>=1.0",
+      "released": "2026-10-13",
+      "links": {
+        "Homepage": "https://www.navanatech.in/",
+        "Source": "https://github.com/navana-tech/bodhi-python-sdk"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-bodhi==0.1.0",
+        "packages": [
+          "livekit.plugins.bodhi"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.5
+    },
+    {
+      "name": "livekit-plugins-boson",
+      "version": "0.1.0",
+      "summary": "LiveKit Agents plugin for Boson AI Higgs Audio TTS.",
+      "requirement": "livekit-agents<2,>=1.5.0",
+      "released": "2026-06-11",
+      "links": {
+        "Documentation": "https://docs.boson.ai/models/higgs-audio-tts/overview",
+        "Issues": "https://github.com/Ao-Last/livekit-plugins-extra/issues",
+        "Source": "https://github.com/Ao-Last/livekit-plugins-extra"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-boson==0.1.0",
+        "packages": [
+          "livekit.plugins.boson"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.boson.tts.TTS",
+          "livekit.plugins.boson.tts.ChunkedStream",
+          "livekit.plugins.boson.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.4
+    },
+    {
+      "name": "livekit-plugins-bytedance",
+      "version": "0.1.0",
+      "summary": "LiveKit Agents plugin for ByteDance and Volcengine AI services.",
+      "requirement": "livekit-agents<2,>=1.5.0",
+      "released": "2026-06-11",
+      "links": {
+        "Documentation": "https://www.volcengine.com/docs/6561/1329505",
+        "Issues": "https://github.com/Ao-Last/livekit-plugins-extra/issues",
+        "Source": "https://github.com/Ao-Last/livekit-plugins-extra"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-bytedance==0.1.0",
+        "packages": [
+          "livekit.plugins.bytedance"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "STT",
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.bytedance.stt.STT",
+          "livekit.plugins.bytedance.stt.SpeechStream",
+          "livekit.plugins.bytedance.tts.VolcengineV3TTS",
+          "livekit.plugins.bytedance.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "STT",
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 6.1
+    },
+    {
+      "name": "livekit-plugins-callyourai",
+      "version": "0.4.2",
+      "summary": "callyour.ai avatars for LiveKit Agents: give your voice agent a face",
+      "requirement": "livekit-agents>=1.2",
+      "released": "2026-11-30",
+      "links": {
+        "Documentation": "https://api.callyour.ai/llms.txt",
+        "Homepage": "https://callyour.ai",
+        "Issues": "https://github.com/JonasDaWi/livekit-plugins-callyourai/issues",
+        "Source": "https://github.com/JonasDaWi/livekit-plugins-callyourai"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-callyourai==0.4.2",
+        "packages": [
+          "livekit.plugins.callyourai"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.8
+    },
+    {
+      "name": "livekit-plugins-chariot",
+      "version": "0.1.1",
+      "summary": "Agent Framework plugin for Chariot speech-to-text and text-to-speech.",
+      "requirement": "livekit-agents>=1.8.12",
+      "released": "2026-11-19",
+      "links": {
+        "Documentation": "https://docs.chariot.in/api-reference/introduction",
+        "Homepage": "https://chariot.in",
+        "Pull request": "https://github.com/livekit/agents/pull/8560",
+        "Source": "https://github.com/Chariot-AI/livekit-agents/tree/feat/chariot-plugin/livekit-plugins/livekit-plugins-chariot"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-chariot==0.1.1",
+        "packages": [
+          "livekit.plugins.chariot"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "STT",
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.chariot.stt.STT",
+          "livekit.plugins.chariot.stt.SpeechStream",
+          "livekit.plugins.chariot.tts.TTS",
+          "livekit.plugins.chariot.tts.ChunkedStream",
+          "livekit.plugins.chariot.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "STT",
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.5
+    },
+    {
+      "name": "livekit-plugins-chatfx",
+      "version": "0.2.4",
+      "summary": "ChatFX Avatar for LiveKit Agents: a real-time talking face for your voice agent",
+      "requirement": "livekit-agents>=1.2",
+      "released": "2026-11-23",
+      "links": {
+        "Documentation": "https://chatfx.com/support/avatar-connect/",
+        "Homepage": "https://chatfx.com/avatar/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-chatfx==0.2.4",
+        "packages": [
+          "livekit.plugins.chatfx"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.0
+    },
+    {
+      "name": "livekit-plugins-clevrlabs",
+      "version": "1.0.5",
+      "summary": "LiveKit Agents TTS plugin for the Clevr Labs conversational speech model",
+      "requirement": "livekit-agents>=1.4",
+      "released": "2026-11-17",
+      "links": {
+        "Homepage": "https://theclevr.com"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-clevrlabs==1.0.5",
+        "packages": [
+          "livekit.plugins.clevrlabs"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.clevrlabs.tts.TTS",
+          "livekit.plugins.clevrlabs.tts.ClevrLabsSynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 14.0
+    },
+    {
+      "name": "livekit-plugins-deepgram-flux-multi",
+      "version": "1.5.1.post1",
+      "summary": "Agent Framework plugin for Deepgram with Flux multilingual support.",
+      "requirement": "livekit-agents[codecs]>=1.5.1",
+      "released": "2026-04-03",
+      "links": {
+        "Documentation": "https://docs.livekit.io",
+        "Source": "https://github.com/NachoNoCheese/livekit-plugins-deepgram-flux-multi",
+        "Website": "https://livekit.io/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-deepgram-flux-multi==1.5.1.post1",
+        "packages": [
+          "livekit.plugins.deepgram"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "STT",
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.deepgram.stt.STT",
+          "livekit.plugins.deepgram.stt.SpeechStream",
+          "livekit.plugins.deepgram.stt_v2.STTv2",
+          "livekit.plugins.deepgram.stt_v2.SpeechStreamv2",
+          "livekit.plugins.deepgram.tts.TTS",
+          "livekit.plugins.deepgram.tts.ChunkedStream",
+          "livekit.plugins.deepgram.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "STT",
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 9.2
+    },
+    {
+      "name": "livekit-plugins-denoise",
+      "version": "0.1.1",
+      "summary": "Self-hosted noise and echo suppression for LiveKit SIP telephony",
+      "requirement": "livekit-agents<2.0,>=1.6.0",
+      "released": "2026-08-29",
+      "links": {
+        "Homepage": "https://botcadence.com",
+        "Issues": "https://github.com/jaffarjawed/livekit-plugins-denoise/issues",
+        "Source": "https://github.com/jaffarjawed/livekit-plugins-denoise"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-denoise==0.1.1",
+        "packages": [
+          "livekit.plugins.telephony_denoise"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.1
+    },
+    {
+      "name": "livekit-plugins-dtln",
+      "version": "0.1.8",
+      "summary": "DTLN noise suppression plugin for LiveKit Agents \u2014 self-hosted, in-process, no cloud API",
+      "requirement": "livekit-agents>=1.4.4",
+      "released": "2026-11-27",
+      "links": {
+        "Bug Tracker": "https://github.com/aloware/livekit-plugins-dtln/issues",
+        "Demo": "https://aloware.github.io/livekit-plugins-dtln/",
+        "Homepage": "https://github.com/aloware/livekit-plugins-dtln",
+        "Repository": "https://github.com/aloware/livekit-plugins-dtln"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-dtln==0.1.8",
+        "packages": [
+          "livekit.plugins.dtln"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 6.3
+    },
+    {
+      "name": "livekit-plugins-duplexjev",
+      "version": "0.3.3",
+      "summary": "Audio end-of-turn detection for LiveKit Agents with DuplexJev: turn state, emotion and non-verbal sounds from one request, no transcript needed.",
+      "requirement": "livekit-agents<2,>=1.8",
+      "released": "2026-10-13",
+      "links": {
+        "Homepage": "https://github.com/adventists-ai/duplexjev/tree/main/integrations/livekit",
+        "Models": "https://huggingface.co/adventists-ai/DuplexJev-4B-Para",
+        "Paper": "https://arxiv.org/abs/2610.02638"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-duplexjev==0.3.3",
+        "packages": [
+          "livekit.plugins.duplexjev"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.6
+    },
+    {
+      "name": "livekit-plugins-engram",
+      "version": "0.1.1",
+      "summary": "Engram memory plugin for LiveKit Agents \u2014 durable, explainable memory for voice and realtime AI.",
+      "requirement": "livekit-agents>=1.5",
+      "released": "2026-05-22",
+      "links": {
+        "Documentation": "https://docs.lumetra.io",
+        "Homepage": "https://lumetra.io",
+        "Issues": "https://github.com/lumetra-ai/engram-livekit/issues",
+        "Source": "https://github.com/lumetra-ai/engram-livekit"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-engram==0.1.1",
+        "packages": [
+          "livekit.plugins.engram"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.8
+    },
+    {
+      "name": "livekit-plugins-external-turn-detector",
+      "version": "1.2.15",
+      "summary": "End of utterance detection for LiveKit Agents",
+      "requirement": "livekit-agents>=1.2.8",
+      "released": "2025-10-02",
+      "links": {
+        "Documentation": "https://docs.livekit.io",
+        "Source": "https://github.com/livekit/agents",
+        "Website": "https://livekit.io/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-external-turn-detector==1.2.15",
+        "packages": [
+          "livekit.plugins.turn_detector"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.4
+    },
+    {
+      "name": "livekit-plugins-faseeh",
+      "version": "0.1.5",
+      "summary": "LiveKit Agents plugin for Arabic text-to-speech with Faseeh AI.",
+      "requirement": "livekit-agents[codecs]>=1.0.23",
+      "released": "2026-02-27",
+      "links": {
+        "Bug Tracker": "https://github.com/actualize-ae/livekit-plugins-faseeh/issues",
+        "Documentation": "https://github.com/actualize-ae/livekit-plugins-faseeh#readme",
+        "Faseeh AI": "https://faseeh.ai",
+        "Homepage": "https://github.com/actualize-ae/livekit-plugins-faseeh",
+        "Repository": "https://github.com/actualize-ae/livekit-plugins-faseeh"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-faseeh==0.1.5",
+        "packages": [
+          "livekit.plugins.faseeh"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.faseeh.tts.TTS",
+          "livekit.plugins.faseeh.tts.ChunkedStream",
+          "livekit.plugins.faseeh.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.2
+    },
+    {
+      "name": "livekit-plugins-gandr",
+      "version": "0.1.2",
+      "summary": "Gandr TTS plugin for LiveKit Agents",
+      "requirement": "livekit-agents>=1.6.9",
+      "released": "2026-08-12",
+      "links": {
+        "Documentation": "https://gandr.ai/docs",
+        "Homepage": "https://gandr.ai",
+        "Source": "https://github.com/Gandr-AI/gandr-livekit"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-gandr==0.1.2",
+        "packages": [
+          "livekit.plugins.gandr"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.gandr.tts.GandrTTS",
+          "livekit.plugins.gandr.tts.ChunkedStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.9
+    },
+    {
+      "name": "livekit-plugins-google-extended",
+      "version": "0.2.1",
+      "summary": "Agent Framework plugin for services from Google Cloud",
+      "requirement": "livekit-agents>=1.8.11",
+      "released": "2026-11-16",
+      "links": {
+        "Documentation": "https://github.com/Harsh-Mahajan-Copart/livekit-plugins-google-extended/blob/main/README.md",
+        "Source": "https://github.com/Harsh-Mahajan-Copart/livekit-plugins-google-extended"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-google-extended==0.2.1",
+        "packages": [
+          "livekit.plugins.google"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "LLM",
+          "Realtime",
+          "STT",
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.google.aiplatform_llm.AIPlatformLLM",
+          "livekit.plugins.google.beta.gemini_stt.STT",
+          "livekit.plugins.google.beta.gemini_stt.RecognizeStream",
+          "livekit.plugins.google.beta.gemini_tts.TTS",
+          "livekit.plugins.google.beta.gemini_tts.ChunkedStream",
+          "livekit.plugins.google.llm.LLM",
+          "livekit.plugins.google.llm.LLMStream",
+          "livekit.plugins.google.realtime.realtime_api.RealtimeModel",
+          "livekit.plugins.google.realtime.realtime_api.RealtimeSession",
+          "livekit.plugins.google.stt.STT",
+          "livekit.plugins.google.stt.SpeechStream",
+          "livekit.plugins.google.tts.TTS",
+          "livekit.plugins.google.tts.ChunkedStream",
+          "livekit.plugins.google.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "LLM",
+        "Realtime",
+        "STT",
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 19.6
+    },
+    {
+      "name": "livekit-plugins-gradium-upgrade",
+      "version": "1.5.1.post5",
+      "summary": "Agent Framework plugin for Gradium",
+      "requirement": "livekit-agents>=1.5.1",
+      "released": "2026-04-04",
+      "links": {
+        "Documentation": "https://docs.livekit.io",
+        "Source": "https://github.com/livekit/agents",
+        "Website": "https://livekit.io/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-gradium-upgrade==1.5.1.post5",
+        "packages": [
+          "livekit.plugins.gradium"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "STT",
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.gradium.stt.STT",
+          "livekit.plugins.gradium.stt.SpeechStream",
+          "livekit.plugins.gradium.tts.TTS",
+          "livekit.plugins.gradium.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "STT",
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.0
+    },
+    {
+      "name": "livekit-plugins-hedra",
+      "version": "1.7.1",
+      "summary": "Agent Framework plugin for Hedra Avatar",
+      "requirement": "livekit-agents>=1.7.1",
+      "released": "2026-08-27",
+      "links": {
+        "Documentation": "https://docs.livekit.io",
+        "Source": "https://github.com/livekit/agents",
+        "Website": "https://livekit.io/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-hedra==1.7.1",
+        "packages": [
+          "livekit.plugins.hedra"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 6.9
+    },
+    {
+      "name": "livekit-plugins-hg",
+      "version": "1.2.18",
+      "summary": "Agent Framework plugin for HG",
+      "requirement": "livekit-agents>=1.2.18",
+      "released": "2025-11-16",
+      "links": {
+        "Documentation": "https://docs.livekit.io",
+        "Source": "https://github.com/livekit/agents",
+        "Website": "https://livekit.io/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-hg==1.2.18",
+        "packages": [
+          "livekit.plugins.hg"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.1
+    },
+    {
+      "name": "livekit-plugins-hgl",
+      "version": "1.2.20",
+      "summary": "Agent Framework plugin for HeyGen",
+      "requirement": "livekit-agents>=1.2.18",
+      "released": "2025-11-23",
+      "links": {
+        "Documentation": "https://docs.livekit.io",
+        "Source": "https://github.com/livekit/agents",
+        "Website": "https://livekit.io/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-hgl==1.2.20",
+        "packages": [
+          "livekit.plugins.hgl"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.0
+    },
+    {
+      "name": "livekit-plugins-humanlike",
+      "version": "0.1.0",
+      "summary": "Humanlike avatar plugin for LiveKit Agents \u2014 real-time talking-head video with expression control",
+      "requirement": "livekit-agents>=1.0",
+      "released": "2026-03-29",
+      "links": {
+        "Homepage": "https://github.com/HumanlikeAI/livekit-plugins-humanlike",
+        "Repository": "https://github.com/HumanlikeAI/livekit-plugins-humanlike"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-humanlike==0.1.0",
+        "packages": [
+          "livekit"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.0
+    },
+    {
+      "name": "livekit-plugins-hush",
+      "version": "0.5.0",
+      "summary": "Hush noise suppression plugin for LiveKit Agents",
+      "requirement": "livekit-agents>=1.4.4",
+      "released": "2026-11-13",
+      "links": {
+        "Bug Tracker": "https://github.com/arpesenti/livekit-plugins-hush/issues",
+        "Homepage": "https://github.com/arpesenti/livekit-plugins-hush",
+        "Repository": "https://github.com/arpesenti/livekit-plugins-hush"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-hush==0.5.0",
+        "packages": [
+          "livekit.plugins.hush"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.1
+    },
+    {
+      "name": "livekit-plugins-induslabs",
+      "version": "0.0.3",
+      "summary": "Agent Framework plugin for services using IndusLabs API.",
+      "requirement": "livekit-agents[codecs]>=1.2.15",
+      "released": "2025-11-11",
+      "links": {
+        "Documentation": "https://docs.induslabs.io",
+        "Source": "https://github.com/INDUS-AI-DEV/induslabs-livekit-plugins",
+        "Website": "https://induslabs.io/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-induslabs==0.0.3",
+        "packages": [
+          "livekit"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [
+          {
+            "module": "livekit.plugins.induslabs",
+            "type": "ModuleNotFoundError",
+            "message": "No module named 'pkg_resources'"
+          },
+          {
+            "module": "livekit.plugins.induslabs.stt",
+            "type": "ModuleNotFoundError",
+            "message": "No module named 'pkg_resources'"
+          },
+          {
+            "module": "livekit.plugins.induslabs.version",
+            "type": "ModuleNotFoundError",
+            "message": "No module named 'pkg_resources'"
+          }
+        ],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.induslabs.tts.TTS",
+          "livekit.plugins.induslabs.tts.ChunkedStream",
+          "livekit.plugins.induslabs.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 18.1
+    },
+    {
+      "name": "livekit-plugins-knowlithic",
+      "version": "0.1.4",
+      "summary": "LiveKit plugin for knowlithic TTS using Knowlithic AI",
+      "requirement": "livekit-agents>=1.2.2",
+      "released": "2025-08-27",
+      "links": {},
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-knowlithic==0.1.4",
+        "packages": [
+          "livekit.plugins.knowlithic"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.knowlithic.tts.TTS",
+          "livekit.plugins.knowlithic.tts.SynthesizeStream",
+          "livekit.plugins.knowlithic.tts.ChunkedStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 6.7
+    },
+    {
+      "name": "livekit-plugins-kyutai-lasuite",
+      "version": "0.0.6",
+      "summary": "Agent Framework plugin for services using Kyutai's Moshi server.",
+      "requirement": "livekit-agents[codecs]>=1.3.3",
+      "released": "2025-12-28",
+      "links": {
+        "Documentation": "https://docs.livekit.io",
+        "Source": "https://github.com/livekit/agents",
+        "Website": "https://livekit.io/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-kyutai-lasuite==0.0.6",
+        "packages": [
+          "lasuite"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "STT"
+        ],
+        "classes": [
+          "lasuite.plugins.kyutai.stt.STT",
+          "lasuite.plugins.kyutai.stt.SpeechStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "STT"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.1
+    },
+    {
+      "name": "livekit-plugins-langgraph",
+      "version": "0.1.1",
+      "summary": "Universal LiveKit plugin for LangGraph workflows with intelligent filtering",
+      "requirement": "livekit-agents>=0.8.0",
+      "released": "2025-06-11",
+      "links": {
+        "Documentation": "https://github.com/tim-yung/livekit-plugins-langgraph#readme",
+        "Homepage": "https://github.com/tim-yung/livekit-plugins-langgraph",
+        "Issues": "https://github.com/tim-yung/livekit-plugins-langgraph/issues",
+        "Repository": "https://github.com/tim-yung/livekit-plugins-langgraph"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-langgraph==0.1.1",
+        "packages": [
+          "livekit"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "LLM"
+        ],
+        "classes": [
+          "livekit.plugins.langgraph.langgraph.LLMAdapter",
+          "livekit.plugins.langgraph.langgraph.LangGraphStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "LLM"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 13.1
+    },
+    {
+      "name": "livekit-plugins-marbert",
+      "version": "0.1.1",
+      "summary": "Arabic End-of-Utterance detection for LiveKit using MARBERT",
+      "requirement": "livekit-agents<2.0.0,>=1.3.9",
+      "released": "2025-12-30",
+      "links": {
+        "Homepage": "https://github.com/azeddinshr/livekit-plugins-marbert"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-marbert==0.1.1",
+        "packages": [
+          "livekit.plugins"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 29.7
+    },
+    {
+      "name": "livekit-plugins-meshlite",
+      "version": "0.2.0",
+      "summary": "MeshLite avatar for LiveKit Agents: the agent voice drives a lip-synced avatar drawn on the user's own device",
+      "requirement": "livekit-agents<2,>=1.0.0",
+      "released": "2026-11-24",
+      "links": {
+        "Documentation": "https://github.com/meshlite-avatar/livekit-plugins-meshlite#readme",
+        "Homepage": "https://meshlite.io",
+        "Issues": "https://github.com/meshlite-avatar/livekit-plugins-meshlite/issues",
+        "Source": "https://github.com/meshlite-avatar/livekit-plugins-meshlite"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-meshlite==0.2.0",
+        "packages": [
+          "livekit.plugins.meshlite"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.7
+    },
+    {
+      "name": "livekit-plugins-minimax-ai",
+      "version": "1.9.0",
+      "summary": "LiveKit Agents Plugin for services from AWS",
+      "requirement": "livekit-agents[codecs]>=1.9.0",
+      "released": "2026-11-25",
+      "links": {
+        "Documentation": "https://docs.livekit.io",
+        "Source": "https://github.com/livekit/agents",
+        "Website": "https://livekit.io/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-minimax-ai==1.9.0",
+        "packages": [
+          "livekit.plugins.minimax"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.minimax.tts.TTS",
+          "livekit.plugins.minimax.tts.SynthesizeStream",
+          "livekit.plugins.minimax.tts.ChunkedStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.3
+    },
+    {
+      "name": "livekit-plugins-munsit",
+      "version": "0.4.0",
+      "summary": "LiveKit Agents plugin for Munsit voice AI: Arabic speech-to-text (batch + live streaming) and text-to-speech. Consolidates livekit-plugins-faseeh.",
+      "requirement": "livekit-agents[codecs]>=1.4.4",
+      "released": "2026-07-28",
+      "links": {
+        "Bug Tracker": "https://github.com/CNTXTFZCO0/livekit-plugins-munsit/issues",
+        "Documentation": "https://github.com/CNTXTFZCO0/livekit-plugins-munsit#readme",
+        "Homepage": "https://github.com/CNTXTFZCO0/livekit-plugins-munsit",
+        "Munsit": "https://munsit.com",
+        "Repository": "https://github.com/CNTXTFZCO0/livekit-plugins-munsit"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-munsit==0.4.0",
+        "packages": [
+          "livekit.plugins.munsit"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "STT",
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.munsit._listen.ListenStream",
+          "livekit.plugins.munsit.stt.STT",
+          "livekit.plugins.munsit.stt.SpeechStream",
+          "livekit.plugins.munsit.tts.TTS",
+          "livekit.plugins.munsit.tts.ChunkedStream",
+          "livekit.plugins.munsit.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "STT",
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 9.2
+    },
+    {
+      "name": "livekit-plugins-murf-bvc",
+      "version": "0.3.1",
+      "summary": "Murf background voice cancellation for LiveKit Agents",
+      "requirement": "livekit-agents>=1.2",
+      "released": "2026-11-30",
+      "links": {},
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-murf-bvc==0.3.1",
+        "packages": [
+          "livekit.plugins.murf_bvc"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.8
+    },
+    {
+      "name": "livekit-plugins-n8n",
+      "version": "0.1.0",
+      "summary": "LiveKit plugin for integrating n8n webhooks with voice AI agents",
+      "requirement": "livekit-agents>=0.8.0",
+      "released": "2025-11-06",
+      "links": {
+        "Documentation": "https://github.com/yourusername/livekit-plugins-n8n#readme",
+        "Homepage": "https://github.com/yourusername/livekit-plugins-n8n",
+        "Issues": "https://github.com/yourusername/livekit-plugins-n8n/issues",
+        "Repository": "https://github.com/yourusername/livekit-plugins-n8n"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-n8n==0.1.0",
+        "packages": [
+          "livekit.plugins.n8n"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "LLM"
+        ],
+        "classes": [
+          "livekit.plugins.n8n.llm.LLMStream",
+          "livekit.plugins.n8n.llm.LLM"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "LLM"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.7
+    },
+    {
+      "name": "livekit-plugins-namo-turn-detector",
+      "version": "1.2.22",
+      "summary": "End of utterance detection for LiveKit Agents",
+      "requirement": "livekit-agents>=1.2.18",
+      "released": "2025-12-15",
+      "links": {
+        "Documentation": "https://docs.livekit.io",
+        "Source": "https://github.com/livekit/agents",
+        "Website": "https://livekit.io/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-namo-turn-detector==1.2.22",
+        "packages": [
+          "livekit.plugins.namo_turn_detector"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 9.4
+    },
+    {
+      "name": "livekit-plugins-oogam",
+      "version": "0.1.1",
+      "summary": "Oogam for LiveKit Agents \u2014 streaming STT with fast turn finalize, TTS and Sutra \u2014 for 27 Indian languages and English.",
+      "requirement": "livekit-agents<2,>=1.8",
+      "released": "2026-11-15",
+      "links": {
+        "Documentation": "https://oogam.ai/docs/streaming-stt",
+        "Homepage": "https://oogam.ai/integrations/livekit"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-oogam==0.1.1",
+        "packages": [
+          "livekit.plugins.oogam"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "LLM",
+          "STT",
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.oogam.llm.LLM",
+          "livekit.plugins.oogam.stt.STT",
+          "livekit.plugins.oogam.stt.SpeechStream",
+          "livekit.plugins.oogam.tts.TTS",
+          "livekit.plugins.oogam.tts.ChunkedStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "LLM",
+        "STT",
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 10.2
+    },
+    {
+      "name": "livekit-plugins-openai-sse",
+      "version": "0.1.3",
+      "summary": "Agent Framework plugin for OpenAI Server-Sent Events TTS API",
+      "requirement": "livekit-agents[codecs,images]>=1.2.6",
+      "released": "2025-12-18",
+      "links": {
+        "Documentation": "https://docs.livekit.io",
+        "Source": "https://github.com/livex-ai/livekit-plugins-openai-sse",
+        "Website": "https://livekit.io/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-openai-sse==0.1.3",
+        "packages": [
+          "livekit.plugins.openai_sse"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.openai_sse.tts.TTS",
+          "livekit.plugins.openai_sse.tts.SynthesizeStream",
+          "livekit.plugins.openai_sse.tts.ChunkedStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.6
+    },
+    {
+      "name": "livekit-plugins-openai-sse-tts",
+      "version": "0.1.0",
+      "summary": "Agent Framework plugin for OpenAI Server-Sent Events TTS API",
+      "requirement": "livekit-agents[codecs,images]>=1.2.6",
+      "released": "2025-11-11",
+      "links": {
+        "Documentation": "https://docs.livekit.io",
+        "Source": "https://github.com/livex-ai/livekit-plugins-openai-sse",
+        "Website": "https://livekit.io/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-openai-sse-tts==0.1.0",
+        "packages": [
+          "livekit.plugins.openai_sse"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.openai_sse.tts.TTS",
+          "livekit.plugins.openai_sse.tts.SynthesizeStream",
+          "livekit.plugins.openai_sse.tts.ChunkedStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.1
+    },
+    {
+      "name": "livekit-plugins-pinch",
+      "version": "0.1.0",
+      "summary": "LiveKit Agents plugin for Pinch real-time speech-to-speech translation",
+      "requirement": "livekit-agents>=0.8.0",
+      "released": "2026-03-02",
+      "links": {
+        "Bug Tracker": "https://github.com/pinch-eng/livekit-plugins-pinch/issues",
+        "Documentation": "https://www.startpinch.com/docs",
+        "Homepage": "https://www.startpinch.com",
+        "Repository": "https://github.com/pinch-eng/livekit-plugins-pinch"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-pinch==0.1.0",
+        "packages": [
+          "livekit.plugins.pinch"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.7
+    },
+    {
+      "name": "livekit-plugins-piper-tts",
+      "version": "0.1.0",
+      "summary": "A custom TTS plugin for LiveKit which can be used with self hosted Piper TTS",
+      "requirement": "livekit-agents>=1.3.3",
+      "released": "2025-11-23",
+      "links": {
+        "Documentation": "https://docs.livekit.io",
+        "Homepage": "https://github.com/VishnuVardhanJS/livekit-plugins-piper-tts",
+        "Repository": "https://github.com/VishnuVardhanJS/livekit-plugins-piper-tts",
+        "Website": "https://livekit.io/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-piper-tts==0.1.0",
+        "packages": [
+          "livekit.plugins.piper_tts"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.piper_tts.tts.TTS",
+          "livekit.plugins.piper_tts.tts.ChunkedStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.8
+    },
+    {
+      "name": "livekit-plugins-playai",
+      "version": "1.2.15",
+      "summary": "Agent Framework plugin for voice synthesis with PlayAI's API.",
+      "requirement": "livekit-agents[codecs]>=1.2.15",
+      "released": "2025-10-15",
+      "links": {
+        "Documentation": "https://docs.livekit.io",
+        "Source": "https://github.com/livekit/agents",
+        "Website": "https://livekit.io/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-playai==1.2.15",
+        "packages": [
+          "livekit.plugins.playai"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.playai.tts.TTS",
+          "livekit.plugins.playai.tts.ChunkedStream",
+          "livekit.plugins.playai.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.8
+    },
+    {
+      "name": "livekit-plugins-pocket",
+      "version": "0.1.2",
+      "summary": "Third-party LiveKit Agents TTS plugin for a self-hosted Pocket TTS websocket server.",
+      "requirement": "livekit-agents>=1.8.9",
+      "released": "2026-10-26",
+      "links": {
+        "Documentation": "https://docs.livekit.io/agents/models/tts/",
+        "TTS server": "https://github.com/Thanush101/livekit-streaming-tts"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-pocket==0.1.2",
+        "packages": [
+          "livekit.plugins.pocket"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.pocket.tts.TTS",
+          "livekit.plugins.pocket.tts.ChunkedStream",
+          "livekit.plugins.pocket.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 6.4
+    },
+    {
+      "name": "livekit-plugins-pyai",
+      "version": "0.1.3",
+      "summary": "PyAI (Hear speech-to-text + Speak text-to-speech) plugin for LiveKit Agents.",
+      "requirement": "livekit-agents<2.0,>=1.6.10",
+      "released": "2026-11-16",
+      "links": {
+        "Documentation": "https://docs.pyai.com/guides/livekit-agents",
+        "Homepage": "https://pyai.com",
+        "Issues": "https://github.com/atomsai/pyai-speech-integrations/issues",
+        "Repository": "https://github.com/atomsai/pyai-speech-integrations"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-pyai==0.1.3",
+        "packages": [
+          "livekit.plugins.pyai"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "STT",
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.pyai.stt.STT",
+          "livekit.plugins.pyai.stt.SpeechStream",
+          "livekit.plugins.pyai.tts.TTS",
+          "livekit.plugins.pyai.tts.PyAIChunkedStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "STT",
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.2
+    },
+    {
+      "name": "livekit-plugins-quickdial",
+      "version": "0.1.4",
+      "summary": "LiveKit Agents plugin for Quickdial \u2014 cheap, fast, real-time TTS & STT",
+      "requirement": "livekit-agents[codecs]>=1.0.0",
+      "released": "2026-07-20",
+      "links": {
+        "Documentation": "https://quickdial.ai/docs",
+        "Homepage": "https://quickdial.ai",
+        "Source": "https://github.com/samay-ai/livekit-plugins-quickdial"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-quickdial==0.1.4",
+        "packages": [
+          "livekit.plugins.quickdial"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "STT",
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.quickdial.stt.STT",
+          "livekit.plugins.quickdial.stt.SpeechStream",
+          "livekit.plugins.quickdial.tts.TTS",
+          "livekit.plugins.quickdial.tts.ChunkedStream",
+          "livekit.plugins.quickdial.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "STT",
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.2
+    },
+    {
+      "name": "livekit-plugins-rabel",
+      "version": "1.9.0.5",
+      "summary": "Agent Framework plugin for Rabel Bell: an early start for your agent's reply, on a guess at how the turn will end",
+      "requirement": "livekit-agents<2,>=1.8.13",
+      "released": "2026-11-30",
+      "links": {
+        "Documentation": "https://docs.livekit.io",
+        "Website": "https://rabellabs.com/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-rabel==1.9.0.5",
+        "packages": [
+          "livekit.plugins.rabel"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "STT"
+        ],
+        "classes": [
+          "livekit.plugins.rabel.stt.STT",
+          "livekit.plugins.rabel.stt.SpeechStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "STT"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.4
+    },
+    {
+      "name": "livekit-plugins-rag",
+      "version": "1.0.13",
+      "summary": "Agent Framework plugin for RAG",
+      "requirement": "livekit-agents>=1.0.13",
+      "released": "2025-05-19",
+      "links": {
+        "Documentation": "https://docs.livekit.io",
+        "Source": "https://github.com/livekit/agents",
+        "Website": "https://livekit.io/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-rag==1.0.13",
+        "packages": [
+          "livekit.plugins.rag"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 22.0
+    },
+    {
+      "name": "livekit-plugins-readaloud",
+      "version": "0.1.1",
+      "summary": "ReadAloud text-to-speech plugin for LiveKit Agents (Piper voices, ~200 ms to first audio, 8 kHz telephony output)",
+      "requirement": "livekit-agents<2,>=1.8",
+      "released": "2026-10-09",
+      "links": {
+        "Homepage": "https://readaloudai.org",
+        "Repository": "https://github.com/tsushanth/livekit-plugins-readaloud"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-readaloud==0.1.1",
+        "packages": [
+          "livekit.plugins.readaloud"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.readaloud.tts.TTS",
+          "livekit.plugins.readaloud.tts.ChunkedStream",
+          "livekit.plugins.readaloud.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.3
+    },
+    {
+      "name": "livekit-plugins-realtimevad",
+      "version": "0.1.0",
+      "summary": "Start a LiveKit Agents reply at the user's pause: RealtimeVAD as a VAD plugin and a speculative STT wrapper (community plugin, not made by LiveKit)",
+      "requirement": "livekit-agents>=1.8",
+      "released": "2026-11-13",
+      "links": {
+        "Documentation": "https://github.com/KoljaB/RealtimeVAD/tree/main/livekit-plugins-realtimevad",
+        "Homepage": "https://github.com/KoljaB/RealtimeVAD",
+        "Issues": "https://github.com/KoljaB/RealtimeVAD/issues",
+        "Source": "https://github.com/KoljaB/RealtimeVAD/tree/main/livekit-plugins-realtimevad"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-realtimevad==0.1.0",
+        "packages": [
+          "livekit.plugins.realtimevad"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "STT",
+          "VAD"
+        ],
+        "classes": [
+          "livekit.plugins.realtimevad.stt.SpeculativeSTT",
+          "livekit.plugins.realtimevad.stt.SpeculativeStream",
+          "livekit.plugins.realtimevad.vad.VAD",
+          "livekit.plugins.realtimevad.vad.VADStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "STT",
+        "VAD"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 9.6
+    },
+    {
+      "name": "livekit-plugins-relay-speech",
+      "version": "0.1.2",
+      "summary": "LiveKit Agents plugin for Relay Speech \u2014 universal TTS adapter with sentence-level caching",
+      "requirement": "livekit-agents>=1.5.4",
+      "released": "2026-05-13",
+      "links": {},
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-relay-speech==0.1.2",
+        "packages": [
+          "livekit"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.relay_speech.tts.TTS",
+          "livekit.plugins.relay_speech.tts.ChunkedStream",
+          "livekit.plugins.relay_speech.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.4
+    },
+    {
+      "name": "livekit-plugins-reverie",
+      "version": "1.0.0",
+      "summary": "Agent Framework plugin for services using Reverie's API.",
+      "requirement": "livekit-agents[codecs]>=1.2.2",
+      "released": "2025-08-01",
+      "links": {
+        "Documentation": "https://docs.reverieinc.com/api-reference/speech-to-text-streaming",
+        "Source": "https://github.com/reverieinc/livekit-plugins-reverie",
+        "Website": "https://reverieinc.com/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-reverie==1.0.0",
+        "packages": [
+          "livekit.plugins.reverie"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "STT"
+        ],
+        "classes": [
+          "livekit.plugins.reverie.stt.STT",
+          "livekit.plugins.reverie.stt.SpeechStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "STT"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.6
+    },
+    {
+      "name": "livekit-plugins-rumik",
+      "version": "0.2.3",
+      "summary": "LiveKit Agents plugin for text-to-speech with Rumik AI (muga & mulberry).",
+      "requirement": "livekit-agents[codecs]<2,>=1.5",
+      "released": "2026-09-24",
+      "links": {
+        "Documentation": "https://docs.livekit.io/agents/integrations/tts/",
+        "Homepage": "https://rumik.ai/",
+        "Issues": "https://github.com/ira-rumik/livekit-plugins-rumik/issues",
+        "Source": "https://github.com/ira-rumik/livekit-plugins-rumik"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-rumik==0.2.3",
+        "packages": [
+          "livekit.plugins.rumik"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.rumik.tts.TTS",
+          "livekit.plugins.rumik.tts.ChunkedStream",
+          "livekit.plugins.rumik.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 6.3
+    },
+    {
+      "name": "livekit-plugins-rumik-ai",
+      "version": "0.2.2",
+      "summary": "LiveKit Agents plugin for text-to-speech with Rumik AI (muga & mulberry).",
+      "requirement": "livekit-agents[codecs]<2,>=1.5",
+      "released": "2026-07-21",
+      "links": {
+        "Documentation": "https://docs.livekit.io/agents/integrations/tts/",
+        "Homepage": "https://rumik.ai/",
+        "Issues": "https://github.com/rumik-ai/livekit-plugins-rumik-ai/issues",
+        "Source": "https://github.com/rumik-ai/livekit-plugins-rumik-ai"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-rumik-ai==0.2.2",
+        "packages": [
+          "livekit.plugins.rumik_ai"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.rumik_ai.tts.TTS",
+          "livekit.plugins.rumik_ai.tts.ChunkedStream",
+          "livekit.plugins.rumik_ai.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.5
+    },
+    {
+      "name": "livekit-plugins-saidwire",
+      "version": "0.1.0",
+      "summary": "Saidwire real-time speech-to-text plugin for LiveKit Agents",
+      "requirement": "livekit-agents>=1.8.10",
+      "released": "2026-11-01",
+      "links": {
+        "Documentation": "https://saidwire.com/docs/api",
+        "Source": "https://github.com/Saidwire/livekit-plugins-saidwire",
+        "Website": "https://saidwire.com"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-saidwire==0.1.0",
+        "packages": [
+          "livekit.plugins.saidwire"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "STT"
+        ],
+        "classes": [
+          "livekit.plugins.saidwire.stt.STT",
+          "livekit.plugins.saidwire.stt.SpeechStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "STT"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 6.5
+    },
+    {
+      "name": "livekit-plugins-shunyalabs",
+      "version": "1.0.1",
+      "summary": "Shunyalabs ASR & TTS plugin for LiveKit Agents",
+      "requirement": "livekit-agents>=1.4",
+      "released": "2026-04-13",
+      "links": {
+        "homepage": "https://shunyalabs.ai",
+        "repository": "https://github.com/Shunyalabsai/shunyalabs-python-sdk"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-shunyalabs==1.0.1",
+        "packages": [
+          "livekit.plugins.shunyalabs"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "STT",
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.shunyalabs.stt.STT",
+          "livekit.plugins.shunyalabs.stt.STTStream",
+          "livekit.plugins.shunyalabs.tts.TTS",
+          "livekit.plugins.shunyalabs.tts.ChunkedTTSStream",
+          "livekit.plugins.shunyalabs.tts.StreamingTTS"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "STT",
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.2
+    },
+    {
+      "name": "livekit-plugins-shunyalabsai",
+      "version": "1.1.7",
+      "summary": "Shunyalabs ASR & TTS plugin for LiveKit Agents",
+      "requirement": "livekit-agents>=1.4",
+      "released": "2026-11-14",
+      "links": {
+        "homepage": "https://shunyalabs.ai",
+        "repository": "https://github.com/Shunyalabsai/shunyalabs-python-sdk"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-shunyalabsai==1.1.7",
+        "packages": [
+          "livekit.plugins.shunyalabs"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "STT",
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.shunyalabs.stt.STT",
+          "livekit.plugins.shunyalabs.stt.STTStream",
+          "livekit.plugins.shunyalabs.tts.TTS",
+          "livekit.plugins.shunyalabs.tts.ChunkedTTSStream",
+          "livekit.plugins.shunyalabs.tts.StreamingTTS"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "STT",
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.1
+    },
+    {
+      "name": "livekit-plugins-slng",
+      "version": "1.8.12",
+      "summary": "Agent Framework plugin for STT and TTS services using SLNG's gateway.",
+      "requirement": "livekit-agents>=1.8.12",
+      "released": "2026-11-18",
+      "links": {
+        "Documentation": "https://docs.slng.ai/",
+        "Source": "https://github.com/livekit/agents",
+        "Website": "https://slng.ai/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-slng==1.8.12",
+        "packages": [
+          "livekit.plugins.slng"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "STT",
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.slng.stt.STT",
+          "livekit.plugins.slng.stt.SpeechStream",
+          "livekit.plugins.slng.tts.TTS",
+          "livekit.plugins.slng.tts.ChunkedStream",
+          "livekit.plugins.slng.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "STT",
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.8
+    },
+    {
+      "name": "livekit-plugins-sonex",
+      "version": "0.2.2",
+      "summary": "LiveKit Agents plugin for SonexLabs Text-to-Speech (TTS)",
+      "requirement": "livekit-agents>=1.6.7",
+      "released": "2026-08-09",
+      "links": {
+        "Documentation": "https://docs.sonexlabs.com",
+        "Homepage": "https://www.sonexlabs.com",
+        "Issues": "https://github.com/sonexlabs/livekit-plugins-sonex/issues",
+        "Repository": "https://github.com/sonexlabs/livekit-plugins-sonex"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-sonex==0.2.2",
+        "packages": [
+          "livekit.plugins.sonex"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.sonex.tts.TTS",
+          "livekit.plugins.sonex.tts.ChunkedStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.2
+    },
+    {
+      "name": "livekit-plugins-sophon",
+      "version": "0.1.0",
+      "summary": "Agent Framework plugin for Sophon-Realtime, a self-hosted full-duplex speech-to-speech model",
+      "requirement": "livekit-agents>=1.9.0",
+      "released": "2026-11-29",
+      "links": {
+        "Documentation": "https://github.com/adventists-ai/sophon-realtime/blob/main/docs/frameworks.md",
+        "Source": "https://github.com/adventists-ai/sophon-realtime"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-sophon==0.1.0",
+        "packages": [
+          "livekit.plugins.sophon"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "Realtime"
+        ],
+        "classes": [
+          "livekit.plugins.sophon.realtime.RealtimeModel"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "Realtime"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 10.2
+    },
+    {
+      "name": "livekit-plugins-spatialreal",
+      "version": "1.8.13",
+      "summary": "Agent Framework plugin for SpatialReal Avatar",
+      "requirement": "livekit-agents>=1.6.6",
+      "released": "2026-11-18",
+      "links": {
+        "Documentation": "https://docs.spatialreal.com",
+        "Source": "https://github.com/SpatialReal-ai/livekit-plugins-spatialreal",
+        "Website": "https://www.spatialreal.ai/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-spatialreal==1.8.13",
+        "packages": [
+          "livekit.plugins.spatialreal"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 9.0
+    },
+    {
+      "name": "livekit-plugins-sub200",
+      "version": "0.1.1",
+      "summary": "Agent Framework plugin for Sub200 text-to-speech.",
+      "requirement": "livekit-agents[codecs]>=1.3.9",
+      "released": "2026-01-30",
+      "links": {
+        "Documentation": "https://docs.livekit.io",
+        "Source": "https://github.com/livekit/agents",
+        "Website": "https://livekit.io/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-sub200==0.1.1",
+        "packages": [
+          "livekit.plugins.sub200"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.sub200.tts._Sub200ChunkedStream",
+          "livekit.plugins.sub200.tts.TTS"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.7
+    },
+    {
+      "name": "livekit-plugins-talkingavatar",
+      "version": "1.8.11",
+      "summary": "Agent Framework plugin for Talking Avatar realistic avatars",
+      "requirement": "livekit-agents>=1.8.11",
+      "released": "2026-11-10",
+      "links": {
+        "Documentation": "https://docs.talking-avatar.dev/realistic-avatars/livekit",
+        "Source": "https://github.com/Tushar1357/agents/tree/feat/talkingavatar-plugin/livekit-plugins/livekit-plugins-talkingavatar",
+        "Upstream": "https://github.com/livekit/agents/pull/8491",
+        "Website": "https://talking-avatar.dev"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-talkingavatar==1.8.11",
+        "packages": [
+          "livekit.plugins.talkingavatar"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 6.8
+    },
+    {
+      "name": "livekit-plugins-talklabs",
+      "version": "2.0.2",
+      "summary": "TalkLabs TTS and STT plugin for LiveKit Agents",
+      "requirement": "livekit-agents>=1.2.0",
+      "released": "2025-11-17",
+      "links": {
+        "Documentation": "https://docs.talklabs.com.br",
+        "Homepage": "https://github.com/talklabs/livekit-plugins-talklabs",
+        "Issues": "https://github.com/talklabs/livekit-plugins-talklabs/issues",
+        "Repository": "https://github.com/talklabs/livekit-plugins-talklabs"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-talklabs==2.0.2",
+        "packages": [
+          "livekit.plugins.talklabs"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "STT",
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.talklabs.stt.TalkLabsSTT",
+          "livekit.plugins.talklabs.stt.TalkLabsSpeechStream",
+          "livekit.plugins.talklabs.tts.TalkLabsTTS",
+          "livekit.plugins.talklabs.tts.TalkLabsStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "STT",
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.1
+    },
+    {
+      "name": "livekit-plugins-talksign",
+      "version": "0.1.3",
+      "summary": "Agent Framework plugin for Talksign sign language avatars",
+      "requirement": "livekit-agents>=1.9.0",
+      "released": "2026-11-30",
+      "links": {
+        "Changelog": "https://github.com/talksign/livekit-plugins-talksign/blob/main/CHANGELOG.md",
+        "Documentation": "https://github.com/talksign/livekit-plugins-talksign#readme",
+        "Homepage": "https://talksign.co",
+        "Issues": "https://github.com/talksign/livekit-plugins-talksign/issues",
+        "Repository": "https://github.com/talksign/livekit-plugins-talksign"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-talksign==0.1.3",
+        "packages": [
+          "livekit.plugins.talksign"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 6.9
+    },
+    {
+      "name": "livekit-plugins-tenvad",
+      "version": "1.0.8",
+      "summary": "Agent Framework Plugin for TEN VAD",
+      "requirement": "livekit-agents>=1.2.6",
+      "released": "2025-11-13",
+      "links": {
+        "Documentation": "https://docs.livekit.io",
+        "Source": "https://github.com/dangvansam/livekit-plugins-tenvad",
+        "Website": "https://livekit.io/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-tenvad==1.0.8",
+        "packages": [
+          "livekit.plugins.tenvad"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "VAD"
+        ],
+        "classes": [
+          "livekit.plugins.tenvad.vad.VAD",
+          "livekit.plugins.tenvad.vad.VADStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "VAD"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.3
+    },
+    {
+      "name": "livekit-plugins-truefan",
+      "version": "0.2.0",
+      "summary": "LiveKit Agents plugin for TrueFan AI avatars",
+      "requirement": "livekit-agents>=1.6.7",
+      "released": "2026-11-17",
+      "links": {
+        "Homepage": "https://www.truefan.ai/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-truefan==0.2.0",
+        "packages": [
+          "livekit.plugins.truefan"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 6.6
+    },
+    {
+      "name": "livekit-plugins-tts-cache-router",
+      "version": "0.13.0",
+      "summary": "LiveKit Agents plugin for tts-cache-router (https://ttscacherouter.dev), a caching TTS router for Maya Open-Source, Vaakini, Sarvam, Raya, ElevenLabs, OpenAI, Deepgram, xAI, Soniox, Smallest AI, Carte",
+      "requirement": "livekit-agents>=1.8.5",
+      "released": "2026-11-25",
+      "links": {
+        "Documentation": "https://docs.ttscacherouter.dev/livekit",
+        "Homepage": "https://ttscacherouter.dev",
+        "Source": "https://github.com/talqing/tts-cache-router"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-tts-cache-router==0.13.0",
+        "packages": [
+          "livekit.plugins.tts_cache_router"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.tts_cache_router.tts.TTS",
+          "livekit.plugins.tts_cache_router.tts.ChunkedStream",
+          "livekit.plugins.tts_cache_router.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.0
+    },
+    {
+      "name": "livekit-plugins-turn-detection",
+      "version": "1.0.1",
+      "summary": "End of utterance detection for LiveKit Agents",
+      "requirement": "livekit-agents>=1.2.18",
+      "released": "2026-01-08",
+      "links": {
+        "Documentation": "https://docs.livekit.io",
+        "Source": "https://github.com/livekit/agents",
+        "Website": "https://livekit.io/"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-turn-detection==1.0.1",
+        "packages": [
+          "livekit.plugins.turn_detection"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 16.2
+    },
+    {
+      "name": "livekit-plugins-uplift",
+      "version": "0.2.9",
+      "summary": "Agent Framework plugin for voice synthesis with Uplift AI.",
+      "requirement": "livekit-agents[codecs]>=1.2.6",
+      "released": "2025-08-22",
+      "links": {
+        "Homepage": "https://github.com/V12Hero/livekit-plugins-uplift",
+        "Source": "https://github.com/V12Hero/livekit-plugins-uplift",
+        "Tracker": "https://github.com/V12Hero/livekit-plugins-uplift/issues"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-uplift==0.2.9",
+        "packages": [
+          "livekit.plugins.uplift"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.uplift.tts.TTS",
+          "livekit.plugins.uplift.tts.ChunkedStream",
+          "livekit.plugins.uplift.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.5
+    },
+    {
+      "name": "livekit-plugins-vaakini",
+      "version": "0.1.0",
+      "summary": "LiveKit Agents plugin for Vaakini (https://vaakini.com): text to speech in 12 Indian languages",
+      "requirement": "livekit-agents>=1.8.5",
+      "released": "2026-11-16",
+      "links": {
+        "Documentation": "https://docs.vaakini.com/livekit",
+        "Homepage": "https://vaakini.com"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-vaakini==0.1.0",
+        "packages": [
+          "livekit.plugins.vaakini"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.vaakini.tts.TTS",
+          "livekit.plugins.vaakini.tts.ChunkedStream",
+          "livekit.plugins.vaakini.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.6
+    },
+    {
+      "name": "livekit-plugins-valenceai",
+      "version": "0.2.1",
+      "summary": "LiveKit Agents plugin for real-time emotion detection using ValenceAI's streaming API.",
+      "requirement": "livekit-agents<2.0,>=1.3.5",
+      "released": "2026-03-19",
+      "links": {
+        "Documentation": "https://docs.livekit.io",
+        "Source": "https://github.com/ValenceVibrations/livekit-plugins-valenceai",
+        "Website": "https://getvalenceai.com"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-valenceai==0.2.1",
+        "packages": [
+          "livekit.plugins.valenceai"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "STT"
+        ],
+        "classes": [
+          "livekit.plugins.valenceai.stt.STT",
+          "livekit.plugins.valenceai.stt.EmotionAwareRecognizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "STT"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 6.9
+    },
+    {
+      "name": "livekit-plugins-voho",
+      "version": "0.1.0",
+      "summary": "Saudi Arabic voice for LiveKit Agents: Najdi and Hijazi accents, Arabic-English code-switching, streaming speech-to-text and text-to-speech.",
+      "requirement": "livekit-agents>=1.0",
+      "released": "2026-09-13",
+      "links": {
+        "Documentation": "https://docs.voho.ai/livekit",
+        "Issues": "https://github.com/yar-malik/livekit-plugins-voho/issues",
+        "Source": "https://github.com/yar-malik/livekit-plugins-voho",
+        "Website": "https://voho.ai"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-voho==0.1.0",
+        "packages": [
+          "livekit.plugins.voho"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "STT",
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.voho.stt.STT",
+          "livekit.plugins.voho.stt.RecognizeStream",
+          "livekit.plugins.voho.tts.TTS",
+          "livekit.plugins.voho.tts.ChunkedStream",
+          "livekit.plugins.voho.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "STT",
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 9.0
+    },
+    {
+      "name": "livekit-plugins-voicefilter-lite",
+      "version": "0.1.0",
+      "summary": "LiveKit Agents plugin: streaming target-speaker enhancement via open-voicefilter-lite, drop-in for room_io.AudioInputOptions(noise_cancellation=...).",
+      "requirement": "livekit-agents<2.0,>=1.8",
+      "released": "2026-10-10",
+      "links": {
+        "Homepage": "https://github.com/linsan/livekit-plugin-voicefilter-lite"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-voicefilter-lite==0.1.0",
+        "packages": [
+          "livekit.plugins.voicefilter_lite"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "STT"
+        ],
+        "classes": [
+          "livekit.plugins.voicefilter_lite.stream.VoicefilterLiteStream",
+          "livekit.plugins.voicefilter_lite.stt.VoicefilterLiteSTT"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "STT"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 10.4
+    },
+    {
+      "name": "livekit-plugins-voxist",
+      "version": "0.12.0",
+      "summary": "LiveKit STT and TTS plugin for Voxist: real-time streaming transcription and speech synthesis",
+      "requirement": "livekit-agents>=1.8.8",
+      "released": "2026-11-02",
+      "links": {
+        "Changelog": "https://github.com/voxist/livekit-plugins-voxist/blob/main/CHANGELOG.md",
+        "Documentation": "https://github.com/voxist/livekit-plugins-voxist#readme",
+        "Homepage": "https://github.com/voxist/livekit-plugins-voxist",
+        "Issues": "https://github.com/voxist/livekit-plugins-voxist/issues",
+        "Repository": "https://github.com/voxist/livekit-plugins-voxist"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-plugins-voxist==0.12.0",
+        "packages": [
+          "livekit.plugins.voxist"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "STT",
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.voxist.stream.VoxistSTTStream",
+          "livekit.plugins.voxist.stt.VoxistSTT",
+          "livekit.plugins.voxist.tts.VoxistTTS",
+          "livekit.plugins.voxist.tts.VoxistTTSChunkedStream",
+          "livekit.plugins.voxist.tts.VoxistTTSStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "STT",
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 6.6
+    },
+    {
+      "name": "livekit-streaming-tts",
+      "version": "0.1.3",
+      "summary": "Engine-agnostic, low-latency TTS plugin for LiveKit agents. Pluggable backends: OmniVoice, Pocket TTS, Kokoro, KittenTTS, XTTS, Piper, Bark.",
+      "requirement": "livekit-agents>=0.10",
+      "released": "2026-10-26",
+      "links": {
+        "Documentation": "https://github.com/Thanush101/livekit-streaming-tts#readme",
+        "Homepage": "https://github.com/Thanush101/livekit-streaming-tts",
+        "Issues": "https://github.com/Thanush101/livekit-streaming-tts/issues"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-streaming-tts==0.1.3",
+        "packages": [
+          "livekit_streaming_tts"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [
+          {
+            "module": "livekit_streaming_tts.engines.omnivoice",
+            "type": "ModuleNotFoundError",
+            "message": "No module named 'torch'"
+          },
+          {
+            "module": "livekit_streaming_tts.engines.xtts",
+            "type": "ModuleNotFoundError",
+            "message": "No module named 'torch'"
+          }
+        ],
+        "kinds": [
+          "TTS"
+        ],
+        "classes": [
+          "livekit_streaming_tts.plugin.StreamingTTS",
+          "livekit_streaming_tts.plugin._ChunkedStream",
+          "livekit_streaming_tts.plugin._StreamingStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 12.1
+    },
+    {
+      "name": "livekit-wakeword-bench",
+      "version": "0.1.2",
+      "summary": "Generate wake word datasets (LiveKit Inference TTS + real noise) and benchmark any wake word model",
+      "requirement": "livekit-agents>=1.2",
+      "released": "2026-12-01",
+      "links": {
+        "Dataset": "https://huggingface.co/datasets/binhpham/wakeword-bench-hey-livekit",
+        "Homepage": "https://github.com/livekit/wakeword-bench",
+        "Repository": "https://github.com/livekit/wakeword-bench"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "livekit-wakeword-bench==0.1.2",
+        "packages": [
+          "livekit_wakeword_bench"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 12.1
+    },
+    {
+      "name": "maximem-synap-livekit-agents",
+      "version": "0.2.5",
+      "summary": "Synap memory integration for LiveKit Agents \u2014 preload long-term memory, record turns, expose Synap as LLM tools",
+      "requirement": "livekit-agents>=1.0",
+      "released": "2026-11-03",
+      "links": {},
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "maximem-synap-livekit-agents==0.2.5",
+        "packages": [
+          "synap_livekit_agents"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 10.5
+    },
+    {
+      "name": "memoair-livekit",
+      "version": "0.3.2",
+      "summary": "LiveKit Agent integration for MemoAir voice memory",
+      "requirement": "livekit-agents>=1.0.0",
+      "released": "2026-05-26",
+      "links": {
+        "Changelog": "https://github.com/memoair/memoair-python/blob/main/CHANGELOG.md",
+        "Documentation": "https://docs.memoair.dev/voice/integrations/livekit",
+        "Homepage": "https://memoair.dev",
+        "Repository": "https://github.com/memoair/memoair-python"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "memoair-livekit==0.3.2",
+        "packages": [
+          "memoair_livekit"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 9.2
+    },
+    {
+      "name": "parlot-instrumentation-livekit",
+      "version": "0.4.15",
+      "summary": "Parlot instrumentation for LiveKit voice AI agents \u2014 turns, handoffs, and goal completion",
+      "requirement": "livekit-agents>=1.7.0",
+      "released": "2026-11-26",
+      "links": {
+        "Changelog": "https://github.com/parlot-ai/sdk/blob/main/packages/instrumentation-livekit/CHANGELOG.md",
+        "Documentation": "https://parlot.ai/docs",
+        "Homepage": "https://parlot.ai",
+        "Issues": "https://github.com/parlot-ai/sdk/issues",
+        "Repository": "https://github.com/parlot-ai/sdk"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "parlot-instrumentation-livekit==0.4.15",
+        "packages": [
+          "parlot"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.3
+    },
+    {
+      "name": "prefactor-livekit",
+      "version": "0.1.5",
+      "summary": "LiveKit Agents integration for Prefactor observability",
+      "requirement": "livekit-agents~=1.5",
+      "released": "2026-08-13",
+      "links": {},
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "prefactor-livekit==0.1.5",
+        "packages": [
+          "prefactor_livekit"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.4
+    },
+    {
+      "name": "recall-livekit",
+      "version": "0.4.0",
+      "summary": "Typed, correctable long-term memory for LiveKit voice agents, backed by Recall by Polign",
+      "requirement": "livekit-agents<2,>=1.8",
+      "released": "2026-10-24",
+      "links": {
+        "Documentation": "https://polign.com/integrations.html",
+        "Homepage": "https://polign.com",
+        "Issues": "https://github.com/Polign/polign/issues",
+        "Repository": "https://github.com/Polign/polign"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "recall-livekit==0.4.0",
+        "packages": [
+          "recall_livekit"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 10.3
+    },
+    {
+      "name": "relaymessenger-livekit",
+      "version": "0.1.0",
+      "summary": "Relay WebRTC audio and video transport and LiveKit Agents integration for Python.",
+      "requirement": "livekit-agents<2,>=1.8",
+      "released": "2026-10-02",
+      "links": {
+        "Homepage": "https://github.com/RelayMessenger/Relay-SDK/tree/main/python/relaymessenger-livekit#readme",
+        "Repository": "https://github.com/RelayMessenger/Relay-SDK"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "relaymessenger-livekit==0.1.0",
+        "packages": [
+          "relaymessenger_livekit"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.2
+    },
+    {
+      "name": "respan-instrumentation-livekit",
+      "version": "0.4.0",
+      "summary": "Respan instrumentation plugin for LiveKit Agents",
+      "requirement": "livekit-agents<2,>=1.6.0",
+      "released": "2026-11-17",
+      "links": {},
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "respan-instrumentation-livekit==0.4.0",
+        "packages": [
+          "respan_instrumentation_livekit"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.6
+    },
+    {
+      "name": "roark-analytics-python-livekit",
+      "version": "0.1.0",
+      "summary": "Roark analytics integration for LiveKit Agents \u2014 capture call lifecycle, transcripts, tool calls, metrics, and stereo recordings from any LiveKit Agents session.",
+      "requirement": "livekit-agents<2,>=1.0",
+      "released": "2026-06-04",
+      "links": {
+        "Documentation": "https://docs.roark.ai/integrations/livekit",
+        "Homepage": "https://roark.ai",
+        "Issues": "https://github.com/roarkhq/sdk-roark-analytics-python-livekit/issues",
+        "Repository": "https://github.com/roarkhq/sdk-roark-analytics-python-livekit"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "roark-analytics-python-livekit==0.1.0",
+        "packages": [
+          "roark_analytics_python_livekit"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 9.0
+    },
+    {
+      "name": "saa-livekit-client",
+      "version": "0.4",
+      "summary": "LiveKit Agents client for SAA, the addressee layer for voice agents \u2014 gates your LiveKit voice agent to respond only to speech directed at it.",
+      "requirement": "livekit-agents>=1.0",
+      "released": "2026-09-28",
+      "links": {
+        "Changelog": "https://github.com/attenlabs/saa-sdk/blob/main/CHANGELOG.md",
+        "Documentation": "https://attentionlabs.ai/docs/integrations/livekit",
+        "Homepage": "https://attentionlabs.ai",
+        "Issues": "https://github.com/attenlabs/saa-sdk/issues",
+        "Source": "https://github.com/attenlabs/saa-sdk"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "saa-livekit-client==0.4",
+        "packages": [
+          "saa_livekit_client"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.1
+    },
+    {
+      "name": "tuner-livekit-sdk",
+      "version": "0.1.13",
+      "summary": "Automatically ingest LiveKit Agents session data into the Tuner observability API",
+      "requirement": "livekit-agents>=1.4",
+      "released": "2026-11-09",
+      "links": {
+        "Documentation": "https://docs.usetuner.ai",
+        "Homepage": "https://usetuner.ai"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "tuner-livekit-sdk==0.1.13",
+        "packages": [
+          "tuner"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.5
+    },
+    {
+      "name": "zep-livekit",
+      "version": "1.0.0",
+      "summary": "LiveKit integration for Zep",
+      "requirement": "livekit-agents[openai,silero]>=1.0.0",
+      "released": "2026-10-14",
+      "links": {
+        "Bug Tracker": "https://github.com/getzep/zep/issues",
+        "Changelog": "https://github.com/getzep/zep/blob/main/integrations/livekit/python/CHANGELOG.md",
+        "Documentation": "https://help.getzep.com/integrations/livekit",
+        "Homepage": "https://github.com/getzep/zep",
+        "Repository": "https://github.com/getzep/zep"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "zep-livekit==1.0.0",
+        "packages": [
+          "zep_livekit"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 7.0
+    },
+    {
+      "name": "zizkadb-livekit",
+      "version": "0.2.3",
+      "summary": "LiveKit Agents observer for ZizkaDB \u2014 one session per call, transcript from LiveKit (no audio stored)",
+      "requirement": "livekit-agents>=1.3.0",
+      "released": "2026-10-25",
+      "links": {
+        "Documentation": "https://db.zizka.ai/docs",
+        "Homepage": "https://db.zizka.ai",
+        "Issues": "https://github.com/ZIZKA-AI-SL/ZizkaDB/issues",
+        "Repository": "https://github.com/ZIZKA-AI-SL/ZizkaDB"
+      },
+      "probe": {
+        "livekit_agents": "1.9.0",
+        "distribution": "zizkadb-livekit==0.2.3",
+        "packages": [
+          "zizkadb_livekit"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 4.8
+    }
+  ]
+}
