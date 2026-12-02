@@ -184,7 +184,7 @@ def _prs_section(prs: dict | None) -> str:
     <div class="stat"><b>{conflicting}</b><span>with merge conflicts</span></div>
     <div class="stat"><b>{unreviewed}</b><span>not yet reviewed by LiveKit's team</span></div>
   </div>
-  <p>Most conflicts aren't the vendor's fault: every plugin PR adds a line to the same three files (the <code>livekit-agents</code> extras list, the root <code>pyproject.toml</code> and <code>uv.lock</code>), so each plugin that gets merged puts the others into conflict. Merging <code>main</code>, keeping both lines in each <code>pyproject.toml</code>, then <code>git checkout --theirs uv.lock &amp;&amp; uv lock</code> clears it.</p>
+  <p>Most of these conflicts are in <code>uv.lock</code>, where one line (<code>provides-extras</code>) holds the names of all the extras, so two PRs that each add a name collide. Each LiveKit release also raises almost every version in the <code>livekit-agents</code> extras list. On 2 December 2026, 65 of 86 plugin PRs conflicted with <code>main</code>: 62 in <code>uv.lock</code> and 46 in the extras list, many in both. To fix it, merge <code>main</code>. In a <code>pyproject.toml</code> conflict, keep <code>main</code>'s lines and add back only your own, at <code>main</code>'s version in the extras list. Then run <code>git checkout upstream/main -- uv.lock &amp;&amp; uv lock</code>, where <code>upstream</code> is livekit/agents.</p>
   <table>
     <thead><tr><th>Pull request</th><th>Waiting</th><th>State</th><th>Reviewed by LiveKit</th></tr></thead>
     <tbody>{body}
