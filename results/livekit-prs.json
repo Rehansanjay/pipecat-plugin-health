@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T05:11:54Z",
+  "checked_at": "2026-12-02T23:08:16Z",
   "pull_requests": [
     {
       "number": 3057,
@@ -431,7 +431,7 @@
       "created": "2026-09-17",
       "days": 76,
       "draft": false,
-      "mergeable": "MERGEABLE",
+      "mergeable": "CONFLICTING",
       "team_reviewers": [
         "tinalenguyen"
       ],
@@ -876,7 +876,7 @@
       "created": "2026-11-12",
       "days": 20,
       "draft": false,
-      "mergeable": "MERGEABLE",
+      "mergeable": "CONFLICTING",
       "team_reviewers": [
         "tinalenguyen"
       ],
@@ -999,7 +999,7 @@
       "created": "2026-11-21",
       "days": 11,
       "draft": false,
-      "mergeable": "CONFLICTING",
+      "mergeable": "MERGEABLE",
       "team_reviewers": [],
       "other_reviewers": []
     },
@@ -1042,7 +1042,7 @@
       "created": "2026-11-24",
       "days": 8,
       "draft": false,
-      "mergeable": "CONFLICTING",
+      "mergeable": "MERGEABLE",
       "team_reviewers": [],
       "other_reviewers": []
     },
@@ -1055,7 +1055,7 @@
       "created": "2026-11-25",
       "days": 7,
       "draft": false,
-      "mergeable": "MERGEABLE",
+      "mergeable": "CONFLICTING",
       "team_reviewers": [
         "tinalenguyen"
       ],
@@ -1083,7 +1083,7 @@
       "created": "2026-11-27",
       "days": 5,
       "draft": false,
-      "mergeable": "MERGEABLE",
+      "mergeable": "CONFLICTING",
       "team_reviewers": [],
       "other_reviewers": []
     },
@@ -1096,7 +1096,7 @@
       "created": "2026-11-28",
       "days": 4,
       "draft": false,
-      "mergeable": "MERGEABLE",
+      "mergeable": "CONFLICTING",
       "team_reviewers": [],
       "other_reviewers": []
     },
@@ -1158,6 +1158,21 @@
       "url": "https://github.com/livekit/agents/pull/8895",
       "author": "BKtensor",
       "plugin": "livekit-plugins-sophon",
+      "created": "2026-12-02",
+      "days": 0,
+      "draft": false,
+      "mergeable": "MERGEABLE",
+      "team_reviewers": [
+        "tinalenguyen"
+      ],
+      "other_reviewers": []
+    },
+    {
+      "number": 8912,
+      "title": "feat(plugins): add Stork Live avatar plugin",
+      "url": "https://github.com/livekit/agents/pull/8912",
+      "author": "jupiterspins",
+      "plugin": "livekit-plugins-stork",
       "created": "2026-12-02",
       "days": 0,
       "draft": false,

@@ -1,9 +1,9 @@
 {
   "target": "latest",
-  "livekit_agents": "1.9.0",
-  "checked_at": "2026-12-02T05:10:56Z",
+  "livekit_agents": "1.9.1",
+  "checked_at": "2026-12-02T23:04:55Z",
   "python": "3.13.18",
-  "seconds": 193,
+  "seconds": 160,
   "plugins": [
     {
       "name": "fireworks-livekit",
@@ -13,7 +13,7 @@
       "released": "2026-02-27",
       "links": {},
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "fireworks-livekit==1.1.17",
         "packages": [
           "fireworks_livekit"
@@ -33,7 +33,7 @@
       "kinds": [],
       "status": "broken",
       "reason": "import fireworks_livekit: ModuleNotFoundError: No module named 'dotenv'",
-      "seconds": 11.0
+      "seconds": 10.1
     },
     {
       "name": "fireworks-livekit-voice-agent",
@@ -43,7 +43,7 @@
       "released": "2025-07-23",
       "links": {},
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "fireworks-livekit-voice-agent==0.1.5",
         "packages": [
           "fireworks_livekit_voice_agent"
@@ -63,37 +63,7 @@
       "kinds": [],
       "status": "broken",
       "reason": "import fireworks_livekit_voice_agent: ModuleNotFoundError: No module named 'dotenv'",
-      "seconds": 10.3
-    },
-    {
-      "name": "livekit-plugins-alicloud",
-      "version": "1.6.2",
-      "summary": "Aliyun implementation for LiveKit Agents",
-      "requirement": "livekit-agents[openai]>=1.6.2",
-      "released": "2026-06-22",
-      "links": {},
-      "probe": {
-        "livekit_agents": "1.9.0",
-        "distribution": "livekit-plugins-alicloud==1.6.2",
-        "packages": [
-          "livekit.plugins.aliyun"
-        ],
-        "top_level_errors": [
-          {
-            "module": "livekit.plugins.aliyun",
-            "type": "ModuleNotFoundError",
-            "message": "No module named 'httpx'"
-          }
-        ],
-        "submodule_errors": [],
-        "kinds": [],
-        "classes": [],
-        "abstract_classes": []
-      },
-      "kinds": [],
-      "status": "broken",
-      "reason": "import livekit.plugins.aliyun: ModuleNotFoundError: No module named 'httpx'",
-      "seconds": 9.5
+      "seconds": 9.8
     },
     {
       "name": "livekit-plugins-dify",
@@ -108,7 +78,7 @@
         "Website": "https://livekit.io/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-dify==0.3.0",
         "packages": [
           "livekit.plugins.dify"
@@ -128,7 +98,7 @@
       "kinds": [],
       "status": "broken",
       "reason": "import livekit.plugins.dify: ModuleNotFoundError: No module named 'httpx'",
-      "seconds": 8.9
+      "seconds": 7.2
     },
     {
       "name": "livekit-plugins-directai",
@@ -143,7 +113,7 @@
         "Website": "https://livekit.io/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-directai==0.2.0",
         "packages": [
           "livekit.plugins.directai"
@@ -163,79 +133,7 @@
       "kinds": [],
       "status": "broken",
       "reason": "import livekit.plugins.directai: TypeError: Plugin.__init__() missing 1 required positional argument: 'package'",
-      "seconds": 9.7
-    },
-    {
-      "name": "livekit-plugins-floe-v1",
-      "version": "1.6.10",
-      "summary": "Floe metered-inference + budget-guard plugin for LiveKit Agents",
-      "requirement": "livekit-agents[openai]>=1.6.10",
-      "released": "2026-08-25",
-      "links": {
-        "Documentation": "https://floe-labs.gitbook.io/docs",
-        "Homepage": "https://floelabs.xyz",
-        "Source": "https://github.com/Floe-Labs/livekit-plugins-floe"
-      },
-      "probe": {
-        "livekit_agents": "1.9.0",
-        "distribution": "livekit-plugins-floe-v1==1.6.10",
-        "packages": [
-          "livekit.plugins.floe"
-        ],
-        "top_level_errors": [
-          {
-            "module": "livekit.plugins.floe",
-            "type": "ModuleNotFoundError",
-            "message": "No module named 'httpx'"
-          }
-        ],
-        "submodule_errors": [],
-        "kinds": [],
-        "classes": [],
-        "abstract_classes": []
-      },
-      "kinds": [],
-      "status": "broken",
-      "reason": "import livekit.plugins.floe: ModuleNotFoundError: No module named 'httpx'",
-      "seconds": 8.2
-    },
-    {
-      "name": "livekit-plugins-lehui",
-      "version": "0.0.5",
-      "summary": "Provider integrations for LiveKit Agents maintained by Lehui",
-      "requirement": "livekit-agents[openai]>=1.6.2",
-      "released": "2026-11-08",
-      "links": {},
-      "probe": {
-        "livekit_agents": "1.9.0",
-        "distribution": "livekit-plugins-lehui==0.0.5",
-        "packages": [
-          "livekit.plugins.aliyun",
-          "livekit.plugins.breezeblue"
-        ],
-        "top_level_errors": [
-          {
-            "module": "livekit.plugins.aliyun",
-            "type": "ModuleNotFoundError",
-            "message": "No module named 'httpx'"
-          }
-        ],
-        "submodule_errors": [],
-        "kinds": [
-          "TTS"
-        ],
-        "classes": [
-          "livekit.plugins.breezeblue.tts.TTS",
-          "livekit.plugins.breezeblue.tts.SynthesizeStream"
-        ],
-        "abstract_classes": []
-      },
-      "kinds": [
-        "TTS"
-      ],
-      "status": "broken",
-      "reason": "import livekit.plugins.aliyun: ModuleNotFoundError: No module named 'httpx'",
-      "seconds": 10.3
+      "seconds": 7.5
     },
     {
       "name": "livekit-plugins-nextevi",
@@ -250,7 +148,7 @@
         "Website": "https://nextevi.com"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-nextevi==0.1.0",
         "packages": [
           "livekit_nextevi"
@@ -281,7 +179,7 @@
       ],
       "status": "broken",
       "reason": "livekit_nextevi.nextevi_stt.NextEVISTTStream cannot be created, missing: _run",
-      "seconds": 10.0
+      "seconds": 7.2
     },
     {
       "name": "livekit-plugins-volcenginee",
@@ -291,7 +189,7 @@
       "released": "2026-09-23",
       "links": {},
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-volcenginee==1.8.3",
         "packages": [
           "livekit.plugins.volcengine"
@@ -311,7 +209,20 @@
       "kinds": [],
       "status": "broken",
       "reason": "import livekit.plugins.volcengine: ModuleNotFoundError: No module named 'httpx'",
-      "seconds": 11.1
+      "seconds": 9.6
+    },
+    {
+      "name": "lampgo-livekit-agent-sdk",
+      "version": "0.3.0",
+      "summary": "Business-facing Lampgo LiveKit Agent SDK.",
+      "requirement": "livekit-agents[codecs]<2,>=1.5.5",
+      "released": "2026-06-04",
+      "links": {},
+      "status": "pinned",
+      "reason": "Because all versions of lampgo-livekit-agent-sdk depend on livekit-api>=1.0.7,<2 and livekit-agents==1.9.1 depends on livekit-api>=2.0.1,<3, we can conclude that all versions of lampgo-livekit-agent-sdk and livekit-agents==1.9.1 are incompatible.",
+      "pin": "unknown",
+      "pin_reason": "would not install even with the livekit-agents pin lifted",
+      "seconds": 0.4
     },
     {
       "name": "livekit-ai-note-taker",
@@ -324,10 +235,23 @@
         "Issues": "https://github.com/abiola814/Livekit-AI-note-taker/issues"
       },
       "status": "pinned",
-      "reason": "Because livekit-ai-note-taker>=0.1.8 depends on opentelemetry-sdk>=1.34.1,<1.39 and livekit-agents==1.9.0 depends on opentelemetry-sdk>=1.45,<1.46, we can conclude that livekit-agents==1.9.0 and livekit-ai-note-taker>=0.1.8 are incompatible.",
+      "reason": "Because livekit-ai-note-taker>=0.1.8 depends on opentelemetry-sdk>=1.34.1,<1.39 and livekit-agents==1.9.1 depends on opentelemetry-sdk>=1.45,<1.46, we can conclude that livekit-agents==1.9.1 and livekit-ai-note-taker>=0.1.8 are incompatible.",
       "pin": "unknown",
       "pin_reason": "would not install even with the livekit-agents pin lifted",
-      "seconds": 0.9
+      "seconds": 0.7
+    },
+    {
+      "name": "livekit-plugins-alicloud",
+      "version": "1.6.2",
+      "summary": "Aliyun implementation for LiveKit Agents",
+      "requirement": "livekit-agents[openai]>=1.6.2",
+      "released": "2026-06-22",
+      "links": {},
+      "status": "pinned",
+      "reason": "requires livekit-agents>=2.0.0b2; livekit-agents[openai]>=1.6.2",
+      "pin": "unknown",
+      "pin_reason": "could not tell: import livekit.plugins.aliyun: ModuleNotFoundError: No module named 'httpx'",
+      "seconds": 8.0
     },
     {
       "name": "livekit-plugins-baidu",
@@ -340,7 +264,7 @@
       "reason": "requires livekit-agents==1.2.9",
       "pin": "compatible",
       "pin_reason": "imports and creates its classes; only the version range blocks it",
-      "seconds": 11.5
+      "seconds": 6.3
     },
     {
       "name": "livekit-plugins-chinese",
@@ -353,7 +277,37 @@
       "reason": "requires livekit-agents==1.1.2",
       "pin": "unknown",
       "pin_reason": "could not tell: import publish: ModuleNotFoundError: No module named 'dotenv'",
-      "seconds": 10.9
+      "seconds": 8.6
+    },
+    {
+      "name": "livekit-plugins-floe-v1",
+      "version": "1.6.10",
+      "summary": "Floe metered-inference + budget-guard plugin for LiveKit Agents",
+      "requirement": "livekit-agents[openai]>=1.6.10",
+      "released": "2026-08-25",
+      "links": {
+        "Documentation": "https://floe-labs.gitbook.io/docs",
+        "Homepage": "https://floelabs.xyz",
+        "Source": "https://github.com/Floe-Labs/livekit-plugins-floe"
+      },
+      "status": "pinned",
+      "reason": "requires livekit-agents>=2.0.0b2; livekit-agents[openai]>=1.6.10",
+      "pin": "unknown",
+      "pin_reason": "could not tell: import livekit.plugins.floe: ModuleNotFoundError: No module named 'httpx'",
+      "seconds": 7.5
+    },
+    {
+      "name": "livekit-plugins-lehui",
+      "version": "0.0.5",
+      "summary": "Provider integrations for LiveKit Agents maintained by Lehui",
+      "requirement": "livekit-agents[openai]>=1.6.2",
+      "released": "2026-11-08",
+      "links": {},
+      "status": "pinned",
+      "reason": "requires livekit-agents>=2.0.0b2; livekit-agents[openai]>=1.6.2",
+      "pin": "unknown",
+      "pin_reason": "could not tell: import livekit.plugins.aliyun: ModuleNotFoundError: No module named 'httpx'",
+      "seconds": 9.2
     },
     {
       "name": "livekit-plugins-llama-index",
@@ -371,7 +325,7 @@
       "reason": "requires livekit-agents>=0.12.20,<1.0.0",
       "pin": "unknown",
       "pin_reason": "could not tell: import livekit.plugins.llama_index: ModuleNotFoundError: No module named 'llama_index'",
-      "seconds": 11.6
+      "seconds": 8.6
     },
     {
       "name": "livekit-plugins-satham",
@@ -386,7 +340,7 @@
       "reason": "requires livekit-agents>=1.8.12,<1.9.dev0",
       "pin": "compatible",
       "pin_reason": "imports and creates its classes; only the version range blocks it",
-      "seconds": 10.6
+      "seconds": 8.1
     },
     {
       "name": "livekit-plugins-stepfun",
@@ -399,7 +353,7 @@
       "reason": "requires livekit-agents>=1.8.13,<1.9",
       "pin": "compatible",
       "pin_reason": "imports and creates its classes; only the version range blocks it",
-      "seconds": 12.2
+      "seconds": 9.7
     },
     {
       "name": "livekit-plugins-tencent",
@@ -412,7 +366,7 @@
       "reason": "requires livekit-agents==1.2.9",
       "pin": "compatible",
       "pin_reason": "imports and creates its classes; only the version range blocks it",
-      "seconds": 9.5
+      "seconds": 7.3
     },
     {
       "name": "livekit-plugins-tenms",
@@ -428,7 +382,7 @@
       "reason": "requires livekit-agents>=1.8,<1.9",
       "pin": "compatible",
       "pin_reason": "imports and creates its classes; only the version range blocks it",
-      "seconds": 10.4
+      "seconds": 8.7
     },
     {
       "name": "livekit-plugins-voicemem",
@@ -446,7 +400,7 @@
       "reason": "requires livekit-agents>=1.6.0,<1.8",
       "pin": "compatible",
       "pin_reason": "imports and creates its classes; only the version range blocks it",
-      "seconds": 10.3
+      "seconds": 8.7
     },
     {
       "name": "livekit-plugins-wuba",
@@ -459,7 +413,7 @@
       "reason": "requires livekit-agents==1.2.9",
       "pin": "compatible",
       "pin_reason": "imports and creates its classes; only the version range blocks it",
-      "seconds": 10.4
+      "seconds": 9.2
     },
     {
       "name": "livekit-plugins-xunfei",
@@ -472,7 +426,7 @@
       "reason": "requires livekit-agents==1.2.9",
       "pin": "compatible",
       "pin_reason": "imports and creates its classes; only the version range blocks it",
-      "seconds": 8.8
+      "seconds": 6.6
     },
     {
       "name": "livekit-plugins-zhipu",
@@ -485,7 +439,7 @@
       "reason": "requires livekit-agents==1.2.9",
       "pin": "unknown",
       "pin_reason": "could not tell: import livekit.plugins.zhipu: ModuleNotFoundError: No module named 'httpx'",
-      "seconds": 8.2
+      "seconds": 6.5
     },
     {
       "name": "livekit_openai_agents",
@@ -501,21 +455,21 @@
       "reason": "requires livekit-agents==1.1.3",
       "pin": "compatible",
       "pin_reason": "imports and creates its classes; only the version range blocks it",
-      "seconds": 13.2
+      "seconds": 11.6
     },
     {
       "name": "meshagent-livekit",
-      "version": "0.59.3",
+      "version": "0.59.6",
       "summary": "Livekit support for Meshagent",
       "requirement": "livekit-agents~=1.3",
-      "released": "2026-12-01",
+      "released": "2026-12-02",
       "links": {
         "Documentation": "https://docs.meshagent.com",
         "Source": "https://www.meshagent.com",
         "Website": "https://www.meshagent.com"
       },
       "status": "pinned",
-      "reason": "Because meshagent-livekit>=0.59.3 depends on livekit==1.0.20 and livekit-agents==1.9.0 depends on livekit==1.2.1, we can conclude that livekit-agents==1.9.0 and meshagent-livekit>=0.59.3 are incompatible.",
+      "reason": "Because meshagent-livekit>=0.59.6 depends on livekit-api>=1.1,<2.dev0 and livekit-agents==1.9.1 depends on livekit-api>=2.0.1,<3, we can conclude that livekit-agents==1.9.1 and meshagent-livekit>=0.59.6 are incompatible.",
       "pin": "unknown",
       "pin_reason": "would not install even with the livekit-agents pin lifted",
       "seconds": 0.8
@@ -531,7 +485,43 @@
       "reason": "requires livekit-agents==1.8.1",
       "pin": "compatible",
       "pin_reason": "imports and creates its classes; only the version range blocks it",
-      "seconds": 7.9
+      "seconds": 7.4
+    },
+    {
+      "name": "urun-livekit",
+      "version": "0.1.1",
+      "summary": "uRun realtime voice models and streaming speech-to-text for LiveKit Agents",
+      "requirement": "livekit-agents==1.8.13",
+      "released": "2026-12-02",
+      "links": {
+        "Documentation": "https://docs.urun.sh",
+        "Homepage": "https://urun.sh",
+        "Repository": "https://github.com/urun-sh/urun-livekit"
+      },
+      "status": "pinned",
+      "reason": "requires livekit-agents==1.8.13",
+      "pin": "compatible",
+      "pin_reason": "imports and creates its classes; only the version range blocks it",
+      "seconds": 6.2
+    },
+    {
+      "name": "zep-livekit",
+      "version": "1.0.0",
+      "summary": "LiveKit integration for Zep",
+      "requirement": "livekit-agents[openai,silero]>=1.0.0",
+      "released": "2026-10-14",
+      "links": {
+        "Bug Tracker": "https://github.com/getzep/zep/issues",
+        "Changelog": "https://github.com/getzep/zep/blob/main/integrations/livekit/python/CHANGELOG.md",
+        "Documentation": "https://help.getzep.com/integrations/livekit",
+        "Homepage": "https://github.com/getzep/zep",
+        "Repository": "https://github.com/getzep/zep"
+      },
+      "status": "pinned",
+      "reason": "requires livekit-agents>=2.0.0b2; livekit-agents[openai]>=1.0.0",
+      "pin": "compatible",
+      "pin_reason": "imports and creates its classes; only the version range blocks it",
+      "seconds": 6.3
     },
     {
       "name": "livekit-lkscaler",
@@ -557,7 +547,7 @@
       "links": {},
       "status": "uninstallable",
       "reason": "`pyaudio` (v0.2.14) was included because `livekit-plugins-realtimestt` (v0.1.1) depends on `realtimestt` (v1.2.0) which depends on `pyaudio`",
-      "seconds": 3.8
+      "seconds": 4.1
     },
     {
       "name": "ai-coustics-livekit-extras",
@@ -567,7 +557,7 @@
       "released": "2026-11-06",
       "links": {},
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "ai-coustics-livekit-extras==0.26.0",
         "packages": [
           "ai_coustics"
@@ -588,7 +578,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.4
+      "seconds": 9.3
     },
     {
       "name": "ai-coustics-livekit-plugin",
@@ -598,7 +588,7 @@
       "released": "2026-10-10",
       "links": {},
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "ai-coustics-livekit-plugin==0.3.0",
         "packages": [
           "livekit.plugins.ai_coustics"
@@ -619,7 +609,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.0
+      "seconds": 9.9
     },
     {
       "name": "alexein-livekit",
@@ -634,7 +624,7 @@
         "Repository": "https://github.com/Alexein-AI/sdk"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "alexein-livekit==0.3.0",
         "packages": [
           "alexein_livekit"
@@ -648,7 +638,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 12.0
+      "seconds": 10.1
     },
     {
       "name": "callva-livekit",
@@ -661,7 +651,7 @@
         "Source": "https://github.com/callva-io/callva-livekit"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "callva-livekit==0.1.74",
         "packages": [
           "callva"
@@ -675,7 +665,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 11.0
+      "seconds": 10.2
     },
     {
       "name": "dataspike-livekit-plugins",
@@ -689,7 +679,7 @@
         "Website": "https://dataspike.io/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "dataspike-livekit-plugins==1.2.17",
         "packages": [
           "livekit.plugins.dataspike"
@@ -703,7 +693,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 11.7
+      "seconds": 10.0
     },
     {
       "name": "deepslate-livekit",
@@ -717,7 +707,7 @@
         "Website": "https://deepslate.eu/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "deepslate-livekit==0.1.25",
         "packages": [
           "deepslate"
@@ -738,7 +728,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.0
+      "seconds": 10.2
     },
     {
       "name": "hindsight-livekit",
@@ -753,7 +743,7 @@
         "Repository": "https://github.com/namandidthis/hindsight-livekit"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "hindsight-livekit==0.2.0",
         "packages": [
           "hindsight_livekit"
@@ -767,7 +757,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 13.8
+      "seconds": 9.4
     },
     {
       "name": "laidline-livekit",
@@ -781,7 +771,7 @@
         "Homepage": "https://laidline.com"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "laidline-livekit==1.2.1",
         "packages": [
           "laidline_livekit"
@@ -795,44 +785,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 19.3
-    },
-    {
-      "name": "lampgo-livekit-agent-sdk",
-      "version": "0.3.0",
-      "summary": "Business-facing Lampgo LiveKit Agent SDK.",
-      "requirement": "livekit-agents[codecs]<2,>=1.5.5",
-      "released": "2026-06-04",
-      "links": {},
-      "probe": {
-        "livekit_agents": "1.9.0",
-        "distribution": "lampgo-livekit-agent-sdk==0.3.0",
-        "packages": [
-          "lampgo_livekit_agent",
-          "livekit.plugins.volcengine"
-        ],
-        "top_level_errors": [],
-        "submodule_errors": [],
-        "kinds": [
-          "STT",
-          "TTS"
-        ],
-        "classes": [
-          "livekit.plugins.volcengine.stt.STT",
-          "livekit.plugins.volcengine.stt.SpeechStream",
-          "livekit.plugins.volcengine.tts.TTS",
-          "livekit.plugins.volcengine.tts.ChunkedStream",
-          "livekit.plugins.volcengine.tts.SynthesizeStream"
-        ],
-        "abstract_classes": []
-      },
-      "kinds": [
-        "STT",
-        "TTS"
-      ],
-      "status": "ok",
-      "reason": "",
-      "seconds": 12.5
+      "seconds": 15.8
     },
     {
       "name": "livekit-agents-adapter",
@@ -847,7 +800,7 @@
         "Repository": "https://github.com/guttume/livekit_agents_adapter"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-agents-adapter==0.1.1",
         "packages": [
           "livekit_agents_adapter"
@@ -867,7 +820,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.9
+      "seconds": 7.9
     },
     {
       "name": "livekit-agents-datacircle",
@@ -881,7 +834,7 @@
         "Repository": "https://github.com/waynehamadi/livekit-agents-datacircle"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-agents-datacircle==0.1.0",
         "packages": [
           "livekit_agents_datacircle"
@@ -895,7 +848,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 11.0
+      "seconds": 8.3
     },
     {
       "name": "livekit-ai-switchboard",
@@ -909,7 +862,7 @@
         "Repository": "https://github.com/vantxlab/livekit-ai-switchboard"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-ai-switchboard==0.0.1",
         "packages": [
           "ai_switchboard"
@@ -929,11 +882,11 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.1
+      "seconds": 9.6
     },
     {
       "name": "livekit-akapulu",
-      "version": "0.1.14",
+      "version": "0.1.17",
       "summary": "LiveKit Agents avatar session that sends assistant audio to an Akapulu Labs avatar.",
       "requirement": "livekit-agents~=1.8",
       "released": "2026-12-02",
@@ -943,8 +896,8 @@
         "Repository": "https://github.com/Akapulu/livekit-akapulu"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
-        "distribution": "livekit-akapulu==0.1.14",
+        "livekit_agents": "1.9.1",
+        "distribution": "livekit-akapulu==0.1.17",
         "packages": [
           "livekit_akapulu"
         ],
@@ -957,7 +910,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 9.8
+      "seconds": 7.9
     },
     {
       "name": "livekit-blynt",
@@ -967,7 +920,7 @@
       "released": "2026-08-28",
       "links": {},
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-blynt==0.2.0",
         "packages": [
           "livekit_blynt"
@@ -988,7 +941,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.5
+      "seconds": 8.6
     },
     {
       "name": "livekit-browser",
@@ -1002,7 +955,7 @@
         "Website": "https://livekit.io/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-browser==0.1.4",
         "packages": [
           "livekit.browser"
@@ -1016,7 +969,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 9.7
+      "seconds": 8.4
     },
     {
       "name": "livekit-evals",
@@ -1031,7 +984,7 @@
         "Repository": "https://github.com/superbryndev/livekit-evals"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-evals==0.4.0",
         "packages": [
           "livekit_evals"
@@ -1045,7 +998,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 9.3
+      "seconds": 8.5
     },
     {
       "name": "livekit-flows",
@@ -1058,7 +1011,7 @@
         "Repository": "https://github.com/mateuszkulpa/livekit-flows"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-flows==0.1.0",
         "packages": [
           "livekit_flows"
@@ -1072,7 +1025,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 9.7
+      "seconds": 7.6
     },
     {
       "name": "livekit-gmicloud",
@@ -1082,7 +1035,7 @@
       "released": "2026-11-17",
       "links": {},
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-gmicloud==0.1.2",
         "packages": [
           "livekit_gmicloud"
@@ -1103,7 +1056,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.0
+      "seconds": 7.7
     },
     {
       "name": "livekit-memorysync",
@@ -1117,7 +1070,7 @@
         "Repository": "https://github.com/memorysyncio/memorysync-plugins"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-memorysync==1.1.1",
         "packages": [
           "livekit_memorysync"
@@ -1131,7 +1084,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 11.1
+      "seconds": 8.3
     },
     {
       "name": "livekit-murf",
@@ -1144,7 +1097,7 @@
         "Repository": "https://github.com/murf-ai/livekit-murf"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-murf==0.2.1",
         "packages": [
           "livekit.plugins.murf"
@@ -1170,7 +1123,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.8
+      "seconds": 7.2
     },
     {
       "name": "livekit-piopiy",
@@ -1184,7 +1137,7 @@
         "Repository": "https://github.com/telecmi/livekit-piopiy"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-piopiy==0.1.2",
         "packages": [
           "livekit_piopiy"
@@ -1198,7 +1151,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 9.8
+      "seconds": 7.7
     },
     {
       "name": "livekit-plugins-addisai",
@@ -1210,7 +1163,7 @@
         "Homepage": "https://github.com/DagmawiSolomon/livekit-plugins-addisai.git"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-addisai==0.1.2",
         "packages": [
           "livekit.plugins.addisai"
@@ -1238,7 +1191,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.5
+      "seconds": 8.6
     },
     {
       "name": "livekit-plugins-ai-coustics",
@@ -1248,7 +1201,7 @@
       "released": "2026-11-18",
       "links": {},
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-ai-coustics==0.3.6",
         "packages": [
           "livekit.plugins.ai_coustics"
@@ -1269,7 +1222,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 8.9
+      "seconds": 6.0
     },
     {
       "name": "livekit-plugins-aliyun",
@@ -1279,7 +1232,7 @@
       "released": "2026-12-01",
       "links": {},
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-aliyun==1.9.0",
         "packages": [
           "livekit.plugins.aliyun"
@@ -1314,7 +1267,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.8
+      "seconds": 7.8
     },
     {
       "name": "livekit-plugins-alkove",
@@ -1327,7 +1280,7 @@
         "Repository": "https://github.com/alkove-ai/alkove"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-alkove==2.1.0",
         "packages": [
           "livekit.plugins.alkove"
@@ -1348,7 +1301,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.5
+      "seconds": 8.2
     },
     {
       "name": "livekit-plugins-anva",
@@ -1362,7 +1315,7 @@
         "Source": "https://github.com/Anva-avatars/anva-sdk"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-anva==0.1.0",
         "packages": [
           "livekit.plugins.anva"
@@ -1376,7 +1329,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 11.6
+      "seconds": 7.9
     },
     {
       "name": "livekit-plugins-avarole",
@@ -1390,7 +1343,7 @@
         "Source": "https://github.com/Sbaig3229/livekit-plugins-avarole"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-avarole==0.1.2",
         "packages": [
           "livekit.plugins.avarole"
@@ -1404,7 +1357,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 9.4
+      "seconds": 7.7
     },
     {
       "name": "livekit-plugins-avatarioai",
@@ -1418,7 +1371,7 @@
         "Website": "https://livekit.io/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-avatarioai==1.0.22",
         "packages": [
           "livekit.plugins.avatarioai"
@@ -1432,7 +1385,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 8.1
+      "seconds": 7.1
     },
     {
       "name": "livekit-plugins-bakbak",
@@ -1448,7 +1401,7 @@
         "Source": "https://github.com/raya-voice-ai/livekit-plugins-bakbak"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-bakbak==1.0.0-rc.3",
         "packages": [
           "livekit.plugins.bakbak"
@@ -1470,7 +1423,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 8.8
+      "seconds": 7.7
     },
     {
       "name": "livekit-plugins-bodhi",
@@ -1483,7 +1436,7 @@
         "Source": "https://github.com/navana-tech/bodhi-python-sdk"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-bodhi==0.1.0",
         "packages": [
           "livekit.plugins.bodhi"
@@ -1497,7 +1450,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 9.7
+      "seconds": 7.4
     },
     {
       "name": "livekit-plugins-boson",
@@ -1511,7 +1464,7 @@
         "Source": "https://github.com/Ao-Last/livekit-plugins-extra"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-boson==0.1.0",
         "packages": [
           "livekit.plugins.boson"
@@ -1533,7 +1486,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.0
+      "seconds": 7.4
     },
     {
       "name": "livekit-plugins-bytedance",
@@ -1547,7 +1500,7 @@
         "Source": "https://github.com/Ao-Last/livekit-plugins-extra"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-bytedance==0.1.0",
         "packages": [
           "livekit.plugins.bytedance"
@@ -1572,7 +1525,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.5
+      "seconds": 7.5
     },
     {
       "name": "livekit-plugins-callyourai",
@@ -1587,7 +1540,7 @@
         "Source": "https://github.com/JonasDaWi/livekit-plugins-callyourai"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-callyourai==0.4.2",
         "packages": [
           "livekit.plugins.callyourai"
@@ -1601,14 +1554,14 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.8
+      "seconds": 9.2
     },
     {
       "name": "livekit-plugins-chariot",
-      "version": "0.1.1",
+      "version": "0.1.3",
       "summary": "Agent Framework plugin for Chariot speech-to-text and text-to-speech.",
       "requirement": "livekit-agents>=1.8.12",
-      "released": "2026-11-19",
+      "released": "2026-12-02",
       "links": {
         "Documentation": "https://docs.chariot.in/api-reference/introduction",
         "Homepage": "https://chariot.in",
@@ -1616,8 +1569,8 @@
         "Source": "https://github.com/Chariot-AI/livekit-agents/tree/feat/chariot-plugin/livekit-plugins/livekit-plugins-chariot"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
-        "distribution": "livekit-plugins-chariot==0.1.1",
+        "livekit_agents": "1.9.1",
+        "distribution": "livekit-plugins-chariot==0.1.3",
         "packages": [
           "livekit.plugins.chariot"
         ],
@@ -1642,7 +1595,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 8.4
+      "seconds": 7.8
     },
     {
       "name": "livekit-plugins-chatfx",
@@ -1655,7 +1608,7 @@
         "Homepage": "https://chatfx.com/avatar/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-chatfx==0.2.4",
         "packages": [
           "livekit.plugins.chatfx"
@@ -1669,7 +1622,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 9.3
+      "seconds": 5.7
     },
     {
       "name": "livekit-plugins-clevrlabs",
@@ -1681,7 +1634,7 @@
         "Homepage": "https://theclevr.com"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-clevrlabs==1.0.5",
         "packages": [
           "livekit.plugins.clevrlabs"
@@ -1702,7 +1655,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 18.5
+      "seconds": 12.2
     },
     {
       "name": "livekit-plugins-deepgram-flux-multi",
@@ -1716,7 +1669,7 @@
         "Website": "https://livekit.io/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-deepgram-flux-multi==1.5.1.post1",
         "packages": [
           "livekit.plugins.deepgram"
@@ -1744,7 +1697,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.0
+      "seconds": 8.2
     },
     {
       "name": "livekit-plugins-denoise",
@@ -1758,7 +1711,7 @@
         "Source": "https://github.com/jaffarjawed/livekit-plugins-denoise"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-denoise==0.1.1",
         "packages": [
           "livekit.plugins.telephony_denoise"
@@ -1772,7 +1725,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 9.6
+      "seconds": 7.7
     },
     {
       "name": "livekit-plugins-difyai",
@@ -1782,7 +1735,7 @@
       "released": "2026-12-01",
       "links": {},
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-difyai==1.9.0",
         "packages": [
           "livekit.plugins.dify"
@@ -1803,7 +1756,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.4
+      "seconds": 7.7
     },
     {
       "name": "livekit-plugins-dtln",
@@ -1818,7 +1771,7 @@
         "Repository": "https://github.com/aloware/livekit-plugins-dtln"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-dtln==0.1.8",
         "packages": [
           "livekit.plugins.dtln"
@@ -1832,7 +1785,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.6
+      "seconds": 8.2
     },
     {
       "name": "livekit-plugins-duplexjev",
@@ -1846,7 +1799,7 @@
         "Paper": "https://arxiv.org/abs/2610.02638"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-duplexjev==0.3.3",
         "packages": [
           "livekit.plugins.duplexjev"
@@ -1860,7 +1813,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 8.0
+      "seconds": 6.7
     },
     {
       "name": "livekit-plugins-duplexjev-detectors",
@@ -1870,7 +1823,7 @@
       "released": "2026-12-01",
       "links": {},
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-duplexjev-detectors==1.9.0",
         "packages": [
           "livekit.plugins.duplexjev_detectors"
@@ -1884,7 +1837,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 9.2
+      "seconds": 8.6
     },
     {
       "name": "livekit-plugins-engram",
@@ -1899,7 +1852,7 @@
         "Source": "https://github.com/lumetra-ai/engram-livekit"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-engram==0.1.1",
         "packages": [
           "livekit.plugins.engram"
@@ -1913,7 +1866,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 11.0
+      "seconds": 8.1
     },
     {
       "name": "livekit-plugins-external-turn-detector",
@@ -1927,7 +1880,7 @@
         "Website": "https://livekit.io/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-external-turn-detector==1.2.15",
         "packages": [
           "livekit.plugins.turn_detector"
@@ -1941,7 +1894,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.9
+      "seconds": 11.2
     },
     {
       "name": "livekit-plugins-facemode",
@@ -1954,7 +1907,7 @@
         "Repository": "https://github.com/facemode-by-infinitylevel/facemode-integrations"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-facemode==0.3.2",
         "packages": [
           "livekit_plugins_facemode"
@@ -1968,7 +1921,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 9.2
+      "seconds": 9.6
     },
     {
       "name": "livekit-plugins-faseeh",
@@ -1984,7 +1937,7 @@
         "Repository": "https://github.com/actualize-ae/livekit-plugins-faseeh"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-faseeh==0.1.5",
         "packages": [
           "livekit.plugins.faseeh"
@@ -2006,7 +1959,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.4
+      "seconds": 9.4
     },
     {
       "name": "livekit-plugins-flashtts",
@@ -2016,7 +1969,7 @@
       "released": "2026-12-01",
       "links": {},
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-flashtts==1.9.0",
         "packages": [
           "livekit.plugins.flashtts"
@@ -2037,7 +1990,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 8.3
+      "seconds": 8.1
     },
     {
       "name": "livekit-plugins-gandr",
@@ -2051,7 +2004,7 @@
         "Source": "https://github.com/Gandr-AI/gandr-livekit"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-gandr==0.1.2",
         "packages": [
           "livekit.plugins.gandr"
@@ -2072,7 +2025,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.6
+      "seconds": 7.4
     },
     {
       "name": "livekit-plugins-google-extended",
@@ -2085,7 +2038,7 @@
         "Source": "https://github.com/Harsh-Mahajan-Copart/livekit-plugins-google-extended"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-google-extended==0.2.1",
         "packages": [
           "livekit.plugins.google"
@@ -2124,7 +2077,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 19.6
+      "seconds": 14.5
     },
     {
       "name": "livekit-plugins-gradium-upgrade",
@@ -2138,7 +2091,7 @@
         "Website": "https://livekit.io/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-gradium-upgrade==1.5.1.post5",
         "packages": [
           "livekit.plugins.gradium"
@@ -2163,7 +2116,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.3
+      "seconds": 7.8
     },
     {
       "name": "livekit-plugins-hedra",
@@ -2177,7 +2130,7 @@
         "Website": "https://livekit.io/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-hedra==1.7.1",
         "packages": [
           "livekit.plugins.hedra"
@@ -2191,7 +2144,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 7.9
+      "seconds": 8.2
     },
     {
       "name": "livekit-plugins-hg",
@@ -2205,7 +2158,7 @@
         "Website": "https://livekit.io/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-hg==1.2.18",
         "packages": [
           "livekit.plugins.hg"
@@ -2219,7 +2172,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.3
+      "seconds": 7.1
     },
     {
       "name": "livekit-plugins-hgl",
@@ -2233,7 +2186,7 @@
         "Website": "https://livekit.io/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-hgl==1.2.20",
         "packages": [
           "livekit.plugins.hgl"
@@ -2247,7 +2200,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 8.9
+      "seconds": 6.9
     },
     {
       "name": "livekit-plugins-humanlike",
@@ -2260,7 +2213,7 @@
         "Repository": "https://github.com/HumanlikeAI/livekit-plugins-humanlike"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-humanlike==0.1.0",
         "packages": [
           "livekit"
@@ -2274,7 +2227,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 9.0
+      "seconds": 7.6
     },
     {
       "name": "livekit-plugins-hush",
@@ -2288,7 +2241,7 @@
         "Repository": "https://github.com/arpesenti/livekit-plugins-hush"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-hush==0.5.0",
         "packages": [
           "livekit.plugins.hush"
@@ -2302,7 +2255,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.7
+      "seconds": 8.4
     },
     {
       "name": "livekit-plugins-induslabs",
@@ -2316,7 +2269,7 @@
         "Website": "https://induslabs.io/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-induslabs==0.0.3",
         "packages": [
           "livekit"
@@ -2354,7 +2307,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.3
+      "seconds": 8.4
     },
     {
       "name": "livekit-plugins-knowlithic",
@@ -2364,7 +2317,7 @@
       "released": "2025-08-27",
       "links": {},
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-knowlithic==0.1.4",
         "packages": [
           "livekit.plugins.knowlithic"
@@ -2386,7 +2339,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.4
+      "seconds": 8.4
     },
     {
       "name": "livekit-plugins-kyutai-lasuite",
@@ -2400,7 +2353,7 @@
         "Website": "https://livekit.io/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-kyutai-lasuite==0.0.6",
         "packages": [
           "lasuite"
@@ -2421,7 +2374,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.2
+      "seconds": 5.6
     },
     {
       "name": "livekit-plugins-langgraph",
@@ -2436,7 +2389,7 @@
         "Repository": "https://github.com/tim-yung/livekit-plugins-langgraph"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-langgraph==0.1.1",
         "packages": [
           "livekit"
@@ -2457,7 +2410,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 15.7
+      "seconds": 13.9
     },
     {
       "name": "livekit-plugins-marbert",
@@ -2469,7 +2422,7 @@
         "Homepage": "https://github.com/azeddinshr/livekit-plugins-marbert"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-marbert==0.1.1",
         "packages": [
           "livekit.plugins"
@@ -2483,14 +2436,14 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 37.2
+      "seconds": 26.7
     },
     {
       "name": "livekit-plugins-meshlite",
-      "version": "0.2.0",
-      "summary": "MeshLite avatar for LiveKit Agents: the agent voice drives a lip-synced avatar drawn on the user's own device",
-      "requirement": "livekit-agents<2,>=1.0.0",
-      "released": "2026-11-24",
+      "version": "0.3.0",
+      "summary": "MeshLite avatar for LiveKit Agents: the agent starts a lip-synced avatar drawn on the user's own device",
+      "requirement": "livekit-agents<2,>=1.7.0",
+      "released": "2026-12-02",
       "links": {
         "Documentation": "https://github.com/meshlite-avatar/livekit-plugins-meshlite#readme",
         "Homepage": "https://meshlite.io",
@@ -2498,8 +2451,8 @@
         "Source": "https://github.com/meshlite-avatar/livekit-plugins-meshlite"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
-        "distribution": "livekit-plugins-meshlite==0.2.0",
+        "livekit_agents": "1.9.1",
+        "distribution": "livekit-plugins-meshlite==0.3.0",
         "packages": [
           "livekit.plugins.meshlite"
         ],
@@ -2512,7 +2465,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 9.2
+      "seconds": 8.1
     },
     {
       "name": "livekit-plugins-minimax-ai",
@@ -2526,7 +2479,7 @@
         "Website": "https://livekit.io/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-minimax-ai==1.9.0",
         "packages": [
           "livekit.plugins.minimax"
@@ -2548,7 +2501,49 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.2
+      "seconds": 5.6
+    },
+    {
+      "name": "livekit-plugins-moses",
+      "version": "0.1.0",
+      "summary": "Moses realtime speech-to-text (25 European languages) and text-to-speech for LiveKit Agents: hosted in Germany, nothing stored.",
+      "requirement": "livekit-agents<2,>=1.9.0",
+      "released": "2026-12-02",
+      "links": {
+        "Changelog": "https://github.com/mosesplatform/livekit-plugins-moses/blob/main/CHANGELOG.md",
+        "Documentation": "https://moses-ai.com/tts_stt/livekit.html",
+        "Homepage": "https://moses-ai.com/tts_stt/livekit.html",
+        "Pricing": "https://moses-ai.com/pricing",
+        "Repository": "https://github.com/mosesplatform/livekit-plugins-moses"
+      },
+      "probe": {
+        "livekit_agents": "1.9.1",
+        "distribution": "livekit-plugins-moses==0.1.0",
+        "packages": [
+          "livekit.plugins.moses"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [
+          "STT",
+          "TTS"
+        ],
+        "classes": [
+          "livekit.plugins.moses.stt.STT",
+          "livekit.plugins.moses.stt.SpeechStream",
+          "livekit.plugins.moses.tts.TTS",
+          "livekit.plugins.moses.tts.ChunkedStream",
+          "livekit.plugins.moses.tts.SynthesizeStream"
+        ],
+        "abstract_classes": []
+      },
+      "kinds": [
+        "STT",
+        "TTS"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 8.7
     },
     {
       "name": "livekit-plugins-munsit",
@@ -2564,7 +2559,7 @@
         "Repository": "https://github.com/CNTXTFZCO0/livekit-plugins-munsit"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-munsit==0.4.0",
         "packages": [
           "livekit.plugins.munsit"
@@ -2591,7 +2586,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.2
+      "seconds": 7.9
     },
     {
       "name": "livekit-plugins-murf-bvc",
@@ -2601,7 +2596,7 @@
       "released": "2026-12-01",
       "links": {},
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-murf-bvc==0.3.2",
         "packages": [
           "livekit.plugins.murf_bvc"
@@ -2615,7 +2610,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 8.6
+      "seconds": 9.4
     },
     {
       "name": "livekit-plugins-n8n",
@@ -2630,7 +2625,7 @@
         "Repository": "https://github.com/yourusername/livekit-plugins-n8n"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-n8n==0.1.0",
         "packages": [
           "livekit.plugins.n8n"
@@ -2651,7 +2646,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.7
+      "seconds": 5.7
     },
     {
       "name": "livekit-plugins-namo-turn-detector",
@@ -2665,7 +2660,7 @@
         "Website": "https://livekit.io/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-namo-turn-detector==1.2.22",
         "packages": [
           "livekit.plugins.namo_turn_detector"
@@ -2679,7 +2674,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 9.4
+      "seconds": 7.3
     },
     {
       "name": "livekit-plugins-oogam",
@@ -2692,7 +2687,7 @@
         "Homepage": "https://oogam.ai/integrations/livekit"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-oogam==0.1.1",
         "packages": [
           "livekit.plugins.oogam"
@@ -2720,7 +2715,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.9
+      "seconds": 10.7
     },
     {
       "name": "livekit-plugins-openai-sse",
@@ -2734,7 +2729,7 @@
         "Website": "https://livekit.io/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-openai-sse==0.1.3",
         "packages": [
           "livekit.plugins.openai_sse"
@@ -2756,7 +2751,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 6.7
+      "seconds": 6.6
     },
     {
       "name": "livekit-plugins-openai-sse-tts",
@@ -2770,7 +2765,7 @@
         "Website": "https://livekit.io/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-openai-sse-tts==0.1.0",
         "packages": [
           "livekit.plugins.openai_sse"
@@ -2792,7 +2787,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.6
+      "seconds": 9.4
     },
     {
       "name": "livekit-plugins-pinch",
@@ -2807,7 +2802,7 @@
         "Repository": "https://github.com/pinch-eng/livekit-plugins-pinch"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-pinch==0.1.0",
         "packages": [
           "livekit.plugins.pinch"
@@ -2821,7 +2816,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 9.9
+      "seconds": 9.2
     },
     {
       "name": "livekit-plugins-piper-tts",
@@ -2836,7 +2831,7 @@
         "Website": "https://livekit.io/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-piper-tts==0.1.0",
         "packages": [
           "livekit.plugins.piper_tts"
@@ -2857,7 +2852,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 7.6
+      "seconds": 8.4
     },
     {
       "name": "livekit-plugins-playai",
@@ -2871,7 +2866,7 @@
         "Website": "https://livekit.io/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-playai==1.2.15",
         "packages": [
           "livekit.plugins.playai"
@@ -2893,7 +2888,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.0
+      "seconds": 7.0
     },
     {
       "name": "livekit-plugins-pocket",
@@ -2906,7 +2901,7 @@
         "TTS server": "https://github.com/Thanush101/livekit-streaming-tts"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-pocket==0.1.2",
         "packages": [
           "livekit.plugins.pocket"
@@ -2928,7 +2923,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 8.7
+      "seconds": 6.7
     },
     {
       "name": "livekit-plugins-pyai",
@@ -2943,7 +2938,7 @@
         "Repository": "https://github.com/atomsai/pyai-speech-integrations"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-pyai==0.1.3",
         "packages": [
           "livekit.plugins.pyai"
@@ -2968,7 +2963,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.5
+      "seconds": 9.0
     },
     {
       "name": "livekit-plugins-quickdial",
@@ -2982,7 +2977,7 @@
         "Source": "https://github.com/samay-ai/livekit-plugins-quickdial"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-quickdial==0.1.4",
         "packages": [
           "livekit.plugins.quickdial"
@@ -3008,7 +3003,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.1
+      "seconds": 7.9
     },
     {
       "name": "livekit-plugins-rabel",
@@ -3021,7 +3016,7 @@
         "Website": "https://rabellabs.com/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-rabel==1.9.0.5",
         "packages": [
           "livekit.plugins.rabel"
@@ -3042,7 +3037,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 8.6
+      "seconds": 6.2
     },
     {
       "name": "livekit-plugins-rag",
@@ -3056,7 +3051,7 @@
         "Website": "https://livekit.io/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-rag==1.0.13",
         "packages": [
           "livekit.plugins.rag"
@@ -3070,7 +3065,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 8.5
+      "seconds": 8.8
     },
     {
       "name": "livekit-plugins-readaloud",
@@ -3083,7 +3078,7 @@
         "Repository": "https://github.com/tsushanth/livekit-plugins-readaloud"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-readaloud==0.1.1",
         "packages": [
           "livekit.plugins.readaloud"
@@ -3105,7 +3100,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.9
+      "seconds": 6.7
     },
     {
       "name": "livekit-plugins-realtimevad",
@@ -3120,7 +3115,7 @@
         "Source": "https://github.com/KoljaB/RealtimeVAD/tree/main/livekit-plugins-realtimevad"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-realtimevad==0.1.0",
         "packages": [
           "livekit.plugins.realtimevad"
@@ -3145,7 +3140,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.2
+      "seconds": 8.2
     },
     {
       "name": "livekit-plugins-relay-speech",
@@ -3155,7 +3150,7 @@
       "released": "2026-05-13",
       "links": {},
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-relay-speech==0.1.2",
         "packages": [
           "livekit"
@@ -3177,7 +3172,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.1
+      "seconds": 5.9
     },
     {
       "name": "livekit-plugins-reverie",
@@ -3191,7 +3186,7 @@
         "Website": "https://reverieinc.com/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-reverie==1.0.0",
         "packages": [
           "livekit.plugins.reverie"
@@ -3212,7 +3207,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 8.5
+      "seconds": 9.0
     },
     {
       "name": "livekit-plugins-rumik",
@@ -3227,7 +3222,7 @@
         "Source": "https://github.com/ira-rumik/livekit-plugins-rumik"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-rumik==0.2.3",
         "packages": [
           "livekit.plugins.rumik"
@@ -3249,7 +3244,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.6
+      "seconds": 7.9
     },
     {
       "name": "livekit-plugins-rumik-ai",
@@ -3264,7 +3259,7 @@
         "Source": "https://github.com/rumik-ai/livekit-plugins-rumik-ai"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-rumik-ai==0.2.2",
         "packages": [
           "livekit.plugins.rumik_ai"
@@ -3286,7 +3281,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 8.8
+      "seconds": 7.9
     },
     {
       "name": "livekit-plugins-saidwire",
@@ -3300,7 +3295,7 @@
         "Website": "https://saidwire.com"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-saidwire==0.1.0",
         "packages": [
           "livekit.plugins.saidwire"
@@ -3321,7 +3316,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 8.6
+      "seconds": 8.4
     },
     {
       "name": "livekit-plugins-shunyalabs",
@@ -3334,7 +3329,7 @@
         "repository": "https://github.com/Shunyalabsai/shunyalabs-python-sdk"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-shunyalabs==1.0.1",
         "packages": [
           "livekit.plugins.shunyalabs"
@@ -3360,7 +3355,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.4
+      "seconds": 6.9
     },
     {
       "name": "livekit-plugins-shunyalabsai",
@@ -3373,7 +3368,7 @@
         "repository": "https://github.com/Shunyalabsai/shunyalabs-python-sdk"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-shunyalabsai==1.1.7",
         "packages": [
           "livekit.plugins.shunyalabs"
@@ -3399,7 +3394,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 7.8
+      "seconds": 7.3
     },
     {
       "name": "livekit-plugins-slng",
@@ -3413,7 +3408,7 @@
         "Website": "https://slng.ai/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-slng==1.8.12",
         "packages": [
           "livekit.plugins.slng"
@@ -3439,7 +3434,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.8
+      "seconds": 8.4
     },
     {
       "name": "livekit-plugins-sonex",
@@ -3454,7 +3449,7 @@
         "Repository": "https://github.com/sonexlabs/livekit-plugins-sonex"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-sonex==0.2.2",
         "packages": [
           "livekit.plugins.sonex"
@@ -3475,7 +3470,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 8.7
+      "seconds": 8.0
     },
     {
       "name": "livekit-plugins-sophon",
@@ -3488,7 +3483,7 @@
         "Source": "https://github.com/adventists-ai/sophon-realtime"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-sophon==0.1.0",
         "packages": [
           "livekit.plugins.sophon"
@@ -3508,35 +3503,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.1
-    },
-    {
-      "name": "livekit-plugins-spatialreal",
-      "version": "1.8.13",
-      "summary": "Agent Framework plugin for SpatialReal Avatar",
-      "requirement": "livekit-agents>=1.6.6",
-      "released": "2026-11-18",
-      "links": {
-        "Documentation": "https://docs.spatialreal.com",
-        "Source": "https://github.com/SpatialReal-ai/livekit-plugins-spatialreal",
-        "Website": "https://www.spatialreal.ai/"
-      },
-      "probe": {
-        "livekit_agents": "1.9.0",
-        "distribution": "livekit-plugins-spatialreal==1.8.13",
-        "packages": [
-          "livekit.plugins.spatialreal"
-        ],
-        "top_level_errors": [],
-        "submodule_errors": [],
-        "kinds": [],
-        "classes": [],
-        "abstract_classes": []
-      },
-      "kinds": [],
-      "status": "ok",
-      "reason": "",
-      "seconds": 10.8
+      "seconds": 8.9
     },
     {
       "name": "livekit-plugins-sub200",
@@ -3550,7 +3517,7 @@
         "Website": "https://livekit.io/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-sub200==0.1.1",
         "packages": [
           "livekit.plugins.sub200"
@@ -3571,7 +3538,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.6
+      "seconds": 7.7
     },
     {
       "name": "livekit-plugins-talkingavatar",
@@ -3586,7 +3553,7 @@
         "Website": "https://talking-avatar.dev"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-talkingavatar==1.8.11",
         "packages": [
           "livekit.plugins.talkingavatar"
@@ -3600,7 +3567,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.4
+      "seconds": 7.8
     },
     {
       "name": "livekit-plugins-talklabs",
@@ -3615,7 +3582,7 @@
         "Repository": "https://github.com/talklabs/livekit-plugins-talklabs"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-talklabs==2.0.2",
         "packages": [
           "livekit.plugins.talklabs"
@@ -3640,7 +3607,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.0
+      "seconds": 7.5
     },
     {
       "name": "livekit-plugins-talksign",
@@ -3656,7 +3623,7 @@
         "Repository": "https://github.com/talksign/livekit-plugins-talksign"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-talksign==0.1.3",
         "packages": [
           "livekit.plugins.talksign"
@@ -3670,7 +3637,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 9.3
+      "seconds": 8.8
     },
     {
       "name": "livekit-plugins-tenvad",
@@ -3684,7 +3651,7 @@
         "Website": "https://livekit.io/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-tenvad==1.0.8",
         "packages": [
           "livekit.plugins.tenvad"
@@ -3705,7 +3672,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.7
+      "seconds": 8.4
     },
     {
       "name": "livekit-plugins-truefan",
@@ -3717,7 +3684,7 @@
         "Homepage": "https://www.truefan.ai/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-truefan==0.2.0",
         "packages": [
           "livekit.plugins.truefan"
@@ -3731,7 +3698,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 8.3
+      "seconds": 7.7
     },
     {
       "name": "livekit-plugins-tts-cache-router",
@@ -3745,7 +3712,7 @@
         "Source": "https://github.com/talqing/tts-cache-router"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-tts-cache-router==0.13.0",
         "packages": [
           "livekit.plugins.tts_cache_router"
@@ -3767,7 +3734,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 8.2
+      "seconds": 7.1
     },
     {
       "name": "livekit-plugins-turn-detection",
@@ -3781,7 +3748,7 @@
         "Website": "https://livekit.io/"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-turn-detection==1.0.1",
         "packages": [
           "livekit.plugins.turn_detection"
@@ -3795,7 +3762,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 14.8
+      "seconds": 13.2
     },
     {
       "name": "livekit-plugins-uplift",
@@ -3809,7 +3776,7 @@
         "Tracker": "https://github.com/V12Hero/livekit-plugins-uplift/issues"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-uplift==0.2.9",
         "packages": [
           "livekit.plugins.uplift"
@@ -3831,7 +3798,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.4
+      "seconds": 8.2
     },
     {
       "name": "livekit-plugins-vaakini",
@@ -3844,7 +3811,7 @@
         "Homepage": "https://vaakini.com"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-vaakini==0.1.0",
         "packages": [
           "livekit.plugins.vaakini"
@@ -3866,7 +3833,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.6
+      "seconds": 8.8
     },
     {
       "name": "livekit-plugins-valenceai",
@@ -3880,7 +3847,7 @@
         "Website": "https://getvalenceai.com"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-valenceai==0.2.1",
         "packages": [
           "livekit.plugins.valenceai"
@@ -3901,7 +3868,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.9
+      "seconds": 7.0
     },
     {
       "name": "livekit-plugins-voho",
@@ -3916,7 +3883,7 @@
         "Website": "https://voho.ai"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-voho==0.1.0",
         "packages": [
           "livekit.plugins.voho"
@@ -3942,7 +3909,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 8.4
+      "seconds": 8.3
     },
     {
       "name": "livekit-plugins-voicefilter-lite",
@@ -3954,7 +3921,7 @@
         "Homepage": "https://github.com/linsan/livekit-plugin-voicefilter-lite"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-voicefilter-lite==0.1.0",
         "packages": [
           "livekit.plugins.voicefilter_lite"
@@ -3975,7 +3942,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 12.1
+      "seconds": 9.0
     },
     {
       "name": "livekit-plugins-volcengine",
@@ -3985,7 +3952,7 @@
       "released": "2026-12-01",
       "links": {},
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-volcengine==1.9.0",
         "packages": [
           "livekit.plugins.volcengine"
@@ -4018,7 +3985,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.0
+      "seconds": 8.7
     },
     {
       "name": "livekit-plugins-voxist",
@@ -4034,7 +4001,7 @@
         "Repository": "https://github.com/voxist/livekit-plugins-voxist"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-plugins-voxist==0.12.0",
         "packages": [
           "livekit.plugins.voxist"
@@ -4060,7 +4027,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.8
+      "seconds": 7.8
     },
     {
       "name": "livekit-streaming-tts",
@@ -4074,7 +4041,7 @@
         "Issues": "https://github.com/Thanush101/livekit-streaming-tts/issues"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-streaming-tts==0.1.3",
         "packages": [
           "livekit_streaming_tts"
@@ -4107,7 +4074,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 15.9
+      "seconds": 14.4
     },
     {
       "name": "livekit-wakeword-bench",
@@ -4121,7 +4088,7 @@
         "Repository": "https://github.com/livekit/wakeword-bench"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "livekit-wakeword-bench==0.1.2",
         "packages": [
           "livekit_wakeword_bench"
@@ -4135,7 +4102,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 16.8
+      "seconds": 14.6
     },
     {
       "name": "maximem-synap-livekit-agents",
@@ -4145,7 +4112,7 @@
       "released": "2026-11-03",
       "links": {},
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "maximem-synap-livekit-agents==0.2.5",
         "packages": [
           "synap_livekit_agents"
@@ -4159,7 +4126,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.4
+      "seconds": 8.9
     },
     {
       "name": "memoair-livekit",
@@ -4174,7 +4141,7 @@
         "Repository": "https://github.com/memoair/memoair-python"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "memoair-livekit==0.3.2",
         "packages": [
           "memoair_livekit"
@@ -4188,7 +4155,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 11.3
+      "seconds": 9.0
     },
     {
       "name": "parlot-instrumentation-livekit",
@@ -4204,7 +4171,7 @@
         "Repository": "https://github.com/parlot-ai/sdk"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "parlot-instrumentation-livekit==0.4.15",
         "packages": [
           "parlot"
@@ -4218,7 +4185,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.1
+      "seconds": 8.1
     },
     {
       "name": "prefactor-livekit",
@@ -4228,7 +4195,7 @@
       "released": "2026-08-13",
       "links": {},
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "prefactor-livekit==0.1.5",
         "packages": [
           "prefactor_livekit"
@@ -4242,7 +4209,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 9.7
+      "seconds": 7.3
     },
     {
       "name": "recall-livekit",
@@ -4257,7 +4224,7 @@
         "Repository": "https://github.com/Polign/polign"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "recall-livekit==0.4.0",
         "packages": [
           "recall_livekit"
@@ -4271,7 +4238,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.8
+      "seconds": 8.5
     },
     {
       "name": "relaymessenger-livekit",
@@ -4284,7 +4251,7 @@
         "Repository": "https://github.com/RelayMessenger/Relay-SDK"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "relaymessenger-livekit==0.1.0",
         "packages": [
           "relaymessenger_livekit"
@@ -4298,7 +4265,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 12.9
+      "seconds": 11.4
     },
     {
       "name": "respan-instrumentation-livekit",
@@ -4308,7 +4275,7 @@
       "released": "2026-11-17",
       "links": {},
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "respan-instrumentation-livekit==0.4.0",
         "packages": [
           "respan_instrumentation_livekit"
@@ -4322,7 +4289,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 9.7
+      "seconds": 9.0
     },
     {
       "name": "roark-analytics-python-livekit",
@@ -4337,7 +4304,7 @@
         "Repository": "https://github.com/roarkhq/sdk-roark-analytics-python-livekit"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "roark-analytics-python-livekit==0.1.0",
         "packages": [
           "roark_analytics_python_livekit"
@@ -4351,7 +4318,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 9.1
+      "seconds": 8.3
     },
     {
       "name": "saa-livekit-client",
@@ -4367,7 +4334,7 @@
         "Source": "https://github.com/attenlabs/saa-sdk"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "saa-livekit-client==0.4",
         "packages": [
           "saa_livekit_client"
@@ -4381,7 +4348,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 8.6
+      "seconds": 7.5
     },
     {
       "name": "tuner-livekit-sdk",
@@ -4394,7 +4361,7 @@
         "Homepage": "https://usetuner.ai"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "tuner-livekit-sdk==0.1.13",
         "packages": [
           "tuner"
@@ -4408,37 +4375,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 7.9
-    },
-    {
-      "name": "zep-livekit",
-      "version": "1.0.0",
-      "summary": "LiveKit integration for Zep",
-      "requirement": "livekit-agents[openai,silero]>=1.0.0",
-      "released": "2026-10-14",
-      "links": {
-        "Bug Tracker": "https://github.com/getzep/zep/issues",
-        "Changelog": "https://github.com/getzep/zep/blob/main/integrations/livekit/python/CHANGELOG.md",
-        "Documentation": "https://help.getzep.com/integrations/livekit",
-        "Homepage": "https://github.com/getzep/zep",
-        "Repository": "https://github.com/getzep/zep"
-      },
-      "probe": {
-        "livekit_agents": "1.9.0",
-        "distribution": "zep-livekit==1.0.0",
-        "packages": [
-          "zep_livekit"
-        ],
-        "top_level_errors": [],
-        "submodule_errors": [],
-        "kinds": [],
-        "classes": [],
-        "abstract_classes": []
-      },
-      "kinds": [],
-      "status": "ok",
-      "reason": "",
-      "seconds": 8.3
+      "seconds": 7.6
     },
     {
       "name": "zizkadb-livekit",
@@ -4453,7 +4390,7 @@
         "Repository": "https://github.com/ZIZKA-AI-SL/ZizkaDB"
       },
       "probe": {
-        "livekit_agents": "1.9.0",
+        "livekit_agents": "1.9.1",
         "distribution": "zizkadb-livekit==0.2.3",
         "packages": [
           "zizkadb_livekit"
@@ -4467,7 +4404,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 7.6
+      "seconds": 4.5
     }
   ]
 }
