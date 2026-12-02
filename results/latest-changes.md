@@ -1,0 +1,3 @@
+- **deAPI** is new in the docs: ok
+- **SIPhon** is new in the docs: ok
+- **Talksign** is new in the docs: ok
