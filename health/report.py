@@ -40,6 +40,10 @@ pins), not problems talking to a provider's servers.
 
 The plugin list is read from the docs on every run, so new plugins are picked up
 automatically.
+
+**Status pages:** [Pipecat plugins](https://rehansanjay.github.io/pipecat-plugin-health/)
+and [LiveKit plugins](https://rehansanjay.github.io/pipecat-plugin-health/livekit/): one page
+per plugin, with its history and a README badge.
 """
 
 LEGEND = """\

@@ -20,6 +20,10 @@ pins), not problems talking to a provider's servers.
 The plugin list is read from the docs on every run, so new plugins are picked up
 automatically.
 
+**Status pages:** [Pipecat plugins](https://rehansanjay.github.io/pipecat-plugin-health/)
+and [LiveKit plugins](https://rehansanjay.github.io/pipecat-plugin-health/livekit/): one page
+per plugin, with its history and a README badge.
+
 ## Status
 
 - **pipecat-ai 1.17.0** (2026-12-02): 80 works, 1 partial, 6 broken, 5 needs older pipecat, 4 can't install, 1 needs a licensed SDK
