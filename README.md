@@ -26,10 +26,10 @@ per plugin, with its history and a README badge.
 
 ## Status
 
-- **pipecat-ai 1.17.0** (2026-12-02): 80 works, 1 partial, 6 broken, 5 needs older pipecat, 4 can't install, 1 needs a licensed SDK
-- **pipecat-ai main@489c175dd** (2026-12-02): 79 works, 1 partial, 6 broken, 6 needs older pipecat, 4 can't install, 1 needs a licensed SDK
+- **pipecat-ai 1.17.0** (2026-12-04): 81 works, 6 broken, 5 needs older pipecat, 4 can't install, 1 needs a licensed SDK
+- **pipecat-ai main@4563eb505** (2026-12-04): 80 works, 6 broken, 6 needs older pipecat, 4 can't install, 1 needs a licensed SDK
 
-| Plugin | Category | pipecat 1.17.0 | pipecat main@489c175dd | Why |
+| Plugin | Category | pipecat 1.17.0 | pipecat main@4563eb505 | Why |
 |---|---|---|---|---|
 | [AwaazAI](https://docs.pipecat.ai/api-reference/server/services/serializers/awaazai) | Serializers | ❌ broken | ❌ broken | import pipecat_awaazai: ImportError: cannot import name 'StartInterruptionFrame' from 'pipecat.frames.frames' |
 | [FIRE RED VAD](https://docs.pipecat.ai/api-reference/server/services/vad/fire-vad) | VAD | ❌ broken | ❌ broken | import pipecat_firered_vad: ModuleNotFoundError: FireRedVAD is not installed. |
@@ -47,7 +47,6 @@ per plugin, with its history and a README badge.
 | [PolyAI Dialog-RSN-1](https://docs.pipecat.ai/api-reference/server/services/s2s/polyai) | Realtime LLM | ⛔ can't install | ⛔ can't install | installed, but no package depending on pipecat-ai was found |
 | [Simplismart](https://docs.pipecat.ai/api-reference/server/services/llm/simplismart) | Large Language Models, Speech-to-Text, Text-to-Speech | ⛔ can't install | ⛔ can't install | Because pipecat-simplismart was not found in the package registry and you require pipecat-simplismart, we can conclude that your requirements are unsatisfiable. |
 | [Uplift AI](https://docs.pipecat.ai/api-reference/server/services/stt/upliftai) | Speech-to-Text | ⛔ can't install | ⛔ can't install | `<checkout> does not appear to be a Python project, as neither `pyproject.toml` nor `setup.py` are present in the directory — its repository has no pyproject.to |
-| [Boson Higgs Realtime](https://docs.pipecat.ai/api-reference/server/services/s2s/boson) | Realtime LLM | 🟡 partial | 🟡 partial | import pipecat_boson.realtime.llm: ImportError: cannot import name 'assert_given' from 'pipecat.services.settings' |
 | [Hecttor](https://docs.pipecat.ai/api-reference/server/services/audio-filters/hecttor) | Audio Filters | 🔒 needs a licensed SDK | 🔒 needs a licensed SDK | needs hecttor_sdk, which is not published on PyPI |
 | [.wave](https://docs.pipecat.ai/api-reference/server/services/stt/dotwave) | Speech-to-Text | ✅ works | ✅ works |  |
 | [Acefone](https://docs.pipecat.ai/api-reference/server/services/serializers/acefone) | Serializers | ✅ works | ✅ works |  |
@@ -62,6 +61,7 @@ per plugin, with its history and a README badge.
 | [Bandwidth](https://docs.pipecat.ai/api-reference/server/services/serializers/bandwidth) | Serializers | ✅ works | ✅ works |  |
 | [Beyond Presence](https://docs.pipecat.ai/api-reference/server/services/transport/beyond-presence) | Transports | ✅ works | ✅ works |  |
 | [bitHuman](https://docs.pipecat.ai/api-reference/server/services/video/bithuman) | Video | ✅ works | ✅ works |  |
+| [Boson Higgs Realtime](https://docs.pipecat.ai/api-reference/server/services/s2s/boson) | Realtime LLM | ✅ works | ✅ works |  |
 | [Chariot](https://docs.pipecat.ai/api-reference/server/services/stt/chariot) | Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
 | [ChatFX Avatar](https://docs.pipecat.ai/api-reference/server/services/video/chatfx) | Video | ✅ works | ✅ works |  |
 | [ConvoZen](https://docs.pipecat.ai/api-reference/server/services/stt/convozen) | Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |

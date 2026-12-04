@@ -1,7 +1,4 @@
-- **lampgo-livekit-agent-sdk**: ok → pinned (Because all versions of lampgo-livekit-agent-sdk depend on livekit-api>=1.0.7,<2 and livekit-agents==1.9.1 depends on livekit-api>=2.0.1,<3, we can conclude that all versions of lampgo-livekit-agent-sdk and livekit-agents==1.9.1 are incompatible.)
-- **livekit-plugins-alicloud**: broken → pinned (requires livekit-agents>=2.0.0b2; livekit-agents[openai]>=1.6.2)
-- **livekit-plugins-floe-v1**: broken → pinned (requires livekit-agents>=2.0.0b2; livekit-agents[openai]>=1.6.10)
-- **livekit-plugins-lehui**: broken → pinned (requires livekit-agents>=2.0.0b2; livekit-agents[openai]>=1.6.2)
-- **urun-livekit** is new on PyPI: pinned
-- **zep-livekit**: ok → pinned (requires livekit-agents>=2.0.0b2; livekit-agents[openai]>=1.0.0)
-- **livekit-plugins-moses** is new on PyPI: ok
+- **livekit-plugins-alicloud**: pinned → broken (import livekit.plugins.aliyun: ModuleNotFoundError: No module named 'httpx')
+- **livekit-plugins-floe-v1**: pinned → broken (import livekit.plugins.floe: ModuleNotFoundError: No module named 'httpx')
+- **livekit-plugins-lehui**: pinned → broken (import livekit.plugins.aliyun: ModuleNotFoundError: No module named 'httpx')
+- **zep-livekit**: pinned → ok

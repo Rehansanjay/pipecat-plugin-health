@@ -1,1 +1,1 @@
-- **deAPI** is new in the docs: ok
+- **Boson Higgs Realtime**: partial → ok
