@@ -1,4 +1,0 @@
-- **livekit-plugins-alicloud**: pinned → broken (import livekit.plugins.aliyun: ModuleNotFoundError: No module named 'httpx')
-- **livekit-plugins-floe-v1**: pinned → broken (import livekit.plugins.floe: ModuleNotFoundError: No module named 'httpx')
-- **livekit-plugins-lehui**: pinned → broken (import livekit.plugins.aliyun: ModuleNotFoundError: No module named 'httpx')
-- **zep-livekit**: pinned → ok
