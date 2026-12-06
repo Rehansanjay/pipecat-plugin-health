@@ -26,8 +26,8 @@ per plugin, with its history and a README badge.
 
 ## Status
 
-- **pipecat-ai 1.18.0** (2026-12-05): 80 works, 1 partial, 6 broken, 6 needs older pipecat, 4 can't install, 1 needs a licensed SDK
-- **pipecat-ai main@8ffe55125** (2026-12-05): 80 works, 1 partial, 6 broken, 6 needs older pipecat, 4 can't install, 1 needs a licensed SDK
+- **pipecat-ai 1.18.0** (2026-12-06): 80 works, 1 partial, 6 broken, 6 needs older pipecat, 4 can't install, 1 needs a licensed SDK
+- **pipecat-ai main@8ffe55125** (2026-12-06): 80 works, 1 partial, 6 broken, 6 needs older pipecat, 4 can't install, 1 needs a licensed SDK
 
 | Plugin | Category | pipecat 1.18.0 | pipecat main@8ffe55125 | Why |
 |---|---|---|---|---|

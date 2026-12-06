@@ -1,3 +1,0 @@
-- **Wavix**: ok → pinned (pins pipecat-ai[deepgram]==0.0.105; pipecat-ai==0.0.105.; pipecat-ai[deepgram]==1.17.0)
-- **Boson Higgs Realtime**: ok → partial (import pipecat_boson.realtime.llm: ImportError: cannot import name 'assert_given' from 'pipecat.services.settings')
-- **Stork Live** is new in the docs: ok

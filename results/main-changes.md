@@ -1,2 +1,0 @@
-- **Boson Higgs Realtime**: ok → partial (import pipecat_boson.realtime.llm: ImportError: cannot import name 'assert_given' from 'pipecat.services.settings')
-- **Stork Live** is new in the docs: ok
