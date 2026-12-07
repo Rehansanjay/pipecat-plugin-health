@@ -26,10 +26,10 @@ per plugin, with its history and a README badge.
 
 ## Status
 
-- **pipecat-ai 1.18.0** (2026-12-06): 80 works, 1 partial, 6 broken, 6 needs older pipecat, 4 can't install, 1 needs a licensed SDK
-- **pipecat-ai main@8ffe55125** (2026-12-06): 80 works, 1 partial, 6 broken, 6 needs older pipecat, 4 can't install, 1 needs a licensed SDK
+- **pipecat-ai 1.18.0** (2026-12-07): 82 works, 1 partial, 6 broken, 6 needs older pipecat, 4 can't install, 1 needs a licensed SDK
+- **pipecat-ai main@6e968ab83** (2026-12-07): 82 works, 1 partial, 6 broken, 6 needs older pipecat, 4 can't install, 1 needs a licensed SDK
 
-| Plugin | Category | pipecat 1.18.0 | pipecat main@8ffe55125 | Why |
+| Plugin | Category | pipecat 1.18.0 | pipecat main@6e968ab83 | Why |
 |---|---|---|---|---|
 | [AwaazAI](https://docs.pipecat.ai/api-reference/server/services/serializers/awaazai) | Serializers | ❌ broken | ❌ broken | import pipecat_awaazai: ImportError: cannot import name 'StartInterruptionFrame' from 'pipecat.frames.frames' |
 | [FIRE RED VAD](https://docs.pipecat.ai/api-reference/server/services/vad/fire-vad) | VAD | ❌ broken | ❌ broken | import pipecat_firered_vad: ModuleNotFoundError: FireRedVAD is not installed. |
@@ -62,6 +62,8 @@ per plugin, with its history and a README badge.
 | [Bandwidth](https://docs.pipecat.ai/api-reference/server/services/serializers/bandwidth) | Serializers | ✅ works | ✅ works |  |
 | [Beyond Presence](https://docs.pipecat.ai/api-reference/server/services/transport/beyond-presence) | Transports | ✅ works | ✅ works |  |
 | [bitHuman](https://docs.pipecat.ai/api-reference/server/services/video/bithuman) | Video | ✅ works | ✅ works |  |
+| [Bodhan](https://docs.pipecat.ai/api-reference/server/services/stt/bodhan) | Speech-to-Text | ✅ works | ✅ works |  |
+| [Bodhan](https://docs.pipecat.ai/api-reference/server/services/tts/bodhan) | Text-to-Speech | ✅ works | ✅ works |  |
 | [Chariot](https://docs.pipecat.ai/api-reference/server/services/stt/chariot) | Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
 | [ChatFX Avatar](https://docs.pipecat.ai/api-reference/server/services/video/chatfx) | Video | ✅ works | ✅ works |  |
 | [ConvoZen](https://docs.pipecat.ai/api-reference/server/services/stt/convozen) | Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
