@@ -1,2 +1,3 @@
-- **Bodhan** is new in the docs: ok
-- **Bodhan** is new in the docs: ok
+- **AGI One Realtime** is new in the docs: uninstallable
+- **Agnost AI** is new in the docs: ok
+- **Arize** is new in the docs: ok
