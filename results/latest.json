@@ -1,10 +1,10 @@
 {
   "target": "latest",
   "pipecat": "1.18.0",
-  "checked_at": "2026-12-08T12:06:39Z",
-  "docs_commit": "814a7c7377b97aa730d31da68fe0ad21e1bc3e62",
+  "checked_at": "2026-12-09T13:14:50Z",
+  "docs_commit": "d3e94bc1181cf7d6a3a0ba61fb803e08e5ad55c2",
   "python": "3.12.16",
-  "seconds": 73,
+  "seconds": 84,
   "plugins": [
     {
       "name": "AwaazAI",
@@ -41,7 +41,7 @@
       "source_commit": "a3cdef111dd8b04a74bb91e424bbd187b8d9d593",
       "source": "still_broken",
       "source_reason": "import pipecat_awaazai: ImportError: cannot import name 'StartInterruptionFrame' from 'pipecat.frames.frames'",
-      "seconds": 6.9
+      "seconds": 9.6
     },
     {
       "name": "FIRE RED VAD",
@@ -78,7 +78,7 @@
       "source_commit": "",
       "source": "unknown",
       "source_reason": "your-username/pipecat-firered-vad could not be read: it is missing, private or renamed",
-      "seconds": 4.4
+      "seconds": 3.8
     },
     {
       "name": "Replicate",
@@ -115,7 +115,7 @@
       "source_commit": "856c9b1055dc1cf75c681637a0714c529e5ddf61",
       "source": "still_broken",
       "source_reason": "import pipecat_replicate: ImportError: cannot import name '_NotGiven' from 'pipecat.services.settings'",
-      "seconds": 9.6
+      "seconds": 10.2
     },
     {
       "name": "Rumik AI",
@@ -152,7 +152,7 @@
       "source_commit": "3c12eb324172cf2df27c2d52f10b83510b0bf498",
       "source": "still_broken",
       "source_reason": "import pipecat_rumik: ImportError: cannot import name '_NotGiven' from 'pipecat.services.settings'",
-      "seconds": 9.9
+      "seconds": 13.4
     },
     {
       "name": "SonexLabs",
@@ -189,7 +189,7 @@
       "source_commit": "19b49a0cb2ac63493253656e13c15aea91b61b6f",
       "source": "still_broken",
       "source_reason": "import pipecat_sonex: ImportError: cannot import name '_NotGiven' from 'pipecat.services.settings'",
-      "seconds": 8.9
+      "seconds": 10.3
     },
     {
       "name": "Supertonic",
@@ -226,7 +226,7 @@
       "source_commit": "1e9799e964ea4c0dad7cde993b65c3c813a7b373",
       "source": "unknown",
       "source_reason": "could not install from source: Because pipecat-ai>=1.18.0 depends on onnxruntime>=1.24.3,<2 and tts-onnx==1.0.0 depends on onnxruntime==1.23.1, we can conclude that pipecat-ai>=1.18.0 and tts-onnx==1.0.0 are incompatible.",
-      "seconds": 4.4
+      "seconds": 5.1
     },
     {
       "name": "Giggy",
@@ -239,7 +239,7 @@
       "reason": "pins pipecat-ai[silero]==1.12.0; pipecat-ai==1.12.0; pipecat-ai==1.12.0.",
       "pin": "compatible",
       "pin_reason": "imports and constructs on this pipecat; only the pin blocks it",
-      "seconds": 4.6
+      "seconds": 5.8
     },
     {
       "name": "Giggy",
@@ -252,7 +252,7 @@
       "reason": "pins pipecat-ai[silero]==1.12.0; pipecat-ai==1.12.0; pipecat-ai==1.12.0.",
       "pin": "compatible",
       "pin_reason": "imports and constructs on this pipecat; only the pin blocks it",
-      "seconds": 5.7
+      "seconds": 5.1
     },
     {
       "name": "Maya",
@@ -265,7 +265,7 @@
       "reason": "pins pipecat-ai==1.8.1; pipecat-ai==1.8.1.",
       "pin": "compatible",
       "pin_reason": "imports and constructs on this pipecat; only the pin blocks it",
-      "seconds": 6.1
+      "seconds": 6.6
     },
     {
       "name": "Memcode",
@@ -278,7 +278,7 @@
       "reason": "pins pipecat-ai>=1.10,<1.11",
       "pin": "compatible",
       "pin_reason": "imports and constructs on this pipecat; only the pin blocks it",
-      "seconds": 3.8
+      "seconds": 5.0
     },
     {
       "name": "Oruk",
@@ -291,7 +291,7 @@
       "reason": "pins pipecat-ai>=1.8.1,<1.9",
       "pin": "compatible",
       "pin_reason": "imports and constructs on this pipecat; only the pin blocks it",
-      "seconds": 5.8
+      "seconds": 6.1
     },
     {
       "name": "Wavix",
@@ -304,7 +304,7 @@
       "reason": "pins pipecat-ai[deepgram]==0.0.105; pipecat-ai==0.0.105.; pipecat-ai[deepgram]==1.17.0",
       "pin": "compatible",
       "pin_reason": "imports and constructs on this pipecat; only the pin blocks it",
-      "seconds": 5.0
+      "seconds": 5.5
     },
     {
       "name": "AGI One Realtime",
@@ -325,7 +325,7 @@
       "distributions": [],
       "status": "uninstallable",
       "reason": "installed, but no package depending on pipecat-ai was found",
-      "seconds": 3.0
+      "seconds": 3.5
     },
     {
       "name": "Hakim",
@@ -341,7 +341,7 @@
       "source_commit": "e93a9beb9c63c3b2f8ab6ee0ea8bad007b12fad6",
       "source": "unpackaged",
       "source_reason": "the repository has no pyproject.toml or setup.py, so there is nothing to install",
-      "seconds": 1.4
+      "seconds": 1.3
     },
     {
       "name": "Simplismart",
@@ -358,7 +358,7 @@
       "source_commit": "df9cdd842d12b85ec5b41dce92d1482687745f06",
       "source": "still_broken",
       "source_reason": "import pipecat_simplismart: ImportError: cannot import name '_NotGiven' from 'pipecat.services.settings'",
-      "seconds": 9.1
+      "seconds": 10.2
     },
     {
       "name": "Uplift AI",
@@ -373,7 +373,7 @@
       "source_commit": "2565ca0954617bbfccce43e869da410c92c940c2",
       "source": "unpackaged",
       "source_reason": "the repository has no pyproject.toml or setup.py, so there is nothing to install",
-      "seconds": 1.4
+      "seconds": 1.6
     },
     {
       "name": "Boson Higgs Realtime",
@@ -404,13 +404,14 @@
       "distributions": [
         "pipecat-boson==0.1.3"
       ],
-      "status": "partial",
-      "reason": "import pipecat_boson.realtime.llm: ImportError: cannot import name 'assert_given' from 'pipecat.services.settings'",
+      "status": "unreleased",
+      "reason": "fixed in boson-ai/pipecat-boson@ffd84970d, but the release still fails: import pipecat_boson.realtime.llm: ImportError: cannot import name 'assert_given' from 'pipecat.services.settings'",
       "source_repo": "https://github.com/boson-ai/pipecat-boson",
-      "source_commit": "817a904dfaa4a07ef2ddd43e52f57de3cff140e3",
-      "source": "unknown",
-      "source_reason": "could not install from source: pins pipecat-ai>=1.4.0,<1.18; pipecat-ai>=1.4.0,<1.18.",
-      "seconds": 6.1
+      "source_commit": "ffd84970d32a5235db2d95b59c988f99253b5a87",
+      "source": "fixed",
+      "source_reason": "imports and constructs from source",
+      "released_reason": "import pipecat_boson.realtime.llm: ImportError: cannot import name 'assert_given' from 'pipecat.services.settings'",
+      "seconds": 15.7
     },
     {
       "name": "Hecttor",
@@ -443,7 +444,7 @@
       ],
       "status": "gated",
       "reason": "needs hecttor_sdk, which is not published on PyPI",
-      "seconds": 3.5
+      "seconds": 3.4
     },
     {
       "name": ".wave",
@@ -472,7 +473,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.5
+      "seconds": 4.4
     },
     {
       "name": "Acefone",
@@ -499,7 +500,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.8
+      "seconds": 6.1
     },
     {
       "name": "Agnost AI",
@@ -526,7 +527,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 7.2
+      "seconds": 6.0
     },
     {
       "name": "AirCaps AI",
@@ -555,7 +556,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.5
+      "seconds": 6.8
     },
     {
       "name": "Akapulu Labs",
@@ -584,7 +585,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.7
+      "seconds": 6.6
     },
     {
       "name": "Alkove",
@@ -613,7 +614,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 2.6
+      "seconds": 3.2
     },
     {
       "name": "Anam",
@@ -648,7 +649,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 6.0
+      "seconds": 7.1
     },
     {
       "name": "Anannas AI",
@@ -677,7 +678,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 6.6
+      "seconds": 7.4
     },
     {
       "name": "Arctan",
@@ -719,12 +720,12 @@
       "probe": {
         "pipecat": "1.18.0",
         "distributions": [
-          "openinference-instrumentation-pipecat==2.0.17",
-          "arize-otel==0.14.2"
+          "arize-otel==0.14.2",
+          "openinference-instrumentation-pipecat==2.0.17"
         ],
         "packages": [
-          "openinference",
-          "arize"
+          "arize",
+          "openinference"
         ],
         "top_level_errors": [],
         "submodule_errors": [],
@@ -732,12 +733,12 @@
         "abstract_services": []
       },
       "distributions": [
-        "openinference-instrumentation-pipecat==2.0.17",
-        "arize-otel==0.14.2"
+        "arize-otel==0.14.2",
+        "openinference-instrumentation-pipecat==2.0.17"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.7
+      "seconds": 9.6
     },
     {
       "name": "Asterisk",
@@ -769,7 +770,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.8
+      "seconds": 6.3
     },
     {
       "name": "Audrey (p99lab)",
@@ -798,7 +799,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.5
+      "seconds": 5.3
     },
     {
       "name": "Bandwidth",
@@ -825,7 +826,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.3
+      "seconds": 5.0
     },
     {
       "name": "Beyond Presence",
@@ -858,7 +859,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.6
+      "seconds": 3.9
     },
     {
       "name": "bitHuman",
@@ -887,7 +888,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.3
+      "seconds": 5.2
     },
     {
       "name": "Bodhan",
@@ -916,7 +917,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.6
+      "seconds": 5.3
     },
     {
       "name": "Bodhan",
@@ -945,7 +946,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.7
+      "seconds": 5.1
     },
     {
       "name": "Chariot",
@@ -976,7 +977,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.5
+      "seconds": 5.2
     },
     {
       "name": "ChatFX Avatar",
@@ -1005,7 +1006,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 2.9
+      "seconds": 4.2
     },
     {
       "name": "ConvoZen",
@@ -1036,7 +1037,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.8
+      "seconds": 5.3
     },
     {
       "name": "deAPI",
@@ -1069,7 +1070,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 6.2
+      "seconds": 9.6
     },
     {
       "name": "Deepdub",
@@ -1100,7 +1101,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.3
+      "seconds": 4.5
     },
     {
       "name": "didlogic",
@@ -1127,7 +1128,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.9
+      "seconds": 4.6
     },
     {
       "name": "DuplexJev Turn Analyzer",
@@ -1156,7 +1157,36 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.1
+      "seconds": 4.2
+    },
+    {
+      "name": "EmotiSense",
+      "install": "uv add pipecat-emotisense",
+      "categories": [
+        "Vision"
+      ],
+      "docs": "https://docs.pipecat.ai/api-reference/server/services/vision/emotisense",
+      "probe": {
+        "pipecat": "1.18.0",
+        "distributions": [
+          "pipecat-emotisense==0.1.0"
+        ],
+        "packages": [
+          "pipecat_emotisense"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "services": [
+          "pipecat_emotisense.service.EmotiSenseLiveService"
+        ],
+        "abstract_services": []
+      },
+      "distributions": [
+        "pipecat-emotisense==0.1.0"
+      ],
+      "status": "ok",
+      "reason": "",
+      "seconds": 3.8
     },
     {
       "name": "Finchvox",
@@ -1191,7 +1221,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.8
+      "seconds": 10.2
     },
     {
       "name": "Floe",
@@ -1234,7 +1264,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 7.6
+      "seconds": 8.5
     },
     {
       "name": "floe-guard",
@@ -1269,7 +1299,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 6.8
+      "seconds": 6.4
     },
     {
       "name": "FreeSWITCH",
@@ -1298,7 +1328,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.7
+      "seconds": 5.1
     },
     {
       "name": "Future AGI",
@@ -1325,7 +1355,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.7
+      "seconds": 8.4
     },
     {
       "name": "Gandr",
@@ -1354,7 +1384,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.0
+      "seconds": 5.0
     },
     {
       "name": "GMI Cloud",
@@ -1383,7 +1413,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 6.4
+      "seconds": 7.9
     },
     {
       "name": "GMI Cloud",
@@ -1412,7 +1442,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.7
+      "seconds": 4.7
     },
     {
       "name": "Gnani",
@@ -1446,7 +1476,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.1
+      "seconds": 5.6
     },
     {
       "name": "Harny",
@@ -1458,7 +1488,7 @@
       "probe": {
         "pipecat": "1.18.0",
         "distributions": [
-          "pipecat-harny==0.1.0"
+          "pipecat-harny==0.1.1"
         ],
         "packages": [
           "pipecat_harny"
@@ -1471,11 +1501,11 @@
         "abstract_services": []
       },
       "distributions": [
-        "pipecat-harny==0.1.0"
+        "pipecat-harny==0.1.1"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.6
+      "seconds": 4.7
     },
     {
       "name": "Kalpa",
@@ -1505,7 +1535,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.9
+      "seconds": 6.8
     },
     {
       "name": "Lokutor",
@@ -1536,7 +1566,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.1
+      "seconds": 4.6
     },
     {
       "name": "Marimba",
@@ -1599,7 +1629,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.9
+      "seconds": 5.7
     },
     {
       "name": "MCP",
@@ -1629,7 +1659,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 6.1
+      "seconds": 8.3
     },
     {
       "name": "MemorySync",
@@ -1658,7 +1688,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.1
+      "seconds": 3.4
     },
     {
       "name": "MeshLite",
@@ -1687,7 +1717,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.6
+      "seconds": 5.5
     },
     {
       "name": "Mirai",
@@ -1719,7 +1749,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 6.2
+      "seconds": 7.1
     },
     {
       "name": "MLflow",
@@ -1731,7 +1761,7 @@
       "probe": {
         "pipecat": "1.18.0",
         "distributions": [
-          "mlflow==3.18.0"
+          "mlflow==3.18.1"
         ],
         "packages": [
           "mlflow"
@@ -1742,11 +1772,11 @@
         "abstract_services": []
       },
       "distributions": [
-        "mlflow==3.18.0"
+        "mlflow==3.18.1"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 21.2
+      "seconds": 21.4
     },
     {
       "name": "Moss",
@@ -1775,7 +1805,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.8
+      "seconds": 4.0
     },
     {
       "name": "Murf AI",
@@ -1804,7 +1834,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.2
+      "seconds": 6.1
     },
     {
       "name": "Noveum Trace",
@@ -1960,7 +1990,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.9
+      "seconds": 12.2
     },
     {
       "name": "Ojin",
@@ -1990,7 +2020,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 2.9
+      "seconds": 4.3
     },
     {
       "name": "OpenInference",
@@ -2017,7 +2047,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.1
+      "seconds": 8.0
     },
     {
       "name": "Ormem",
@@ -2046,7 +2076,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.7
+      "seconds": 4.7
     },
     {
       "name": "Pinch",
@@ -2075,7 +2105,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.2
+      "seconds": 4.2
     },
     {
       "name": "Pipecat Backchannel",
@@ -2106,7 +2136,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.8
+      "seconds": 5.0
     },
     {
       "name": "Pipecat Guardrails",
@@ -2135,7 +2165,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.7
+      "seconds": 5.7
     },
     {
       "name": "Pipecat TTS Cache",
@@ -2162,7 +2192,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.0
+      "seconds": 4.7
     },
     {
       "name": "pipecat-effects",
@@ -2189,7 +2219,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 8.2
+      "seconds": 10.3
     },
     {
       "name": "Protoface",
@@ -2218,7 +2248,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.8
+      "seconds": 4.4
     },
     {
       "name": "PyAI Hear",
@@ -2249,7 +2279,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.8
+      "seconds": 5.6
     },
     {
       "name": "Quickdial",
@@ -2280,7 +2310,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.6
+      "seconds": 5.2
     },
     {
       "name": "Rabel Bell",
@@ -2307,7 +2337,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.2
+      "seconds": 5.0
     },
     {
       "name": "ReadAloud",
@@ -2336,7 +2366,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.3
+      "seconds": 7.1
     },
     {
       "name": "Respeecher",
@@ -2365,7 +2395,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.7
+      "seconds": 5.3
     },
     {
       "name": "Ringg AI",
@@ -2394,7 +2424,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.9
+      "seconds": 5.4
     },
     {
       "name": "Roark",
@@ -2421,7 +2451,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.3
+      "seconds": 3.6
     },
     {
       "name": "RTZR",
@@ -2450,7 +2480,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.4
+      "seconds": 4.6
     },
     {
       "name": "Saidwire",
@@ -2479,7 +2509,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.9
+      "seconds": 4.4
     },
     {
       "name": "SILMA AI",
@@ -2508,7 +2538,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.0
+      "seconds": 4.1
     },
     {
       "name": "SIPhon",
@@ -2520,7 +2550,7 @@
       "probe": {
         "pipecat": "1.18.0",
         "distributions": [
-          "pipecat-siphon==0.7.2"
+          "pipecat-siphon==0.7.5"
         ],
         "packages": [
           "pipecat_siphon"
@@ -2531,11 +2561,11 @@
         "abstract_services": []
       },
       "distributions": [
-        "pipecat-siphon==0.7.2"
+        "pipecat-siphon==0.7.5"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.2
+      "seconds": 5.3
     },
     {
       "name": "SLNG",
@@ -2566,7 +2596,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.9
+      "seconds": 3.8
     },
     {
       "name": "SmolVLM",
@@ -2591,7 +2621,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.4
+      "seconds": 5.3
     },
     {
       "name": "SpatialReal",
@@ -2620,7 +2650,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.8
+      "seconds": 4.5
     },
     {
       "name": "Sprag",
@@ -2654,7 +2684,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 7.0
+      "seconds": 8.1
     },
     {
       "name": "Stork Live",
@@ -2683,7 +2713,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.3
+      "seconds": 4.2
     },
     {
       "name": "Synap",
@@ -2714,7 +2744,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.8
+      "seconds": 5.5
     },
     {
       "name": "Talksign",
@@ -2743,7 +2773,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 2.7
+      "seconds": 4.1
     },
     {
       "name": "TEN VAD",
@@ -2768,7 +2798,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.3
+      "seconds": 2.9
     },
     {
       "name": "ThunderPhone",
@@ -2797,7 +2827,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.7
+      "seconds": 6.2
     },
     {
       "name": "Turn Blend",
@@ -2824,7 +2854,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.4
+      "seconds": 4.0
     },
     {
       "name": "turn-1-mini",
@@ -2853,7 +2883,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.9
+      "seconds": 5.3
     },
     {
       "name": "Typecast",
@@ -2882,7 +2912,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.1
+      "seconds": 6.0
     },
     {
       "name": "Uplift AI",
@@ -2912,7 +2942,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.6
+      "seconds": 4.4
     },
     {
       "name": "Vakyam AI",
@@ -2924,12 +2954,12 @@
       "probe": {
         "pipecat": "1.18.0",
         "distributions": [
-          "vakyamai==0.1.8",
-          "pipecat-vakyam==0.1.0"
+          "pipecat-vakyam==0.1.0",
+          "vakyamai==0.1.8"
         ],
         "packages": [
-          "vakyamai",
-          "pipecat_vakyam"
+          "pipecat_vakyam",
+          "vakyamai"
         ],
         "top_level_errors": [],
         "submodule_errors": [
@@ -2945,18 +2975,18 @@
           }
         ],
         "services": [
-          "vakyamai.pipecat.tts.VakyamTTSService",
-          "pipecat_vakyam.tts.VakyamTTSService"
+          "pipecat_vakyam.tts.VakyamTTSService",
+          "vakyamai.pipecat.tts.VakyamTTSService"
         ],
         "abstract_services": []
       },
       "distributions": [
-        "vakyamai==0.1.8",
-        "pipecat-vakyam==0.1.0"
+        "pipecat-vakyam==0.1.0",
+        "vakyamai==0.1.8"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.6
+      "seconds": 5.5
     },
     {
       "name": "Vartaloop",
@@ -2986,7 +3016,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.3
+      "seconds": 4.8
     },
     {
       "name": "Vobiz",
@@ -3014,7 +3044,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.0
+      "seconds": 4.3
     },
     {
       "name": "Voice.ai",
@@ -3043,7 +3073,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.6
+      "seconds": 4.2
     },
     {
       "name": "VoxLock",
@@ -3076,7 +3106,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.6
+      "seconds": 4.1
     },
     {
       "name": "XTTS-vLLM",
@@ -3105,7 +3135,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.9
+      "seconds": 5.7
     }
   ]
 }

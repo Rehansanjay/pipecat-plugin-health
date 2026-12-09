@@ -1,3 +1,2 @@
-- **AGI One Realtime** is new in the docs: uninstallable
-- **Agnost AI** is new in the docs: ok
-- **Arize** is new in the docs: ok
+- **Boson Higgs Realtime**: partial → unreleased (fixed in boson-ai/pipecat-boson@ffd84970d, but the release still fails: import pipecat_boson.realtime.llm: ImportError: cannot import name 'assert_given' from 'pipecat.services.settings')
+- **EmotiSense** is new in the docs: ok
