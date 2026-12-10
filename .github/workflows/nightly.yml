@@ -126,6 +126,8 @@ jobs:
             echo "no changes"
           else
             git commit -m "results: $(date -u +%Y-%m-%d)"
+            # main may have moved since checkout (a rerun, or a push during the run)
+            git pull --rebase -X theirs origin main
             git push
           fi
 
