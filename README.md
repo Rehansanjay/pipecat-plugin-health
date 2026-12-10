@@ -27,9 +27,9 @@ per plugin, with its history and a README badge.
 ## Status
 
 - **pipecat-ai 1.18.0** (2026-12-10): 86 works, 6 broken, 6 needs older pipecat, 4 can't install, 1 needs a licensed SDK, 1 fixed, not released
-- **pipecat-ai main@27439b442** (2026-12-10): 86 works, 6 broken, 6 needs older pipecat, 4 can't install, 1 needs a licensed SDK, 1 fixed, not released
+- **pipecat-ai main@661823a27** (2026-12-10): 86 works, 6 broken, 6 needs older pipecat, 4 can't install, 1 needs a licensed SDK, 1 fixed, not released
 
-| Plugin | Category | pipecat 1.18.0 | pipecat main@27439b442 | Why |
+| Plugin | Category | pipecat 1.18.0 | pipecat main@661823a27 | Why |
 |---|---|---|---|---|
 | [AwaazAI](https://docs.pipecat.ai/api-reference/server/services/serializers/awaazai) | Serializers | ❌ broken | ❌ broken | import pipecat_awaazai: ImportError: cannot import name 'StartInterruptionFrame' from 'pipecat.frames.frames' |
 | [FIRE RED VAD](https://docs.pipecat.ai/api-reference/server/services/vad/fire-vad) | VAD | ❌ broken | ❌ broken | import pipecat_firered_vad: ModuleNotFoundError: FireRedVAD is not installed. |

@@ -1,3 +1,0 @@
-- **livekit-plugins-firered-vad** is new on PyPI: ok
-- **livekit-plugins-fsmn-vad** is new on PyPI: ok
-- **livekit-plugins-trugen** is new on PyPI: ok

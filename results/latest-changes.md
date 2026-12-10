@@ -1,2 +1,0 @@
-- **PolyAI Dialog-RSN-1** is new in the docs: uninstallable
-- **AGI One Realtime** is new in the docs: ok
