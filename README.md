@@ -26,10 +26,10 @@ per plugin, with its history and a README badge.
 
 ## Status
 
-- **pipecat-ai 1.18.0** (2026-12-09): 85 works, 6 broken, 6 needs older pipecat, 4 can't install, 1 needs a licensed SDK, 1 fixed, not released
-- **pipecat-ai main@371587533** (2026-12-09): 85 works, 6 broken, 6 needs older pipecat, 4 can't install, 1 needs a licensed SDK, 1 fixed, not released
+- **pipecat-ai 1.18.0** (2026-12-10): 86 works, 6 broken, 6 needs older pipecat, 4 can't install, 1 needs a licensed SDK, 1 fixed, not released
+- **pipecat-ai main@27439b442** (2026-12-10): 86 works, 6 broken, 6 needs older pipecat, 4 can't install, 1 needs a licensed SDK, 1 fixed, not released
 
-| Plugin | Category | pipecat 1.18.0 | pipecat main@371587533 | Why |
+| Plugin | Category | pipecat 1.18.0 | pipecat main@27439b442 | Why |
 |---|---|---|---|---|
 | [AwaazAI](https://docs.pipecat.ai/api-reference/server/services/serializers/awaazai) | Serializers | ❌ broken | ❌ broken | import pipecat_awaazai: ImportError: cannot import name 'StartInterruptionFrame' from 'pipecat.frames.frames' |
 | [FIRE RED VAD](https://docs.pipecat.ai/api-reference/server/services/vad/fire-vad) | VAD | ❌ broken | ❌ broken | import pipecat_firered_vad: ModuleNotFoundError: FireRedVAD is not installed. |
@@ -43,14 +43,15 @@ per plugin, with its history and a README badge.
 | [Memcode](https://docs.pipecat.ai/api-reference/server/services/memory/memcode) | Memory | 📌 needs older pipecat | 📌 needs older pipecat | pins pipecat-ai>=1.10,<1.11 — but it imports and constructs on this pipecat; only the pin blocks it |
 | [Oruk](https://docs.pipecat.ai/api-reference/server/services/stt/oruk) | Speech-to-Text | 📌 needs older pipecat | 📌 needs older pipecat | pins pipecat-ai>=1.8.1,<1.9 — but it imports and constructs on this pipecat; only the pin blocks it |
 | [Wavix](https://docs.pipecat.ai/api-reference/server/services/serializers/wavix) | Serializers | 📌 needs older pipecat | 📌 needs older pipecat | pins pipecat-ai[deepgram]==0.0.105; pipecat-ai==0.0.105.; pipecat-ai[deepgram]==1.17.0 — but it imports and constructs on this pipecat; only the pin blocks it |
-| [AGI One Realtime](https://docs.pipecat.ai/api-reference/server/services/s2s/agione-realtime) | Realtime LLM | ⛔ can't install | ⛔ can't install | installed, but no package depending on pipecat-ai was found |
 | [Hakim](https://docs.pipecat.ai/api-reference/server/services/stt/hakim) | Speech-to-Text, Text-to-Speech | ⛔ can't install | ⛔ can't install | `<checkout> does not appear to be a Python project, as neither `pyproject.toml` nor `setup.py` are present in the directory — its repository has no pyproject.to |
+| [PolyAI Dialog-RSN-1](https://docs.pipecat.ai/api-reference/server/services/s2s/polyai) | Realtime LLM | ⛔ can't install | ⛔ can't install | installed, but no package depending on pipecat-ai was found |
 | [Simplismart](https://docs.pipecat.ai/api-reference/server/services/llm/simplismart) | Large Language Models, Speech-to-Text, Text-to-Speech | ⛔ can't install | ⛔ can't install | Because pipecat-simplismart was not found in the package registry and you require pipecat-simplismart, we can conclude that your requirements are unsatisfiable. |
 | [Uplift AI](https://docs.pipecat.ai/api-reference/server/services/stt/upliftai) | Speech-to-Text | ⛔ can't install | ⛔ can't install | `<checkout> does not appear to be a Python project, as neither `pyproject.toml` nor `setup.py` are present in the directory — its repository has no pyproject.to |
 | [Boson Higgs Realtime](https://docs.pipecat.ai/api-reference/server/services/s2s/boson) | Realtime LLM | 📦 fixed, not released | 📦 fixed, not released | fixed in boson-ai/pipecat-boson@ffd84970d, but the release still fails: import pipecat_boson.realtime.llm: ImportError: cannot import name 'assert_given' from ' |
 | [Hecttor](https://docs.pipecat.ai/api-reference/server/services/audio-filters/hecttor) | Audio Filters | 🔒 needs a licensed SDK | 🔒 needs a licensed SDK | needs hecttor_sdk, which is not published on PyPI |
 | [.wave](https://docs.pipecat.ai/api-reference/server/services/stt/dotwave) | Speech-to-Text | ✅ works | ✅ works |  |
 | [Acefone](https://docs.pipecat.ai/api-reference/server/services/serializers/acefone) | Serializers | ✅ works | ✅ works |  |
+| [AGI One Realtime](https://docs.pipecat.ai/api-reference/server/services/s2s/agione-realtime) | Realtime LLM | ✅ works | ✅ works |  |
 | [Agnost AI](https://docs.pipecat.ai/pipecat/evals/platforms/agnost) | Analytics & Monitoring | ✅ works | ✅ works |  |
 | [AirCaps AI](https://docs.pipecat.ai/api-reference/server/services/stt/aircaps) | Speech-to-Text | ✅ works | ✅ works |  |
 | [Akapulu Labs](https://docs.pipecat.ai/api-reference/server/services/video/akapulu) | Video | ✅ works | ✅ works |  |

@@ -1,2 +1,2 @@
-- **Boson Higgs Realtime**: partial → unreleased (fixed in boson-ai/pipecat-boson@ffd84970d, but the release still fails: import pipecat_boson.realtime.llm: ImportError: cannot import name 'assert_given' from 'pipecat.services.settings')
-- **EmotiSense** is new in the docs: ok
+- **PolyAI Dialog-RSN-1** is new in the docs: uninstallable
+- **AGI One Realtime** is new in the docs: ok
