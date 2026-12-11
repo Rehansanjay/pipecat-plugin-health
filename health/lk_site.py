@@ -21,7 +21,6 @@ import urllib.parse
 from pathlib import Path
 
 from health.site import (
-    AUTHOR,
     AUTHOR_URL,
     BRAND,
     LABEL,
@@ -34,7 +33,6 @@ from health.site import (
     _e,
     _head,
     _md_code,
-    _offer,
     short_error,
     slugify,
 )
@@ -131,7 +129,7 @@ def badge_markdown(r: dict) -> str:
 def _footer() -> str:
     merged = " and ".join(f'<a href="{u}">{n}</a>' for n, u in MERGED.items())
     return (
-        f'<footer><p>Maintained by <a href="{AUTHOR_URL}">{AUTHOR}</a> ({BRAND}), with fixes merged into {merged}. '
+        f'<footer><p>Maintained by <a href="{AUTHOR_URL}">{BRAND}</a>, with fixes merged into {merged}. '
         "An independent project, not affiliated with LiveKit.</p></footer>"
     )
 
@@ -241,8 +239,7 @@ def render(latest: dict, prs: dict | None, rs: list[dict]) -> str:
   <div class="cards">
     <div class="card">
       <h3>Is your plugin on this list?</h3>
-      <p>I'm Rehan, and I work as {BRAND}. I fix and maintain LiveKit and Pipecat plugins: bring a broken one up to date, keep a waiting PR mergeable, and keep it working as each release lands.</p>
-      {_offer()}
+      <p>{BRAND} fixes and maintains LiveKit and Pipecat plugins: brings a broken one up to date, keeps a waiting PR mergeable, and keeps it working as each release lands.</p>
       {contact}
     </div>
   </div>
@@ -330,8 +327,7 @@ def render_plugin(r: dict, latest: dict, prs: dict | None) -> str:
   <div class="cards">
     <div class="card">
       <h3>Maintain {_e(r["name"])}?</h3>
-      <p>I'm Rehan, and I work as {BRAND}. I fix and maintain LiveKit and Pipecat plugins: bring one up to date, keep its PR mergeable, and keep it working as each release lands.</p>
-      {_offer()}
+      <p>{BRAND} fixes and maintains LiveKit and Pipecat plugins: brings one up to date, keeps its PR mergeable, and keeps it working as each release lands.</p>
       {_contact()}
     </div>
   </div>
