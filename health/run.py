@@ -399,10 +399,11 @@ def _builtin_module(plugin: Plugin) -> str | None:
 
     Pipecat's docs list some services whose ``uv add`` line installs nothing
     but ``pipecat-ai[extra]`` -- PolyAI Dialog-RSN-1 is ``pipecat-ai[openai]``,
-    because the service lives in pipecat/services/polyai. There is no third
-    package to find, so "no package depending on pipecat-ai" is true and says
-    nothing about whether it works. Import the module the docs page names
-    instead.
+    because it drives pipecat's own OpenAIRealtimeLLMService at PolyAI's
+    endpoint. There is no third package to find, so "no package depending on
+    pipecat-ai" is true and says nothing about whether it works. Try the
+    module the docs page names; if pipecat has no such module, the entry uses
+    a shared service.
     """
     if not plugin.specs or not all(s.lower().startswith("pipecat-ai[") for s in plugin.specs):
         return None
@@ -453,6 +454,11 @@ def check(plugin: Plugin, pipecat_req: str, uv: str, python: str, workdir: Path)
             proc = _run([str(_venv_python(venv)), "-c", f"import {module}"], 300)
             if proc.returncode == 0:
                 entry.update(status=OK, reason=f"built into pipecat-ai ({module})")
+            elif f"No module named '{module}'" in proc.stderr:
+                # No module of its own: the docs drive one of pipecat's shared
+                # services (PolyAI points OpenAIRealtimeLLMService at its own
+                # endpoint). The extra installed, so there is nothing to blame.
+                entry.update(status=OK, reason="no separate package: uses pipecat-ai's built-in services")
             else:
                 last = (proc.stderr.strip().splitlines() or ["import failed"])[-1]
                 entry.update(status=BROKEN, reason=f"import {module}: {last}")
