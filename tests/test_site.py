@@ -107,3 +107,9 @@ def test_build_writes_pages_badges_and_sitemap(tmp_path):
     sm = (tmp_path / "sitemap.xml").read_text()
     assert sm.count("<loc>") == 3 and "/i/beta/" in sm
     assert 'href="i/acme/"' in (tmp_path / "index.html").read_text()
+
+
+def test_cards_name_voiceseam_without_a_person_price_or_address():
+    page = render(_latest(_p("broken", "import x: ImportError: boom")), None, offline=True)
+    assert "VoiceSeam fixes and maintains" in page and "Maintained by <a" in page
+    assert "Rehan Sanjay" not in page and "I'm Rehan" not in page and "$" not in page and "mailto:" not in page

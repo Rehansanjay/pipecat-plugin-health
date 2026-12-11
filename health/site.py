@@ -33,7 +33,7 @@ REPO_URL = "https://github.com/Rehansanjay/pipecat-plugin-health"
 # Absolute address the site is served from: canonical links, sitemap and badge URLs need it.
 SITE_URL = os.environ.get("STATUS_SITE_URL", "https://rehansanjay.github.io/pipecat-plugin-health").rstrip("/")
 CONTACT_EMAIL = os.environ.get("STATUS_CONTACT_EMAIL", "")  # set once the business address exists
-AUTHOR = "Rehan Sanjay"
+BRAND = "VoiceSeam"
 AUTHOR_URL = "https://github.com/Rehansanjay"
 MERGED = {
     "Pipecat": "https://github.com/pipecat-ai/pipecat/pulls?q=is%3Apr+author%3ARehansanjay+is%3Amerged",
@@ -270,6 +270,7 @@ pre { background:var(--card); border:1px solid var(--line); border-radius:8px; p
 .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px; }
 .card h3 { margin:0 0 6px; font-size:1.02rem; }
 .cta { display:inline-block; margin-top:6px; padding:9px 16px; border-radius:8px; background:var(--accent); color:var(--bg); text-decoration:none; font-weight:600; }
+.addr { display:inline-block; margin:6px 0 0 10px; font-weight:500; overflow-wrap:anywhere; }
 footer { margin-top:48px; color:var(--muted); font-size:.88rem; }
 @media (max-width:640px) {
   thead { display:none; } table, tbody, tr, td { display:block; width:100%; }
@@ -282,14 +283,18 @@ footer { margin-top:48px; color:var(--muted); font-size:.88rem; }
 
 def _contact() -> str:
     if CONTACT_EMAIL:
-        return f'<a class="cta" href="mailto:{_e(CONTACT_EMAIL)}?subject=Pipecat%20integration">Email me</a>'
+        # The address is also shown as text: a mailto link does nothing for readers without a mail app.
+        return (
+            f'<a class="cta" href="mailto:{_e(CONTACT_EMAIL)}?subject=Pipecat%20integration">Email me</a>'
+            f'<span class="addr">{_e(CONTACT_EMAIL)}</span>'
+        )
     return f'<a class="cta" href="{REPO_URL}/issues/new">Open an issue</a>'
 
 
 def _footer() -> str:
     merged = " and ".join(f'<a href="{u}">{n}</a>' for n, u in MERGED.items())
     return (
-        f'<footer><p>Maintained by <a href="{AUTHOR_URL}">{AUTHOR}</a>, with fixes merged into {merged}. '
+        f'<footer><p>Maintained by <a href="{AUTHOR_URL}">{BRAND}</a>, with fixes merged into {merged}. '
         "An independent project, not affiliated with Daily, Deepgram or the Pipecat team.</p></footer>"
     )
 
@@ -374,7 +379,7 @@ def render(latest: dict, main: dict | None, offline: bool = False, rs: list[dict
   <div class="cards">
     <div class="card">
       <h3>Is your integration on this list?</h3>
-      <p>I fix and maintain Pipecat and LiveKit integrations: bring a broken one up to date, add tests, and keep it working as each release lands. This check sees the break the night it happens.</p>
+      <p>{BRAND} fixes and maintains Pipecat and LiveKit integrations: brings a broken one up to date, adds tests, and keeps it working as each release lands. This check sees the break the night it happens.</p>
       {contact}
     </div>
     <div class="card">
@@ -467,7 +472,7 @@ def render_plugin(r: dict, latest: dict, main: dict | None) -> str:
   <div class="cards">
     <div class="card">
       <h3>Maintain {_e(r["name"])}?</h3>
-      <p>I fix and maintain Pipecat and LiveKit integrations: bring one up to date, add tests, and keep it working as each release lands.</p>
+      <p>{BRAND} fixes and maintains Pipecat and LiveKit integrations: brings one up to date, adds tests, and keeps it working as each release lands.</p>
       {_contact()}
     </div>
   </div>
