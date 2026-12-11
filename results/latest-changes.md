@@ -1,0 +1,2 @@
+- **Boson Higgs Realtime**: unreleased → ok
+- **PolyAI Dialog-RSN-1**: uninstallable → ok (no separate package: uses pipecat-ai's built-in services)
