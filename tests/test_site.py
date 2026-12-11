@@ -107,3 +107,11 @@ def test_build_writes_pages_badges_and_sitemap(tmp_path):
     sm = (tmp_path / "sitemap.xml").read_text()
     assert sm.count("<loc>") == 3 and "/i/beta/" in sm
     assert 'href="i/acme/"' in (tmp_path / "index.html").read_text()
+
+
+def test_offer_names_voiceseam_and_shows_the_address_as_text():
+    page = render(_latest(_p("broken", "import x: ImportError: boom")), None, offline=True)
+    assert "VoiceSeam" in page and "$250 a month" in page and "From $1,500" in page
+    assert 'href="mailto:rehanascent@gmail.com' in page
+    assert '<span class="addr">rehanascent@gmail.com</span>' in page
+    assert "Open an issue" not in page
