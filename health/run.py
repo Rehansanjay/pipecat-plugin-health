@@ -394,6 +394,22 @@ def maybe_from_source(
     return found
 
 
+def _builtin_module(plugin: Plugin) -> str | None:
+    """The pipecat module a docs entry points at, when it ships inside pipecat-ai.
+
+    Pipecat's docs list some services whose ``uv add`` line installs nothing
+    but ``pipecat-ai[extra]`` -- PolyAI Dialog-RSN-1 is ``pipecat-ai[openai]``,
+    because the service lives in pipecat/services/polyai. There is no third
+    package to find, so "no package depending on pipecat-ai" is true and says
+    nothing about whether it works. Import the module the docs page names
+    instead.
+    """
+    if not plugin.specs or not all(s.lower().startswith("pipecat-ai[") for s in plugin.specs):
+        return None
+    match = re.search(r"/api-reference/server/services/(?:[\w-]+/)*([\w-]+)/?$", plugin.docs or "")
+    return f"pipecat.services.{match.group(1).replace('-', '_')}" if match else None
+
+
 def check(plugin: Plugin, pipecat_req: str, uv: str, python: str, workdir: Path) -> dict:
     started = time.monotonic()
     venv = Path(tempfile.mkdtemp(prefix="plugin-", dir=workdir))
@@ -431,6 +447,16 @@ def check(plugin: Plugin, pipecat_req: str, uv: str, python: str, workdir: Path)
             return entry
         entry["probe"] = probe
         entry["distributions"] = probe["distributions"]
+        module = _builtin_module(plugin) if not probe["distributions"] else None
+        if module:
+            entry["builtin"] = module
+            proc = _run([str(_venv_python(venv)), "-c", f"import {module}"], 300)
+            if proc.returncode == 0:
+                entry.update(status=OK, reason=f"built into pipecat-ai ({module})")
+            else:
+                last = (proc.stderr.strip().splitlines() or ["import failed"])[-1]
+                entry.update(status=BROKEN, reason=f"import {module}: {last}")
+            return entry
         status, reason = classify(probe)
         entry.update(status=status, reason=reason)
         entry.update(maybe_from_source(plugin, status, reason, pipecat_req, uv, python, workdir))
@@ -474,7 +500,7 @@ def main() -> None:
         path = RESULTS / f"{args.target}.json"
         saved = json.loads(path.read_text(encoding="utf-8"))
         for e in saved["plugins"]:
-            if "probe" in e:
+            if "probe" in e and "builtin" not in e:
                 e["status"], e["reason"] = classify(e["probe"])
         saved["plugins"].sort(key=lambda e: (ORDER[e["status"]], e["name"].lower()))
         path.write_text(json.dumps(saved, indent=2) + "\n", encoding="utf-8")
