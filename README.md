@@ -26,10 +26,10 @@ per plugin, with its history and a README badge.
 
 ## Status
 
-- **pipecat-ai 1.18.0** (2026-12-12): 88 works, 6 broken, 6 needs older pipecat, 3 can't install, 1 needs a licensed SDK
-- **pipecat-ai main@b3f419d44** (2026-12-12): 88 works, 6 broken, 6 needs older pipecat, 3 can't install, 1 needs a licensed SDK
+- **pipecat-ai 1.18.0** (2026-12-13): 89 works, 6 broken, 6 needs older pipecat, 3 can't install, 1 needs a licensed SDK
+- **pipecat-ai main@86d7841f8** (2026-12-13): 89 works, 6 broken, 6 needs older pipecat, 3 can't install, 1 needs a licensed SDK
 
-| Plugin | Category | pipecat 1.18.0 | pipecat main@b3f419d44 | Why |
+| Plugin | Category | pipecat 1.18.0 | pipecat main@86d7841f8 | Why |
 |---|---|---|---|---|
 | [AwaazAI](https://docs.pipecat.ai/api-reference/server/services/serializers/awaazai) | Serializers | ❌ broken | ❌ broken | import pipecat_awaazai: ImportError: cannot import name 'StartInterruptionFrame' from 'pipecat.frames.frames' |
 | [FIRE RED VAD](https://docs.pipecat.ai/api-reference/server/services/vad/fire-vad) | VAD | ❌ broken | ❌ broken | import pipecat_firered_vad: ModuleNotFoundError: FireRedVAD is not installed. |
@@ -74,6 +74,7 @@ per plugin, with its history and a README badge.
 | [didlogic](https://docs.pipecat.ai/api-reference/server/services/serializers/didlogic) | Serializers | ✅ works | ✅ works |  |
 | [DuplexJev Turn Analyzer](https://docs.pipecat.ai/api-reference/server/extensions/pipecat-duplexjev) | Extensions | ✅ works | ✅ works |  |
 | [EmotiSense](https://docs.pipecat.ai/api-reference/server/services/vision/emotisense) | Vision | ✅ works | ✅ works |  |
+| [Familiar-1](https://docs.pipecat.ai/api-reference/server/services/s2s/familiar) | Realtime LLM | ✅ works | ✅ works |  |
 | [Finchvox](https://docs.pipecat.ai/api-reference/server/services/analytics/finchvox) | Analytics & Monitoring | ✅ works | ✅ works |  |
 | [Floe](https://docs.pipecat.ai/api-reference/server/services/llm/floe) | Large Language Models, Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
 | [floe-guard](https://docs.pipecat.ai/api-reference/server/services/analytics/floe) | Analytics & Monitoring | ✅ works | ✅ works |  |
