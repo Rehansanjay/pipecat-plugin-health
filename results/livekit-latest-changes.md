@@ -1,2 +1,2 @@
-- **livekit-plugins-klyvo** is new on PyPI: ok
-- **livekit-plugins-lingospeak** is new on PyPI: ok
+- **livekit-plugins-fanar** is new on PyPI: ok
+- **livekit-plugins-plotweaver** is new on PyPI: ok
