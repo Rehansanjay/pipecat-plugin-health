@@ -1,4 +1,4 @@
-from health.site import explain, render
+from health.site import explain, render, title_detail
 
 
 def _p(status, reason="", **kw):
@@ -107,3 +107,14 @@ def test_build_writes_pages_badges_and_sitemap(tmp_path):
     sm = (tmp_path / "sitemap.xml").read_text()
     assert sm.count("<loc>") == 3 and "/i/beta/" in sm
     assert 'href="i/acme/"' in (tmp_path / "index.html").read_text()
+
+
+def test_an_old_release_installed_because_of_a_pin_is_explained():
+    plugin = {
+        "status": "pinned",
+        "reason": "0.0.4 pins pipecat-ai[daily]==0.0.97; installing it gives the older 0.0.1 instead",
+        "pin": "unknown",
+    }
+
+    assert "gives an old release" in explain(plugin)
+    assert title_detail(plugin) == "requires pipecat-ai==0.0.97"

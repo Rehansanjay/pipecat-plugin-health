@@ -280,3 +280,76 @@ def test_a_method_pipecat_cannot_call_is_broken():
 
     assert status == BROKEN
     assert reason == "pipecat_x.XTTSService.run_tts(text) fails when pipecat calls it with (text, context_id)"
+
+
+BEY = Plugin("Beyond Presence", ["pipecat-ai-bey"], "uv add pipecat-ai-bey")
+PIN_ERROR = (
+    "  × No solution found when resolving dependencies:\n"
+    "  ╰─▶ Because pipecat-ai-bey==0.0.4 depends on pipecat-ai[daily]==0.0.97 and you require "
+    "pipecat-ai==1.18.0, we can conclude that your requirements are unsatisfiable."
+)
+
+
+def _newest(monkeypatch, plugin, got, newest, returncode=1, stderr=PIN_ERROR):
+    """Run newest_release_pin with PyPI and uv faked. Returns the answer and the uv commands."""
+    calls = []
+
+    def fake_run(cmd, timeout):
+        calls.append(cmd)
+        return types.SimpleNamespace(returncode=returncode, stderr=stderr, stdout="")
+
+    monkeypatch.setattr(run, "_get_json", lambda url: {"info": {"version": newest}})
+    monkeypatch.setattr(run, "_run", fake_run)
+    probe = {"distributions": [f"pipecat-ai-bey=={got}"]}
+    return run.newest_release_pin(plugin, probe, "pipecat-ai==1.18.0", "uv", Path("v")), calls
+
+
+def test_falling_back_to_an_old_release_is_reported(monkeypatch):
+    """pipecat-ai-bey 0.0.4 pins pipecat 0.0.97, so the resolver quietly installs 0.0.1."""
+    found, _ = _newest(monkeypatch, BEY, "0.0.1", "0.0.4")
+
+    assert found == (
+        "pipecat-ai-bey==0.0.4",
+        "0.0.4 pins pipecat-ai[daily]==0.0.97; installing it gives the older 0.0.1 instead",
+    )
+
+
+def test_the_newest_release_needs_no_second_look(monkeypatch):
+    assert _newest(monkeypatch, BEY, "0.0.4", "0.0.4") == (None, [])
+
+
+def test_an_older_release_is_fine_when_the_newest_would_install(monkeypatch):
+    """Published since the install, for example. Nothing is holding users back."""
+    found, calls = _newest(monkeypatch, BEY, "0.0.3", "0.0.4", returncode=0)
+
+    assert found is None
+    assert "--dry-run" in calls[0]
+
+
+def test_an_older_release_for_another_reason_is_not_called_a_pin(monkeypatch):
+    found, _ = _newest(monkeypatch, BEY, "0.0.1", "0.0.4", stderr="error: Failed to build `x`")
+
+    assert found is None
+
+
+@pytest.mark.parametrize("spec", ["pipecat-ai-bey==0.0.1", "git+https://github.com/bey-dev/pipecat-bey"])
+def test_a_version_the_docs_chose_is_left_alone(monkeypatch, spec):
+    assert _newest(monkeypatch, Plugin("B", [spec], ""), "0.0.1", "0.0.4") == (None, [])
+
+
+def test_a_service_that_never_loaded_is_not_called_compatible(monkeypatch, tmp_path):
+    """pipecat_bey imports while pipecat_bey.transport, which holds the service, does not."""
+    probe = _probe("") | {
+        "top_level_errors": [],
+        "services": [],
+        "submodule_errors": [
+            {"module": "pipecat_x.t", "type": "ModuleNotFoundError", "message": "No module named 'd'"}
+        ],
+    }
+    out = tmp_path / "probe.json"
+    out.write_text(json.dumps(probe), encoding="utf-8")
+    monkeypatch.setattr(run, "_run", lambda cmd, timeout: types.SimpleNamespace(returncode=0, stderr="", stdout=""))
+
+    found = run.behind_the_pin(BEY, "pipecat-ai==1.18.0", "uv", "python", tmp_path, out)
+
+    assert found["pin"] == "unknown"
