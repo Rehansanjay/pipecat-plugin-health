@@ -55,7 +55,7 @@ LEGEND = """\
 | ✅ works | Installs with that Pipecat version, imports, and all its services can be created and called by Pipecat |
 | 🟡 partial | The main package imports, but one of its submodules fails to import |
 | ❌ broken | Installs, but importing it fails, or one of its services can't be created |
-| 📌 needs older pipecat | Its version pin rules out that Pipecat version, so it can't be installed alongside it |
+| 📌 needs older pipecat | The newest release rules out that Pipecat version: it won't install, or an older one does |
 | ⛔ can't install | The published install command fails (e.g. the package isn't on PyPI) |
 | 🔒 needs a licensed SDK | Needs a vendor SDK distributed by licence, not published. Not a fault |
 | 📦 fixed, not released | The release fails, but the plugin's own source works. It needs a release, not a patch |

@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import concurrent.futures as cf
+import dataclasses
 import datetime as dt
 import functools
 import json
@@ -240,6 +241,10 @@ def behind_the_pin(plugin: Plugin, pipecat_req: str, uv: str, python: str, venv:
         return {"pin": "incompatible", "pin_reason": f"{a['class']} cannot be created, missing: {missing}"}
     if reason := _signature_reason(probe):
         return {"pin": "incompatible", "pin_reason": reason}
+    if probe["submodule_errors"] and not probe["services"]:
+        # The module holding the service never loaded, so nothing was checked.
+        e = probe["submodule_errors"][0]
+        return {"pin": "unknown", "pin_reason": f"could not tell: {e['message']}"}
     return {"pin": "compatible", "pin_reason": "imports and constructs on this pipecat; only the pin blocks it"}
 
 
@@ -423,6 +428,43 @@ def _builtin_module(plugin: Plugin) -> str | None:
     return f"pipecat.services.{match.group(1).replace('-', '_')}" if match else None
 
 
+def newest_release_pin(plugin: Plugin, probe: dict, pipecat_req: str, uv: str, venv: Path) -> tuple[str, str] | None:
+    """(newest requirement, reason) when the installer fell back to an old release because of a pin.
+
+    When only a plugin's newer releases pin pipecat-ai, the resolver does not
+    fail: it walks back to the last release without that pin. pipecat-ai-bey
+    0.0.4 needs pipecat-ai==0.0.97, so beside pipecat 1.18 users get 0.0.1, and
+    checking that one as if it were the plugin hid the problem.
+
+    Being behind is not enough on its own. A release can be minutes old, or
+    held back by some unrelated package, so the newest one has to be refused
+    for its pipecat pin before this says anything.
+    """
+    installed = dict(d.split("==", 1) for d in probe.get("distributions") or [] if "==" in d)
+    installed = {_canonical(name): version for name, version in installed.items()}
+    for spec in plugin.specs:
+        name = project_name(spec)
+        got = installed.get(_canonical(name)) if name else None
+        # A URL, or a version the docs chose themselves, is not the resolver's pick.
+        if not got or re.search(r"[<>=!~@]|://", spec):
+            continue
+        try:
+            newest = _get_json(f"https://pypi.org/pypi/{name}/json")["info"]["version"]
+        except (urllib.error.URLError, OSError, ValueError, KeyError):
+            continue
+        if newest == got:
+            continue
+        requirement = f"{spec}=={newest}"
+        command = [uv, "pip", "install", "--dry-run", "--torch-backend", "cpu", "--python", str(_venv_python(venv))]
+        proc = _run([*command, pipecat_req, requirement], 300)
+        if proc.returncode == 0:
+            continue
+        status, why = _install_failure(proc.stderr)
+        if status == PINNED:
+            return requirement, f"{newest} {why}; installing it gives the older {got} instead"
+    return None
+
+
 def check(plugin: Plugin, pipecat_req: str, uv: str, python: str, workdir: Path) -> dict:
     started = time.monotonic()
     venv = Path(tempfile.mkdtemp(prefix="plugin-", dir=workdir))
@@ -475,6 +517,14 @@ def check(plugin: Plugin, pipecat_req: str, uv: str, python: str, workdir: Path)
                 last = (proc.stderr.strip().splitlines() or ["import failed"])[-1]
                 entry.update(status=BROKEN, reason=f"import {module}: {last}")
             return entry
+        if pinned := newest_release_pin(plugin, probe, pipecat_req, uv, venv):
+            requirement, reason = pinned
+            entry.update(status=PINNED, reason=reason)
+            shutil.rmtree(venv, ignore_errors=True)
+            _run([uv, "venv", str(venv), "--python", python, "--quiet", "--allow-existing"], 300)
+            newest = dataclasses.replace(plugin, specs=[requirement])
+            entry.update(behind_the_pin(newest, pipecat_req, uv, python, venv, out))
+            return entry
         status, reason = classify(probe)
         entry.update(status=status, reason=reason)
         entry.update(maybe_from_source(plugin, status, reason, pipecat_req, uv, python, workdir))
@@ -518,7 +568,8 @@ def main() -> None:
         path = RESULTS / f"{args.target}.json"
         saved = json.loads(path.read_text(encoding="utf-8"))
         for e in saved["plugins"]:
-            if "probe" in e and "builtin" not in e:
+            # A pinned row with a probe holds the old release the installer fell back to.
+            if "probe" in e and "builtin" not in e and e["status"] != PINNED:
                 e["status"], e["reason"] = classify(e["probe"])
         saved["plugins"].sort(key=lambda e: (ORDER[e["status"]], e["name"].lower()))
         path.write_text(json.dumps(saved, indent=2) + "\n", encoding="utf-8")

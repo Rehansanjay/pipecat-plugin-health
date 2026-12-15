@@ -110,6 +110,10 @@ def explain(plugin: dict) -> str:
     status, reason = plugin["status"], plugin.get("reason") or ""
     if status == "pinned":
         base = "Its package requires an older Pipecat, so it can't be installed next to this one."
+        if "installing it gives the older" in reason:
+            base = (
+                "Its newest release requires an older Pipecat, so installing it next to this one gives an old release."
+            )
         if plugin.get("pin") == "compatible":
             return base + " With the pin lifted, the code itself loads fine: only the version range needs widening."
         if plugin.get("pin") == "incompatible":
