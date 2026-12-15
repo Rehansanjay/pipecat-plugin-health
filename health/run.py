@@ -149,6 +149,14 @@ def _gating_module(message: str) -> str | None:
     return module if _on_pypi(module) is False else None
 
 
+def _signature_reason(probe: dict) -> str:
+    """The first method pipecat could not call, or "". Results saved before this check have none."""
+    for e in probe.get("signature_errors", []):
+        accepts, passed = ", ".join(e["accepts"]), ", ".join(e["passed"])
+        return f"{e['class']}.{e['method']}({accepts}) fails when pipecat calls it with ({passed})"
+    return ""
+
+
 def classify(probe: dict) -> tuple[str, str]:
     """Status and one-line reason for a plugin that installed, from its probe output."""
     if probe["top_level_errors"]:
@@ -160,6 +168,8 @@ def classify(probe: dict) -> tuple[str, str]:
     if probe["abstract_services"]:
         a = probe["abstract_services"][0]
         return BROKEN, f"{a['class']} cannot be created, missing: {', '.join(a['missing'])}"
+    if reason := _signature_reason(probe):
+        return BROKEN, reason
     if not probe["distributions"]:
         return UNINSTALLABLE, "installed, but no package depending on pipecat-ai was found"
     # Submodules that only fail for want of another framework (livekit, crewai,
@@ -228,6 +238,8 @@ def behind_the_pin(plugin: Plugin, pipecat_req: str, uv: str, python: str, venv:
         a = probe["abstract_services"][0]
         missing = ", ".join(a["missing"])
         return {"pin": "incompatible", "pin_reason": f"{a['class']} cannot be created, missing: {missing}"}
+    if reason := _signature_reason(probe):
+        return {"pin": "incompatible", "pin_reason": reason}
     return {"pin": "compatible", "pin_reason": "imports and constructs on this pipecat; only the pin blocks it"}
 
 

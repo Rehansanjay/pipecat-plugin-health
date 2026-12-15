@@ -266,3 +266,17 @@ def test_an_unlistable_tree_is_unknown_rather_than_a_verdict(monkeypatch, tmp_pa
 
     assert found["source"] == "unknown"
     assert calls == []
+
+
+def test_a_method_pipecat_cannot_call_is_broken():
+    """It loads and constructs, then fails on every reply, so "works" would be wrong."""
+    probe = _probe("") | {"top_level_errors": []}
+    assert classify(probe) == (OK, "")  # results saved before the check have no signature_errors
+
+    probe["signature_errors"] = [
+        {"class": "pipecat_x.XTTSService", "method": "run_tts", "accepts": ["text"], "passed": ["text", "context_id"]}
+    ]
+    status, reason = classify(probe)
+
+    assert status == BROKEN
+    assert reason == "pipecat_x.XTTSService.run_tts(text) fails when pipecat calls it with (text, context_id)"

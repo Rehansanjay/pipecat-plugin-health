@@ -368,7 +368,7 @@ def render(latest: dict, main: dict | None, offline: bool = False, rs: list[dict
   </table>
 
   <h2>What this checks, and what it doesn't</h2>
-  <p>It installs each integration's published package, imports it, and creates every Pipecat service it defines. That catches the usual reasons an integration stops working after a Pipecat upgrade: renamed or removed names, new required methods, version pins, packaging mistakes. It uses no API keys, so it doesn't call the provider's servers: an integration marked "Works" loads and starts, it hasn't been tested on a live call.</p>
+  <p>It installs each integration's published package, imports it, and checks that Pipecat can create every service it defines and call it with the arguments it passes. That catches the usual reasons an integration stops working after a Pipecat upgrade: renamed or removed names, new required methods, changed arguments, version pins, packaging mistakes. It uses no API keys, so it doesn't call the provider's servers: an integration marked "Works" loads and starts, it hasn't been tested on a live call.</p>
   <p>When a release fails, the integration's own repository is checked too, so a fix that's written but not yet released shows as "Fixed, waiting for a release" instead of broken. Each integration has its own page with the full error and a status badge for its README. The code and the raw results are <a href="{REPO_URL}">on GitHub</a>.</p>
 
   <div class="cards">

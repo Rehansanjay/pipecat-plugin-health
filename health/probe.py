@@ -2,13 +2,16 @@
 
 Usage: python probe.py <output.json> <requested spec> [<requested spec> ...]
 
-Two checks, both needing no API keys:
+Three checks, none needing API keys:
 
 1. Import: every top-level package the plugin installs, then each of its
    submodules. A failing top-level import means nobody can use the plugin.
 2. Abstract services: every pipecat FrameProcessor subclass the plugin defines
    must be instantiable, i.e. implement all abstract methods its pipecat base
    class declares. When pipecat adds one, plugins break at construction.
+3. Call signatures: the methods pipecat calls on a service must accept the
+   arguments it passes. A TTS service whose run_tts lacks context_id loads and
+   constructs fine, then fails on every reply, so the bot never speaks.
 
 The script only uses the standard library besides pipecat itself, and never
 lets an exception escape: the result file is always written.
@@ -105,6 +108,53 @@ def _error(module: str, exc: BaseException) -> dict:
     }
 
 
+# Methods pipecat itself calls on a plugin's class, by the base class that declares them.
+# It passes every argument by position, so the base method's own signature is the contract.
+CALLED_BY_PIPECAT = [
+    ("pipecat.services.tts_service", "TTSService", "run_tts"),
+    ("pipecat.services.stt_service", "STTService", "run_stt"),
+    ("pipecat.processors.frame_processor", "FrameProcessor", "process_frame"),
+]
+
+
+def _arguments(func) -> list[str]:
+    """Names of the positional arguments after self that a method requires."""
+    positional = (inspect.Parameter.POSITIONAL_ONLY, inspect.Parameter.POSITIONAL_OR_KEYWORD)
+    params = list(inspect.signature(func).parameters.values())[1:]
+    return [p.name for p in params if p.kind in positional and p.default is inspect.Parameter.empty]
+
+
+def signature_mismatch(cls: type, base: type, method: str) -> dict | None:
+    """How cls.method differs from what pipecat passes it, or None when the call would work."""
+    own, declared = getattr(cls, method, None), getattr(base, method, None)
+    if own is None or declared is None or own is declared or getattr(own, "__isabstractmethod__", False):
+        return None
+    try:
+        passed, signature = _arguments(declared), inspect.signature(own)
+    except (TypeError, ValueError):
+        return None  # no readable signature, so nothing to say about it
+    try:
+        signature.bind(None, *passed)
+    except TypeError:
+        return {
+            "class": f"{cls.__module__}.{cls.__qualname__}",
+            "method": method,
+            "accepts": list(signature.parameters)[1:],
+            "passed": passed,
+        }
+    return None
+
+
+def _called_by_pipecat() -> list[tuple[type, str]]:
+    found = []
+    for module, name, method in CALLED_BY_PIPECAT:
+        try:
+            found.append((getattr(importlib.import_module(module), name), method))
+        except Exception:  # noqa: BLE001 - moved or renamed in this pipecat; the other checks still run
+            continue
+    return found
+
+
 def main(out_path: str, specs: list[str]) -> None:
     warnings.filterwarnings("ignore")
     result: dict = {
@@ -115,6 +165,7 @@ def main(out_path: str, specs: list[str]) -> None:
         "submodule_errors": [],
         "services": [],
         "abstract_services": [],
+        "signature_errors": [],
     }
     try:
         result["pipecat"] = md.version("pipecat-ai")
@@ -145,6 +196,7 @@ def main(out_path: str, specs: list[str]) -> None:
                 except BaseException as exc:  # noqa: BLE001
                     result["submodule_errors"].append(_error(name, exc))
 
+        contracts = _called_by_pipecat()
         seen = set()
         for mod in modules:
             for obj in vars(mod).values():
@@ -158,6 +210,9 @@ def main(out_path: str, specs: list[str]) -> None:
                 # Classes named Base*/Abstract* are meant to be subclassed.
                 if inspect.isabstract(obj) and not re.match(r"_?(Base|Abstract)", obj.__name__):
                     result["abstract_services"].append({"class": qual, "missing": sorted(obj.__abstractmethods__)})
+                for base, method in contracts:
+                    if issubclass(obj, base) and (mismatch := signature_mismatch(obj, base, method)):
+                        result["signature_errors"].append(mismatch)
     except BaseException as exc:  # noqa: BLE001
         result["top_level_errors"].append(_error("<probe>", exc))
 
