@@ -1,10 +1,10 @@
 {
   "target": "main",
-  "pipecat": "main@b1264d1cc",
-  "checked_at": "2026-12-14T16:03:00Z",
-  "docs_commit": "c0859b0a6abb23180c92187f015dc853e41372d7",
+  "pipecat": "main@d07645d49",
+  "checked_at": "2026-12-15T20:41:12Z",
+  "docs_commit": "9f45063a6f21568c90083958cc096ebc7e03bb79",
   "python": "3.12.16",
-  "seconds": 83,
+  "seconds": 67,
   "plugins": [
     {
       "name": "AwaazAI",
@@ -14,7 +14,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/serializers/awaazai",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-awaazai==0.1.1"
         ],
@@ -30,7 +30,8 @@
         ],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-awaazai==0.1.1"
@@ -41,7 +42,7 @@
       "source_commit": "a3cdef111dd8b04a74bb91e424bbd187b8d9d593",
       "source": "still_broken",
       "source_reason": "import pipecat_awaazai: ImportError: cannot import name 'StartInterruptionFrame' from 'pipecat.frames.frames'",
-      "seconds": 9.1
+      "seconds": 8.0
     },
     {
       "name": "FIRE RED VAD",
@@ -51,7 +52,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/vad/fire-vad",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-firered-vad==0.1.0"
         ],
@@ -67,7 +68,8 @@
         ],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-firered-vad==0.1.0"
@@ -88,7 +90,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/image-generation/replicate",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-replicate==0.1.0"
         ],
@@ -104,7 +106,8 @@
         ],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-replicate==0.1.0"
@@ -115,7 +118,7 @@
       "source_commit": "856c9b1055dc1cf75c681637a0714c529e5ddf61",
       "source": "still_broken",
       "source_reason": "import pipecat_replicate: ImportError: cannot import name '_NotGiven' from 'pipecat.services.settings'",
-      "seconds": 10.1
+      "seconds": 7.0
     },
     {
       "name": "Rumik AI",
@@ -125,7 +128,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/tts/rumik",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-rumik==0.1.4"
         ],
@@ -141,7 +144,8 @@
         ],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-rumik==0.1.4"
@@ -152,7 +156,7 @@
       "source_commit": "3c12eb324172cf2df27c2d52f10b83510b0bf498",
       "source": "still_broken",
       "source_reason": "import pipecat_rumik: ImportError: cannot import name '_NotGiven' from 'pipecat.services.settings'",
-      "seconds": 9.4
+      "seconds": 7.2
     },
     {
       "name": "SonexLabs",
@@ -162,7 +166,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/tts/sonex",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-sonex==0.2.7"
         ],
@@ -178,7 +182,8 @@
         ],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-sonex==0.2.7"
@@ -189,7 +194,7 @@
       "source_commit": "19b49a0cb2ac63493253656e13c15aea91b61b6f",
       "source": "still_broken",
       "source_reason": "import pipecat_sonex: ImportError: cannot import name '_NotGiven' from 'pipecat.services.settings'",
-      "seconds": 7.2
+      "seconds": 6.6
     },
     {
       "name": "Supertonic",
@@ -199,7 +204,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/tts/supertonic",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-supertonic==0.1.1"
         ],
@@ -215,7 +220,8 @@
         ],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-supertonic==0.1.1"
@@ -225,8 +231,194 @@
       "source_repo": "https://github.com/supertone-inc/supertonic",
       "source_commit": "1e9799e964ea4c0dad7cde993b65c3c813a7b373",
       "source": "unknown",
-      "source_reason": "could not install from source: Because only pipecat-ai==1.18.1.dev404 is available and pipecat-ai==1.18.1.dev404 depends on onnxruntime>=1.24.3,<2, we can conclude that all versions of pipecat-ai depend on onnxruntime>=1.24.3,<2.",
-      "seconds": 4.2
+      "source_reason": "could not install from source: Because only pipecat-ai==1.18.1.dev452 is available and pipecat-ai==1.18.1.dev452 depends on onnxruntime>=1.24.3,<2, we can conclude that all versions of pipecat-ai depend on onnxruntime>=1.24.3,<2.",
+      "seconds": 4.1
+    },
+    {
+      "name": "Typecast",
+      "install": "uv add pipecat-ai-typecast",
+      "categories": [
+        "Text-to-Speech"
+      ],
+      "docs": "https://docs.pipecat.ai/api-reference/server/services/tts/typecast",
+      "probe": {
+        "pipecat": "1.18.1.dev452",
+        "distributions": [
+          "pipecat-ai-typecast==0.4.0"
+        ],
+        "packages": [
+          "pipecat_typecast"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "services": [
+          "pipecat_typecast.tts.TypecastTTSService"
+        ],
+        "abstract_services": [],
+        "signature_errors": [
+          {
+            "class": "pipecat_typecast.tts.TypecastTTSService",
+            "method": "run_tts",
+            "accepts": [
+              "text"
+            ],
+            "passed": [
+              "text",
+              "context_id"
+            ]
+          }
+        ]
+      },
+      "distributions": [
+        "pipecat-ai-typecast==0.4.0"
+      ],
+      "status": "broken",
+      "reason": "pipecat_typecast.tts.TypecastTTSService.run_tts(text) fails when pipecat calls it with (text, context_id)",
+      "source_repo": "https://github.com/neosapience/pipecat-typecast",
+      "source_commit": "2d1461fa9828819eb46ea36f8b638eb2f0075dd1",
+      "source": "still_broken",
+      "source_reason": "pipecat_typecast.tts.TypecastTTSService.run_tts(text) fails when pipecat calls it with (text, context_id)",
+      "seconds": 15.1
+    },
+    {
+      "name": "Uplift AI",
+      "install": "uv pip install git+https://github.com/havkerboi123/pipecat-upliftai-tts.git",
+      "categories": [
+        "Text-to-Speech"
+      ],
+      "docs": "https://docs.pipecat.ai/api-reference/server/services/tts/upliftai",
+      "probe": {
+        "pipecat": "1.18.1.dev452",
+        "distributions": [
+          "pipecat-uplift-tts==1.0.0"
+        ],
+        "packages": [
+          "pipecat_upliftai"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "services": [
+          "pipecat_upliftai.tts.UpliftHttpTTSService",
+          "pipecat_upliftai.tts.UpliftStreamingTTSService"
+        ],
+        "abstract_services": [],
+        "signature_errors": [
+          {
+            "class": "pipecat_upliftai.tts.UpliftHttpTTSService",
+            "method": "run_tts",
+            "accepts": [
+              "text"
+            ],
+            "passed": [
+              "text",
+              "context_id"
+            ]
+          },
+          {
+            "class": "pipecat_upliftai.tts.UpliftStreamingTTSService",
+            "method": "run_tts",
+            "accepts": [
+              "text"
+            ],
+            "passed": [
+              "text",
+              "context_id"
+            ]
+          }
+        ]
+      },
+      "distributions": [
+        "pipecat-uplift-tts==1.0.0"
+      ],
+      "status": "broken",
+      "reason": "pipecat_upliftai.tts.UpliftHttpTTSService.run_tts(text) fails when pipecat calls it with (text, context_id)",
+      "source_repo": "https://github.com/havkerboi123/pipecat-upliftai-tts",
+      "source_commit": "becc136bfe03fe5eb091db3960b5bb375498ff39",
+      "source": "still_broken",
+      "source_reason": "pipecat_upliftai.tts.UpliftHttpTTSService.run_tts(text) fails when pipecat calls it with (text, context_id)",
+      "seconds": 7.2
+    },
+    {
+      "name": "Voice.ai",
+      "install": "uv pip install git+https://github.com/voice-ai/voice-ai-pipecat-tts.git",
+      "categories": [
+        "Text-to-Speech"
+      ],
+      "docs": "https://docs.pipecat.ai/api-reference/server/services/tts/voiceai",
+      "probe": {
+        "pipecat": "1.18.1.dev452",
+        "distributions": [
+          "pipecat-voice-ai==1.0.0"
+        ],
+        "packages": [
+          "pipecat_voice_ai"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "services": [
+          "pipecat_voice_ai.tts.VoiceAiTTSService"
+        ],
+        "abstract_services": [],
+        "signature_errors": [
+          {
+            "class": "pipecat_voice_ai.tts.VoiceAiTTSService",
+            "method": "run_tts",
+            "accepts": [
+              "text"
+            ],
+            "passed": [
+              "text",
+              "context_id"
+            ]
+          }
+        ]
+      },
+      "distributions": [
+        "pipecat-voice-ai==1.0.0"
+      ],
+      "status": "broken",
+      "reason": "pipecat_voice_ai.tts.VoiceAiTTSService.run_tts(text) fails when pipecat calls it with (text, context_id)",
+      "source_repo": "https://github.com/voice-ai/voice-ai-pipecat-tts",
+      "source_commit": "689e59f0cf0a4be23fd420c23118acea42ef7985",
+      "source": "still_broken",
+      "source_reason": "pipecat_voice_ai.tts.VoiceAiTTSService.run_tts(text) fails when pipecat calls it with (text, context_id)",
+      "seconds": 5.2
+    },
+    {
+      "name": "Beyond Presence",
+      "install": "uv add pipecat-ai-bey",
+      "categories": [
+        "Transports"
+      ],
+      "docs": "https://docs.pipecat.ai/api-reference/server/services/transport/beyond-presence",
+      "probe": {
+        "pipecat": "1.18.1.dev452",
+        "distributions": [
+          "pipecat-ai-bey==0.0.1"
+        ],
+        "packages": [
+          "pipecat_bey"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [
+          {
+            "module": "pipecat_bey.transport",
+            "type": "ModuleNotFoundError",
+            "message": "No module named 'daily'"
+          }
+        ],
+        "services": [],
+        "abstract_services": [],
+        "signature_errors": []
+      },
+      "distributions": [
+        "pipecat-ai-bey==0.0.1"
+      ],
+      "status": "pinned",
+      "reason": "0.0.4 pins pipecat-ai[daily]==0.0.97; installing it gives the older 0.0.1 instead",
+      "pin": "unknown",
+      "pin_reason": "could not tell: No module named 'daily'",
+      "seconds": 7.4
     },
     {
       "name": "Giggy",
@@ -239,7 +431,7 @@
       "reason": "pins pipecat-ai==1.12.0; pipecat-ai[silero]==1.12.0; pipecat-ai==1.12.0.",
       "pin": "compatible",
       "pin_reason": "imports and constructs on this pipecat; only the pin blocks it",
-      "seconds": 6.5
+      "seconds": 4.3
     },
     {
       "name": "Giggy",
@@ -252,7 +444,7 @@
       "reason": "pins pipecat-ai==1.12.0; pipecat-ai[silero]==1.12.0; pipecat-ai==1.12.0.",
       "pin": "compatible",
       "pin_reason": "imports and constructs on this pipecat; only the pin blocks it",
-      "seconds": 5.5
+      "seconds": 2.9
     },
     {
       "name": "Maya",
@@ -265,7 +457,7 @@
       "reason": "pins pipecat-ai==1.8.1",
       "pin": "compatible",
       "pin_reason": "imports and constructs on this pipecat; only the pin blocks it",
-      "seconds": 6.2
+      "seconds": 5.0
     },
     {
       "name": "Memcode",
@@ -278,7 +470,42 @@
       "reason": "pins pipecat-ai>=1.10,<1.11",
       "pin": "compatible",
       "pin_reason": "imports and constructs on this pipecat; only the pin blocks it",
-      "seconds": 5.2
+      "seconds": 3.6
+    },
+    {
+      "name": "Mirai",
+      "install": "uv add pipecat-mirai",
+      "categories": [
+        "Text-to-Speech"
+      ],
+      "docs": "https://docs.pipecat.ai/api-reference/server/services/tts/mirai",
+      "probe": {
+        "pipecat": "1.18.1.dev452",
+        "distributions": [
+          "pipecat-mirai==0.6.0"
+        ],
+        "packages": [
+          "pipecat_mirai"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "services": [
+          "pipecat_mirai.realtime.MiraiRealtimeLLMService",
+          "pipecat_mirai.stt.MiraiSTTService",
+          "pipecat_mirai.tts.MiraiHttpTTSService",
+          "pipecat_mirai.tts_websocket.MiraiTTSService"
+        ],
+        "abstract_services": [],
+        "signature_errors": []
+      },
+      "distributions": [
+        "pipecat-mirai==0.6.0"
+      ],
+      "status": "pinned",
+      "reason": "0.6.2 pins pipecat-ai>=1.8.1,<1.13; installing it gives the older 0.6.0 instead",
+      "pin": "compatible",
+      "pin_reason": "imports and constructs on this pipecat; only the pin blocks it",
+      "seconds": 8.4
     },
     {
       "name": "Oruk",
@@ -291,7 +518,7 @@
       "reason": "pins pipecat-ai>=1.8.1,<1.9",
       "pin": "compatible",
       "pin_reason": "imports and constructs on this pipecat; only the pin blocks it",
-      "seconds": 4.9
+      "seconds": 3.3
     },
     {
       "name": "Wavix",
@@ -304,7 +531,7 @@
       "reason": "pins pipecat-ai[deepgram]==0.0.105; pipecat-ai==0.0.105.; pipecat-ai[deepgram]==1.17.0",
       "pin": "compatible",
       "pin_reason": "imports and constructs on this pipecat; only the pin blocks it",
-      "seconds": 5.4
+      "seconds": 4.3
     },
     {
       "name": "Hakim",
@@ -320,7 +547,7 @@
       "source_commit": "e93a9beb9c63c3b2f8ab6ee0ea8bad007b12fad6",
       "source": "unpackaged",
       "source_reason": "the repository has no pyproject.toml or setup.py, so there is nothing to install",
-      "seconds": 1.1
+      "seconds": 1.2
     },
     {
       "name": "Simplismart",
@@ -337,7 +564,7 @@
       "source_commit": "df9cdd842d12b85ec5b41dce92d1482687745f06",
       "source": "still_broken",
       "source_reason": "import pipecat_simplismart: ImportError: cannot import name '_NotGiven' from 'pipecat.services.settings'",
-      "seconds": 7.8
+      "seconds": 6.2
     },
     {
       "name": "Uplift AI",
@@ -352,7 +579,7 @@
       "source_commit": "2565ca0954617bbfccce43e869da410c92c940c2",
       "source": "unpackaged",
       "source_reason": "the repository has no pyproject.toml or setup.py, so there is nothing to install",
-      "seconds": 1.3
+      "seconds": 1.4
     },
     {
       "name": "Hecttor",
@@ -362,7 +589,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/audio-filters/hecttor",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-hecttor==0.4.0"
         ],
@@ -378,14 +605,15 @@
         ],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-hecttor==0.4.0"
       ],
       "status": "gated",
       "reason": "needs hecttor_sdk, which is not published on PyPI",
-      "seconds": 3.8
+      "seconds": 3.2
     },
     {
       "name": ".wave",
@@ -395,7 +623,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/stt/dotwave",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-dotwave==0.1.1"
         ],
@@ -407,14 +635,15 @@
         "services": [
           "pipecat_dotwave.stt.WaveSTTService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-dotwave==0.1.1"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.5
+      "seconds": 3.7
     },
     {
       "name": "Acefone",
@@ -424,7 +653,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/serializers/acefone",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-acefone==0.1.3"
         ],
@@ -434,14 +663,15 @@
         "top_level_errors": [],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-acefone==0.1.3"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 6.0
+      "seconds": 4.8
     },
     {
       "name": "AGI One Realtime",
@@ -451,7 +681,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/s2s/agione-realtime",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-agione==0.1.2"
         ],
@@ -463,14 +693,15 @@
         "services": [
           "pipecat_agione.realtime.AGIOneRealtimeLLMService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-agione==0.1.2"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.8
+      "seconds": 3.4
     },
     {
       "name": "Agnost AI",
@@ -480,7 +711,7 @@
       ],
       "docs": "https://docs.pipecat.ai/pipecat/evals/platforms/agnost",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "opentelemetry-exporter-otlp-proto-http==1.46.1"
         ],
@@ -490,14 +721,15 @@
         "top_level_errors": [],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "opentelemetry-exporter-otlp-proto-http==1.46.1"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.2
+      "seconds": 10.4
     },
     {
       "name": "AirCaps AI",
@@ -507,7 +739,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/stt/aircaps",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-aircaps==0.2.1"
         ],
@@ -519,14 +751,15 @@
         "services": [
           "pipecat_aircaps.stt.AirCapsLiveSTTService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-aircaps==0.2.1"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.7
+      "seconds": 3.2
     },
     {
       "name": "Akapulu Labs",
@@ -536,7 +769,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/video/akapulu",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-akapulu==0.1.23"
         ],
@@ -548,14 +781,15 @@
         "services": [
           "pipecat_akapulu.avatar.AkapuluAvatar"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-akapulu==0.1.23"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.2
+      "seconds": 4.0
     },
     {
       "name": "Alkove",
@@ -567,7 +801,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/audio-filters/alkove",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-alkove==2.1.0"
         ],
@@ -577,14 +811,15 @@
         "top_level_errors": [],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-alkove==2.1.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.4
+      "seconds": 3.3
     },
     {
       "name": "Anam",
@@ -594,7 +829,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/video/anam",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-anam==0.1.0"
         ],
@@ -612,14 +847,15 @@
         "services": [
           "pipecat_anam.video.AnamVideoService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-anam==0.1.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 6.8
+      "seconds": 4.1
     },
     {
       "name": "Anannas AI",
@@ -629,7 +865,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/llm/anannas",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-anannas==0.1.0"
         ],
@@ -641,14 +877,15 @@
         "services": [
           "pipecat_anannas.llm.AnannasLLMService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-anannas==0.1.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 6.3
+      "seconds": 4.6
     },
     {
       "name": "Arctan",
@@ -658,7 +895,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/audio-filters/arctan",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "arctan-vi-pipecat==0.8.1",
           "arctan-vi==0.8.1"
@@ -670,7 +907,8 @@
         "top_level_errors": [],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "arctan-vi-pipecat==0.8.1",
@@ -678,7 +916,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.1
+      "seconds": 3.5
     },
     {
       "name": "Arize",
@@ -688,7 +926,7 @@
       ],
       "docs": "https://docs.pipecat.ai/pipecat/evals/platforms/arize",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "arize-otel==0.14.2",
           "openinference-instrumentation-pipecat==2.0.19"
@@ -700,7 +938,8 @@
         "top_level_errors": [],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "arize-otel==0.14.2",
@@ -708,7 +947,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 13.1
+      "seconds": 11.5
     },
     {
       "name": "Asterisk",
@@ -718,7 +957,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/serializers/asterisk",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-asterisk==0.1.4"
         ],
@@ -733,14 +972,15 @@
           "pipecat_asterisk.utils.audio_generator.FileAudioGenerator",
           "pipecat_asterisk.utils.audio_generator.WhiteNoiseGenerator"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-asterisk==0.1.4"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 6.5
+      "seconds": 4.0
     },
     {
       "name": "Audrey (p99lab)",
@@ -750,7 +990,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/stt/p99lab",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-p99lab==0.3.0"
         ],
@@ -762,14 +1002,15 @@
         "services": [
           "pipecat_p99lab.stt.AudreySTTService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-p99lab==0.3.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.8
+      "seconds": 3.0
     },
     {
       "name": "Bandwidth",
@@ -779,7 +1020,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/serializers/bandwidth",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-bandwidth==0.1.0"
         ],
@@ -789,47 +1030,15 @@
         "top_level_errors": [],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-bandwidth==0.1.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.0
-    },
-    {
-      "name": "Beyond Presence",
-      "install": "uv add pipecat-ai-bey",
-      "categories": [
-        "Transports"
-      ],
-      "docs": "https://docs.pipecat.ai/api-reference/server/services/transport/beyond-presence",
-      "probe": {
-        "pipecat": "1.18.1.dev404",
-        "distributions": [
-          "pipecat-ai-bey==0.0.1"
-        ],
-        "packages": [
-          "pipecat_bey"
-        ],
-        "top_level_errors": [],
-        "submodule_errors": [
-          {
-            "module": "pipecat_bey.transport",
-            "type": "ModuleNotFoundError",
-            "message": "No module named 'daily'"
-          }
-        ],
-        "services": [],
-        "abstract_services": []
-      },
-      "distributions": [
-        "pipecat-ai-bey==0.0.1"
-      ],
-      "status": "ok",
-      "reason": "",
-      "seconds": 4.4
+      "seconds": 3.0
     },
     {
       "name": "bitHuman",
@@ -839,7 +1048,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/video/bithuman",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-bithuman==0.2.0"
         ],
@@ -851,14 +1060,15 @@
         "services": [
           "pipecat_bithuman.video.BitHumanVideoService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-bithuman==0.2.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.7
+      "seconds": 4.5
     },
     {
       "name": "Bodhan",
@@ -868,7 +1078,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/stt/bodhan",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-bodhan-stt==0.1.0"
         ],
@@ -880,14 +1090,15 @@
         "services": [
           "pipecat_bodhan_stt.stt.BodhanSTTService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-bodhan-stt==0.1.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.0
+      "seconds": 3.5
     },
     {
       "name": "Bodhan",
@@ -897,7 +1108,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/tts/bodhan",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-bodhan-tts==0.1.0"
         ],
@@ -909,14 +1120,15 @@
         "services": [
           "pipecat_bodhan_tts.tts.BodhanHttpTTSService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-bodhan-tts==0.1.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.5
+      "seconds": 2.9
     },
     {
       "name": "Boson Higgs Realtime",
@@ -926,7 +1138,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/s2s/boson",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-boson==0.3.0"
         ],
@@ -941,14 +1153,15 @@
           "pipecat_boson.tts.tts.BosonTTSService",
           "pipecat_boson.tts.tts.BosonHttpTTSService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-boson==0.3.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 6.0
+      "seconds": 4.0
     },
     {
       "name": "Chariot",
@@ -959,7 +1172,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/stt/chariot",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-chariot==0.2.0"
         ],
@@ -972,14 +1185,15 @@
           "pipecat_chariot.stt.ChariotSTTService",
           "pipecat_chariot.tts.ChariotTTSService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-chariot==0.2.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.4
+      "seconds": 2.9
     },
     {
       "name": "ChatFX Avatar",
@@ -989,7 +1203,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/video/chatfx",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-chatfx==0.1.5"
         ],
@@ -1001,14 +1215,15 @@
         "services": [
           "pipecat_chatfx.video.ChatFXVideoService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-chatfx==0.1.5"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.3
+      "seconds": 3.9
     },
     {
       "name": "ConvoZen",
@@ -1019,7 +1234,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/stt/convozen",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-convozen==0.2.1"
         ],
@@ -1032,14 +1247,15 @@
           "pipecat_convozen.stt.ConvozenSTTService",
           "pipecat_convozen.tts.ConvozenHttpTTSService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-convozen==0.2.1"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.1
+      "seconds": 3.2
     },
     {
       "name": "deAPI",
@@ -1051,7 +1267,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/llm/deapi",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-deapi==0.1.0"
         ],
@@ -1065,14 +1281,15 @@
           "pipecat_deapi.stt.DeAPISTTService",
           "pipecat_deapi.tts.DeAPITTSService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-deapi==0.1.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 7.3
+      "seconds": 5.1
     },
     {
       "name": "Deepdub",
@@ -1083,7 +1300,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/stt/deepdub",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-deepdub==0.1.1"
         ],
@@ -1096,14 +1313,15 @@
           "pipecat_deepdub.stt.DeepdubSTTService",
           "pipecat_deepdub.tts.DeepdubTTSService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-deepdub==0.1.1"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.9
+      "seconds": 2.6
     },
     {
       "name": "didlogic",
@@ -1113,7 +1331,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/serializers/didlogic",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-didlogic==1.0.2"
         ],
@@ -1123,14 +1341,15 @@
         "top_level_errors": [],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-didlogic==1.0.2"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.4
+      "seconds": 4.4
     },
     {
       "name": "DuplexJev Turn Analyzer",
@@ -1140,7 +1359,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/extensions/pipecat-duplexjev",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-duplexjev==0.4.3"
         ],
@@ -1152,14 +1371,15 @@
         "services": [
           "pipecat_duplexjev.turn.DuplexJevContextTracker"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-duplexjev==0.4.3"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.9
+      "seconds": 3.3
     },
     {
       "name": "EmotiSense",
@@ -1169,7 +1389,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/vision/emotisense",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-emotisense==0.1.0"
         ],
@@ -1181,14 +1401,15 @@
         "services": [
           "pipecat_emotisense.service.EmotiSenseLiveService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-emotisense==0.1.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.5
+      "seconds": 2.8
     },
     {
       "name": "Familiar-1",
@@ -1198,7 +1419,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/s2s/familiar",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-familiar==0.1.0"
         ],
@@ -1210,14 +1431,15 @@
         "services": [
           "pipecat_familiar.llm.FamiliarLLMService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-familiar==0.1.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.3
+      "seconds": 7.4
     },
     {
       "name": "Finchvox",
@@ -1227,7 +1449,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/analytics/finchvox",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "finchvox==0.0.17"
         ],
@@ -1245,14 +1467,15 @@
         "services": [
           "finchvox.processor.FinchvoxProcessor"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "finchvox==0.0.17"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 14.2
+      "seconds": 12.7
     },
     {
       "name": "Floe",
@@ -1264,14 +1487,14 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/llm/floe",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
-          "pipecat-floe==0.3.0",
-          "floe-guard==0.25.2"
+          "floe-guard==0.25.2",
+          "pipecat-floe==0.3.0"
         ],
         "packages": [
-          "pipecat_floe",
-          "floe_guard"
+          "floe_guard",
+          "pipecat_floe"
         ],
         "top_level_errors": [],
         "submodule_errors": [
@@ -1282,20 +1505,21 @@
           }
         ],
         "services": [
+          "floe_guard.integrations.pipecat.FloeBudgetGuardProcessor",
           "pipecat_floe.llm.FloeLLMService",
           "pipecat_floe.stt.FloeSTTService",
-          "pipecat_floe.tts.FloeTTSService",
-          "floe_guard.integrations.pipecat.FloeBudgetGuardProcessor"
+          "pipecat_floe.tts.FloeTTSService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
-        "pipecat-floe==0.3.0",
-        "floe-guard==0.25.2"
+        "floe-guard==0.25.2",
+        "pipecat-floe==0.3.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 8.7
+      "seconds": 6.0
     },
     {
       "name": "floe-guard",
@@ -1305,7 +1529,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/analytics/floe",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "floe-guard==0.25.2"
         ],
@@ -1323,14 +1547,15 @@
         "services": [
           "floe_guard.integrations.pipecat.FloeBudgetGuardProcessor"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "floe-guard==0.25.2"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.0
+      "seconds": 10.9
     },
     {
       "name": "FreeSWITCH",
@@ -1340,7 +1565,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/serializers/freeswitch",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-freeswitch==0.3.0"
         ],
@@ -1352,14 +1577,15 @@
         "services": [
           "pipecat_freeswitch.lookahead.FreeSWITCHLookahead"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-freeswitch==0.3.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.0
+      "seconds": 3.6
     },
     {
       "name": "Future AGI",
@@ -1369,7 +1595,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/analytics/future-agi",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "traceAI-pipecat==0.1.3"
         ],
@@ -1379,14 +1605,15 @@
         "top_level_errors": [],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "traceAI-pipecat==0.1.3"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 12.7
+      "seconds": 11.8
     },
     {
       "name": "Gandr",
@@ -1396,7 +1623,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/tts/gandr",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-gandr==0.1.5"
         ],
@@ -1408,14 +1635,15 @@
         "services": [
           "pipecat_gandr.tts.GandrTTSService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-gandr==0.1.5"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.7
+      "seconds": 3.0
     },
     {
       "name": "GMI Cloud",
@@ -1425,7 +1653,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/llm/gmicloud",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-gmicloud-llm==0.1.0"
         ],
@@ -1437,14 +1665,15 @@
         "services": [
           "pipecat_gmicloud_llm.llm.GmicloudLLMService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-gmicloud-llm==0.1.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 8.4
+      "seconds": 4.9
     },
     {
       "name": "GMI Cloud",
@@ -1454,7 +1683,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/tts/gmicloud",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-gmicloud==0.1.0"
         ],
@@ -1466,14 +1695,15 @@
         "services": [
           "pipecat_gmicloud.tts.GmicloudHttpTTSService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-gmicloud==0.1.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.5
+      "seconds": 3.7
     },
     {
       "name": "Gnani",
@@ -1484,7 +1714,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/stt/gnani",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-gnani==0.6.1"
         ],
@@ -1500,14 +1730,15 @@
           "pipecat_gnani.tts.GnaniSSETTSService",
           "pipecat_gnani.tts.GnaniTTSService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-gnani==0.6.1"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.7
+      "seconds": 3.6
     },
     {
       "name": "Harny",
@@ -1517,7 +1748,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/memory/harny",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-harny==0.1.1"
         ],
@@ -1529,14 +1760,15 @@
         "services": [
           "pipecat_harny.memory.HarnyMemoryService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-harny==0.1.1"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.7
+      "seconds": 4.2
     },
     {
       "name": "Kalpa",
@@ -1546,7 +1778,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/tts/kalpa",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-kalpa==0.1.3"
         ],
@@ -1559,14 +1791,15 @@
           "pipecat_kalpa.tts.KalpaTTSService",
           "pipecat_kalpa.tts.KalpaHttpTTSService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-kalpa==0.1.3"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.5
+      "seconds": 3.1
     },
     {
       "name": "Lokutor",
@@ -1577,7 +1810,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/stt/lokutor",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-lokutor==0.4.0"
         ],
@@ -1590,14 +1823,15 @@
           "pipecat_lokutor.stt.LokutorSTTService",
           "pipecat_lokutor.tts.LokutorTTSService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-lokutor==0.4.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.5
+      "seconds": 3.1
     },
     {
       "name": "Marimba",
@@ -1607,7 +1841,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/utilities/turn-detection/marimba-turn",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "marimba-audio==0.1.2"
         ],
@@ -1653,14 +1887,15 @@
           }
         ],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "marimba-audio==0.1.2"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.3
+      "seconds": 3.6
     },
     {
       "name": "MCP",
@@ -1670,7 +1905,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/transport/mcp",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-mcp-transport==0.1.2"
         ],
@@ -1683,14 +1918,15 @@
           "pipecat_mcp_transport.transport.McpInputTransport",
           "pipecat_mcp_transport.transport.McpOutputTransport"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-mcp-transport==0.1.2"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 7.5
+      "seconds": 4.6
     },
     {
       "name": "MemorySync",
@@ -1700,7 +1936,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/memory/memorysync",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-memorysync==1.3.0"
         ],
@@ -1712,7 +1948,8 @@
         "services": [
           "pipecat_memorysync.service.MemorySyncMemoryService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-memorysync==1.3.0"
@@ -1729,7 +1966,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/video/meshlite",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-meshlite==0.1.1"
         ],
@@ -1741,46 +1978,15 @@
         "services": [
           "pipecat_meshlite.processor.MeshLiteAvatarProcessor"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-meshlite==0.1.1"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.8
-    },
-    {
-      "name": "Mirai",
-      "install": "uv add pipecat-mirai",
-      "categories": [
-        "Text-to-Speech"
-      ],
-      "docs": "https://docs.pipecat.ai/api-reference/server/services/tts/mirai",
-      "probe": {
-        "pipecat": "1.18.1.dev404",
-        "distributions": [
-          "pipecat-mirai==0.6.0"
-        ],
-        "packages": [
-          "pipecat_mirai"
-        ],
-        "top_level_errors": [],
-        "submodule_errors": [],
-        "services": [
-          "pipecat_mirai.realtime.MiraiRealtimeLLMService",
-          "pipecat_mirai.stt.MiraiSTTService",
-          "pipecat_mirai.tts.MiraiHttpTTSService",
-          "pipecat_mirai.tts_websocket.MiraiTTSService"
-        ],
-        "abstract_services": []
-      },
-      "distributions": [
-        "pipecat-mirai==0.6.0"
-      ],
-      "status": "ok",
-      "reason": "",
-      "seconds": 5.8
+      "seconds": 4.6
     },
     {
       "name": "MLflow",
@@ -1790,7 +1996,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/analytics/mlflow",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "mlflow==3.18.1"
         ],
@@ -1800,14 +2006,15 @@
         "top_level_errors": [],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "mlflow==3.18.1"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 25.1
+      "seconds": 18.9
     },
     {
       "name": "Moss",
@@ -1817,7 +2024,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/knowledge-retrieval/moss",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-moss==0.2.0"
         ],
@@ -1829,14 +2036,15 @@
         "services": [
           "pipecat_moss.moss_index_processor.MossIndexProcessor"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-moss==0.2.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.3
+      "seconds": 2.9
     },
     {
       "name": "Murf AI",
@@ -1846,7 +2054,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/tts/murf",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-murf-tts==0.2.7"
         ],
@@ -1858,14 +2066,15 @@
         "services": [
           "pipecat_murf_tts.tts.MurfTTSService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-murf-tts==0.2.7"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.1
+      "seconds": 2.8
     },
     {
       "name": "Noveum Trace",
@@ -1875,7 +2084,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/analytics/noveum-trace",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "noveum-trace==1.7.0"
         ],
@@ -2014,14 +2223,15 @@
           "noveum_trace.integrations.pipecat.transports._NoveumWebsocketServerInputTransport",
           "noveum_trace.integrations.pipecat.transports._NoveumWebsocketClientInputTransport"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "noveum-trace==1.7.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 15.7
+      "seconds": 14.0
     },
     {
       "name": "Ojin",
@@ -2031,9 +2241,9 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/video/ojin",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
-          "pipecat-ojin==0.1.7"
+          "pipecat-ojin==0.1.8"
         ],
         "packages": [
           "pipecat_ojin"
@@ -2044,14 +2254,15 @@
           "pipecat_ojin.stv_webrtc.OjinSTVWebRTCService",
           "pipecat_ojin.video.OjinVideoService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
-        "pipecat-ojin==0.1.7"
+        "pipecat-ojin==0.1.8"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.5
+      "seconds": 3.4
     },
     {
       "name": "OpenInference",
@@ -2061,7 +2272,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/analytics/openinference",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "openinference-instrumentation-pipecat==2.0.19"
         ],
@@ -2071,14 +2282,15 @@
         "top_level_errors": [],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "openinference-instrumentation-pipecat==2.0.19"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 13.6
+      "seconds": 11.4
     },
     {
       "name": "Ormem",
@@ -2088,7 +2300,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/memory/ormem",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-ormem==0.1.2"
         ],
@@ -2100,14 +2312,15 @@
         "services": [
           "ormem_pipecat.memory.OrmemMemoryService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-ormem==0.1.2"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.5
+      "seconds": 4.2
     },
     {
       "name": "Pinch",
@@ -2117,7 +2330,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/translation/pinch",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-plugins-pinch==0.1.0"
         ],
@@ -2129,14 +2342,15 @@
         "services": [
           "pipecat.plugins.pinch.translator.PinchTranslatorService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-plugins-pinch==0.1.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.1
+      "seconds": 3.6
     },
     {
       "name": "Pipecat Backchannel",
@@ -2146,7 +2360,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/extensions/pipecat-backchannel",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-backchannel==0.3.3"
         ],
@@ -2160,14 +2374,15 @@
           "pipecat_backchannel.processor.BackchannelProcessor",
           "pipecat_backchannel.recorder.ClipRecorder"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-backchannel==0.3.3"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 7.1
+      "seconds": 3.7
     },
     {
       "name": "Pipecat Guardrails",
@@ -2177,7 +2392,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/extensions/pipecat-guardrails",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-guardrails==0.4.0"
         ],
@@ -2189,14 +2404,15 @@
         "services": [
           "pipecat_guardrails.pipecat.processor.OutputGuardProcessor"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-guardrails==0.4.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.9
+      "seconds": 4.0
     },
     {
       "name": "Pipecat TTS Cache",
@@ -2206,7 +2422,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/tts/tts-cache",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-tts-cache==1.0.1"
         ],
@@ -2216,14 +2432,15 @@
         "top_level_errors": [],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-tts-cache==1.0.1"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.9
+      "seconds": 3.2
     },
     {
       "name": "pipecat-effects",
@@ -2233,7 +2450,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/audio-filters/pipecat-effects",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-effects==0.1.3"
         ],
@@ -2243,14 +2460,15 @@
         "top_level_errors": [],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-effects==0.1.3"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.3
+      "seconds": 8.1
     },
     {
       "name": "PolyAI Dialog-RSN-1",
@@ -2260,19 +2478,20 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/s2s/polyai",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [],
         "packages": [],
         "top_level_errors": [],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [],
       "builtin": "pipecat.services.polyai",
       "status": "ok",
       "reason": "no separate package: uses pipecat-ai's built-in services",
-      "seconds": 3.5
+      "seconds": 2.2
     },
     {
       "name": "Protoface",
@@ -2282,7 +2501,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/video/protoface",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-protoface==0.1.0"
         ],
@@ -2294,14 +2513,15 @@
         "services": [
           "pipecat_protoface.video.ProtofaceVideoService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-protoface==0.1.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.6
+      "seconds": 2.9
     },
     {
       "name": "PyAI Hear",
@@ -2312,7 +2532,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/stt/pyai",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-pyai==0.1.5"
         ],
@@ -2325,14 +2545,15 @@
           "pipecat_pyai.stt.PyAISTTService",
           "pipecat_pyai.tts.PyAITTSService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-pyai==0.1.5"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.2
+      "seconds": 3.1
     },
     {
       "name": "Quickdial",
@@ -2343,7 +2564,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/stt/quickdial",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-quickdial==0.1.0"
         ],
@@ -2356,14 +2577,15 @@
           "pipecat_quickdial.stt.QuickdialSTTService",
           "pipecat_quickdial.tts.QuickdialTTSService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-quickdial==0.1.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.1
+      "seconds": 3.4
     },
     {
       "name": "Rabel Bell",
@@ -2373,7 +2595,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/extensions/pipecat-rabel",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-rabel==0.4.1"
         ],
@@ -2383,14 +2605,15 @@
         "top_level_errors": [],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-rabel==0.4.1"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.1
+      "seconds": 3.5
     },
     {
       "name": "ReadAloud",
@@ -2400,7 +2623,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/tts/readaloud",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-readaloud==0.1.1"
         ],
@@ -2412,14 +2635,15 @@
         "services": [
           "pipecat_readaloud.tts.ReadAloudHttpTTSService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-readaloud==0.1.1"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.6
+      "seconds": 3.5
     },
     {
       "name": "Respeecher",
@@ -2429,7 +2653,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/tts/respeecher",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-respeecher==1.1.1"
         ],
@@ -2441,14 +2665,15 @@
         "services": [
           "pipecat_respeecher.tts.RespeecherTTSService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-respeecher==1.1.1"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.4
+      "seconds": 3.5
     },
     {
       "name": "Ringg AI",
@@ -2458,7 +2683,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/stt/ringg",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-ringg==0.1.0"
         ],
@@ -2470,14 +2695,15 @@
         "services": [
           "pipecat_ringg.stt.RinggSTTService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-ringg==0.1.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.5
+      "seconds": 5.0
     },
     {
       "name": "Roark",
@@ -2487,7 +2713,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/analytics/roark",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-roark==0.2.5"
         ],
@@ -2497,7 +2723,8 @@
         "top_level_errors": [],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-roark==0.2.5"
@@ -2514,7 +2741,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/stt/rtzr",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-rtzr==0.1.0"
         ],
@@ -2526,14 +2753,15 @@
         "services": [
           "pipecat_rtzr.stt.RTZRSTTService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-rtzr==0.1.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.2
+      "seconds": 3.8
     },
     {
       "name": "Saidwire",
@@ -2543,7 +2771,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/stt/saidwire",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-saidwire==0.1.0"
         ],
@@ -2555,14 +2783,15 @@
         "services": [
           "pipecat_saidwire.stt.SaidwireSTTService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-saidwire==0.1.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.2
+      "seconds": 3.3
     },
     {
       "name": "SILMA AI",
@@ -2572,7 +2801,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/tts/silma",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-silma==0.1.0"
         ],
@@ -2584,14 +2813,15 @@
         "services": [
           "pipecat_silma.tts.SilmaTTSService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-silma==0.1.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.5
+      "seconds": 2.7
     },
     {
       "name": "SIPhon",
@@ -2601,7 +2831,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/serializers/siphon",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-siphon==0.7.6"
         ],
@@ -2611,14 +2841,15 @@
         "top_level_errors": [],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-siphon==0.7.6"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.8
+      "seconds": 3.9
     },
     {
       "name": "SLNG",
@@ -2629,7 +2860,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/stt/slng",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-slng==0.7.0"
         ],
@@ -2642,14 +2873,15 @@
           "pipecat_slng.stt.SlngSTTService",
           "pipecat_slng.tts.SlngTTSService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-slng==0.7.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.7
+      "seconds": 2.3
     },
     {
       "name": "SmolVLM",
@@ -2659,7 +2891,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/vision/smolvlm",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-smolvlm==0.1.0"
         ],
@@ -2667,14 +2899,15 @@
         "top_level_errors": [],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-smolvlm==0.1.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.8
+      "seconds": 4.5
     },
     {
       "name": "SpatialReal",
@@ -2684,7 +2917,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/video/spatialreal",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-spatialreal==0.2.1"
         ],
@@ -2696,7 +2929,8 @@
         "services": [
           "pipecat_spatialreal.processor.SpatialRealAvatarProcessor"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-spatialreal==0.2.1"
@@ -2715,7 +2949,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/llm/sprag",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-sprag==0.2.0"
         ],
@@ -2730,14 +2964,15 @@
           "pipecat_sprag.tts.service.SpragTTSService",
           "pipecat_sprag.turns.detector.SpragTurnDetector"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-sprag==0.2.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 7.6
+      "seconds": 6.9
     },
     {
       "name": "Stork Live",
@@ -2747,7 +2982,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/video/stork",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-stork==0.1.0"
         ],
@@ -2759,14 +2994,15 @@
         "services": [
           "pipecat_stork.avatar.StorkLiveAvatar"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-stork==0.1.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.3
+      "seconds": 3.6
     },
     {
       "name": "Synap",
@@ -2776,7 +3012,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/memory/synap",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "maximem-synap-pipecat==0.3.0"
         ],
@@ -2790,14 +3026,15 @@
           "synap_pipecat.processors.SynapRecorder",
           "synap_pipecat.short_term.SynapShortTermProcessor"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "maximem-synap-pipecat==0.3.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.9
+      "seconds": 3.8
     },
     {
       "name": "Talksign",
@@ -2807,7 +3044,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/video/talksign",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-talksign==0.1.1"
         ],
@@ -2819,14 +3056,15 @@
         "services": [
           "pipecat_talksign.video.TalksignVideoService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-talksign==0.1.1"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 2.6
+      "seconds": 2.7
     },
     {
       "name": "TEN VAD",
@@ -2836,7 +3074,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/vad/ten-vad",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-ten-vad==0.1.0"
         ],
@@ -2844,14 +3082,15 @@
         "top_level_errors": [],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-ten-vad==0.1.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.3
+      "seconds": 2.9
     },
     {
       "name": "ThunderPhone",
@@ -2861,9 +3100,9 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/s2s/thunderphone",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
-          "pipecat-thunderphone==0.1.2"
+          "pipecat-thunderphone==0.2.0"
         ],
         "packages": [
           "pipecat_thunderphone"
@@ -2873,14 +3112,15 @@
         "services": [
           "pipecat_thunderphone.service.ThunderPhoneRealtimeLLMService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
-        "pipecat-thunderphone==0.1.2"
+        "pipecat-thunderphone==0.2.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 6.4
+      "seconds": 4.8
     },
     {
       "name": "Turn Blend",
@@ -2890,7 +3130,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/extensions/pipecat-turn-blend",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-turn-blend==0.2.0"
         ],
@@ -2900,14 +3140,15 @@
         "top_level_errors": [],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-turn-blend==0.2.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.6
+      "seconds": 3.0
     },
     {
       "name": "turn-1-mini",
@@ -2917,7 +3158,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/utilities/turn-detection/turn-1-mini",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-p99lab==0.3.0"
         ],
@@ -2929,73 +3170,15 @@
         "services": [
           "pipecat_p99lab.stt.AudreySTTService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-p99lab==0.3.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.1
-    },
-    {
-      "name": "Typecast",
-      "install": "uv add pipecat-ai-typecast",
-      "categories": [
-        "Text-to-Speech"
-      ],
-      "docs": "https://docs.pipecat.ai/api-reference/server/services/tts/typecast",
-      "probe": {
-        "pipecat": "1.18.1.dev404",
-        "distributions": [
-          "pipecat-ai-typecast==0.4.0"
-        ],
-        "packages": [
-          "pipecat_typecast"
-        ],
-        "top_level_errors": [],
-        "submodule_errors": [],
-        "services": [
-          "pipecat_typecast.tts.TypecastTTSService"
-        ],
-        "abstract_services": []
-      },
-      "distributions": [
-        "pipecat-ai-typecast==0.4.0"
-      ],
-      "status": "ok",
-      "reason": "",
-      "seconds": 5.7
-    },
-    {
-      "name": "Uplift AI",
-      "install": "uv pip install git+https://github.com/havkerboi123/pipecat-upliftai-tts.git",
-      "categories": [
-        "Text-to-Speech"
-      ],
-      "docs": "https://docs.pipecat.ai/api-reference/server/services/tts/upliftai",
-      "probe": {
-        "pipecat": "1.18.1.dev404",
-        "distributions": [
-          "pipecat-uplift-tts==1.0.0"
-        ],
-        "packages": [
-          "pipecat_upliftai"
-        ],
-        "top_level_errors": [],
-        "submodule_errors": [],
-        "services": [
-          "pipecat_upliftai.tts.UpliftHttpTTSService",
-          "pipecat_upliftai.tts.UpliftStreamingTTSService"
-        ],
-        "abstract_services": []
-      },
-      "distributions": [
-        "pipecat-uplift-tts==1.0.0"
-      ],
-      "status": "ok",
-      "reason": "",
-      "seconds": 4.7
+      "seconds": 2.6
     },
     {
       "name": "Vakyam AI",
@@ -3005,7 +3188,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/tts/vakyam",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "vakyamai==0.1.8",
           "pipecat-vakyam==0.1.0"
@@ -3031,7 +3214,8 @@
           "vakyamai.pipecat.tts.VakyamTTSService",
           "pipecat_vakyam.tts.VakyamTTSService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "vakyamai==0.1.8",
@@ -3039,7 +3223,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.5
+      "seconds": 3.2
     },
     {
       "name": "Vartaloop",
@@ -3049,7 +3233,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/tts/vartaloop",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-vartaloop==0.1.0"
         ],
@@ -3062,14 +3246,15 @@
           "pipecat_vartaloop.tts.VartaloopTTSService",
           "pipecat_vartaloop.tts.VartaloopHttpTTSService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-vartaloop==0.1.0"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.1
+      "seconds": 3.3
     },
     {
       "name": "Vobiz",
@@ -3079,7 +3264,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/serializers/vobiz",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-vobiz==0.1.1"
         ],
@@ -3090,43 +3275,15 @@
         "top_level_errors": [],
         "submodule_errors": [],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-vobiz==0.1.1"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 5.6
-    },
-    {
-      "name": "Voice.ai",
-      "install": "uv pip install git+https://github.com/voice-ai/voice-ai-pipecat-tts.git",
-      "categories": [
-        "Text-to-Speech"
-      ],
-      "docs": "https://docs.pipecat.ai/api-reference/server/services/tts/voiceai",
-      "probe": {
-        "pipecat": "1.18.1.dev404",
-        "distributions": [
-          "pipecat-voice-ai==1.0.0"
-        ],
-        "packages": [
-          "pipecat_voice_ai"
-        ],
-        "top_level_errors": [],
-        "submodule_errors": [],
-        "services": [
-          "pipecat_voice_ai.tts.VoiceAiTTSService"
-        ],
-        "abstract_services": []
-      },
-      "distributions": [
-        "pipecat-voice-ai==1.0.0"
-      ],
-      "status": "ok",
-      "reason": "",
-      "seconds": 4.5
+      "seconds": 3.6
     },
     {
       "name": "VoxLock",
@@ -3136,7 +3293,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/audio-filters/voxlock",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "voxlock==1.3.1"
         ],
@@ -3152,14 +3309,15 @@
           }
         ],
         "services": [],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "voxlock==1.3.1"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 4.7
+      "seconds": 4.8
     },
     {
       "name": "XTTS-vLLM",
@@ -3169,7 +3327,7 @@
       ],
       "docs": "https://docs.pipecat.ai/api-reference/server/services/tts/xtts-vllm",
       "probe": {
-        "pipecat": "1.18.1.dev404",
+        "pipecat": "1.18.1.dev452",
         "distributions": [
           "pipecat-xtts-vllm==0.1.1"
         ],
@@ -3181,14 +3339,15 @@
         "services": [
           "pipecat_xtts_vllm.tts.XTTSVLLMTTSService"
         ],
-        "abstract_services": []
+        "abstract_services": [],
+        "signature_errors": []
       },
       "distributions": [
         "pipecat-xtts-vllm==0.1.1"
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 3.8
+      "seconds": 3.1
     }
   ]
 }

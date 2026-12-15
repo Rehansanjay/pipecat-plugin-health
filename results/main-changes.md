@@ -1,0 +1,5 @@
+- **Typecast**: ok → broken (pipecat_typecast.tts.TypecastTTSService.run_tts(text) fails when pipecat calls it with (text, context_id))
+- **Uplift AI**: ok → broken (pipecat_upliftai.tts.UpliftHttpTTSService.run_tts(text) fails when pipecat calls it with (text, context_id))
+- **Voice.ai**: ok → broken (pipecat_voice_ai.tts.VoiceAiTTSService.run_tts(text) fails when pipecat calls it with (text, context_id))
+- **Beyond Presence**: ok → pinned (0.0.4 pins pipecat-ai[daily]==0.0.97; installing it gives the older 0.0.1 instead)
+- **Mirai**: ok → pinned (0.6.2 pins pipecat-ai>=1.8.1,<1.13; installing it gives the older 0.6.0 instead)
