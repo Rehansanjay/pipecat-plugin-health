@@ -1,4 +1,8 @@
-from health.probe import installed_modules
+import functools
+
+import pytest
+
+from health.probe import installed_modules, signature_mismatch
 
 
 class FakeDist:
@@ -25,3 +29,56 @@ def test_plugin_installed_into_pipecats_namespace_only_checks_its_own_files():
 def test_tests_and_examples_are_skipped():
     dist = FakeDist(["finch.py", "tests/test_x.py", "finchpkg/__init__.py", "finchpkg/examples/demo.py"])
     assert installed_modules(dist) == (["finch", "finchpkg"], [])
+
+
+class Base:
+    async def run_tts(self, text: str, context_id: str): ...
+
+
+def _traced(func):
+    @functools.wraps(func)
+    async def wrapper(self, *args, **kwargs):
+        return await func(self, *args, **kwargs)
+
+    return wrapper
+
+
+class MissingArgument(Base):
+    async def run_tts(self, text: str): ...
+
+
+class TracedMissingArgument(Base):
+    @_traced
+    async def run_tts(self, text: str): ...
+
+
+class ExtraRequired(Base):
+    async def run_tts(self, text: str, context_id: str, voice: str): ...
+
+
+class Renamed(Base):
+    async def run_tts(self, prompt, ctx, *, voice=None): ...
+
+
+class Variadic(Base):
+    async def run_tts(self, *args, **kwargs): ...
+
+
+class Optional(Base):
+    async def run_tts(self, text: str, context_id: str | None = None): ...
+
+
+class Inherits(Base):
+    pass
+
+
+@pytest.mark.parametrize("cls", [MissingArgument, TracedMissingArgument, ExtraRequired])
+def test_method_pipecat_cannot_call_is_reported(cls):
+    found = signature_mismatch(cls, Base, "run_tts")
+    assert found["method"] == "run_tts"
+    assert found["passed"] == ["text", "context_id"]
+
+
+@pytest.mark.parametrize("cls", [Renamed, Variadic, Optional, Inherits])
+def test_method_pipecat_can_call_is_not_reported(cls):
+    assert signature_mismatch(cls, Base, "run_tts") is None

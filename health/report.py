@@ -30,13 +30,14 @@ into a fresh environment, together with:
   that breaks here can be fixed before the release ships.
 
 It then imports the plugin and checks that every Pipecat service class it defines
-can still be created. When the published version fails, the plugin's **own source**
+can still be created, and that the methods Pipecat calls on it accept the arguments
+Pipecat passes. When the published version fails, the plugin's **own source**
 is installed from its repository and probed again: a maintainer can fix a plugin
 without cutting a release, and calling that broken blames them for work they have
 already done — and hides the one thing that would help their users, which is a
 release. No API keys are used, so this catches install, import and
-API-shape breakage (renamed or removed Pipecat names, new abstract methods, version
-pins), not problems talking to a provider's servers.
+API-shape breakage (renamed or removed Pipecat names, new abstract methods, changed
+method arguments, version pins), not problems talking to a provider's servers.
 
 The plugin list is read from the docs on every run, so new plugins are picked up
 automatically.
@@ -51,7 +52,7 @@ LEGEND = """\
 
 | Status | Meaning |
 |---|---|
-| ✅ works | Installs with that Pipecat version, imports, and all its services can be created |
+| ✅ works | Installs with that Pipecat version, imports, and all its services can be created and called by Pipecat |
 | 🟡 partial | The main package imports, but one of its submodules fails to import |
 | ❌ broken | Installs, but importing it fails, or one of its services can't be created |
 | 📌 needs older pipecat | Its version pin rules out that Pipecat version, so it can't be installed alongside it |
