@@ -1,3 +1,0 @@
-- **livekit-plugins-lingospeak**: ok → pinned (requires livekit-agents==1.9.2)
-- **livekit-plugins-autessa** is new on PyPI: ok
-- **livekit-plugins-browser** is new on PyPI: ok
