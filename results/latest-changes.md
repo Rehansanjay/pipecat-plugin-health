@@ -1,0 +1,5 @@
+- **ZONOS3** is new in the docs: broken
+- **DuplexTurn** is new in the docs: ok
+- **hotato** is new in the docs: ok
+- **Pronunciada** is new in the docs: ok
+- **WikiVectors** is new in the docs: ok

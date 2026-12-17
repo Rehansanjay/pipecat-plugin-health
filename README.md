@@ -27,10 +27,10 @@ per plugin, with its history and a README badge.
 
 ## Status
 
-- **pipecat-ai 1.18.0** (2026-12-16): 84 works, 9 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
-- **pipecat-ai main@a4d5ab0fc** (2026-12-16): 84 works, 9 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
+- **pipecat-ai 1.18.0** (2026-12-17): 88 works, 10 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
+- **pipecat-ai main@59a1477da** (2026-12-17): 88 works, 10 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
 
-| Plugin | Category | pipecat 1.18.0 | pipecat main@a4d5ab0fc | Why |
+| Plugin | Category | pipecat 1.18.0 | pipecat main@59a1477da | Why |
 |---|---|---|---|---|
 | [AwaazAI](https://docs.pipecat.ai/api-reference/server/services/serializers/awaazai) | Serializers | ❌ broken | ❌ broken | import pipecat_awaazai: ImportError: cannot import name 'StartInterruptionFrame' from 'pipecat.frames.frames' |
 | [FIRE RED VAD](https://docs.pipecat.ai/api-reference/server/services/vad/fire-vad) | VAD | ❌ broken | ❌ broken | import pipecat_firered_vad: ModuleNotFoundError: FireRedVAD is not installed. |
@@ -41,6 +41,7 @@ per plugin, with its history and a README badge.
 | [Typecast](https://docs.pipecat.ai/api-reference/server/services/tts/typecast) | Text-to-Speech | ❌ broken | ❌ broken | pipecat_typecast.tts.TypecastTTSService.run_tts(text) fails when pipecat calls it with (text, context_id) |
 | [Uplift AI](https://docs.pipecat.ai/api-reference/server/services/tts/upliftai) | Text-to-Speech | ❌ broken | ❌ broken | pipecat_upliftai.tts.UpliftHttpTTSService.run_tts(text) fails when pipecat calls it with (text, context_id) |
 | [Voice.ai](https://docs.pipecat.ai/api-reference/server/services/tts/voiceai) | Text-to-Speech | ❌ broken | ❌ broken | pipecat_voice_ai.tts.VoiceAiTTSService.run_tts(text) fails when pipecat calls it with (text, context_id) |
+| [ZONOS3](https://docs.pipecat.ai/api-reference/server/services/tts/zonos3) | Text-to-Speech | ❌ broken | ❌ broken | pipecat_zonos3.tts._Zonos3TTSBase cannot be created, missing: run_tts |
 | [Beyond Presence](https://docs.pipecat.ai/api-reference/server/services/transport/beyond-presence) | Transports | 📌 needs older pipecat | 📌 needs older pipecat | 0.0.4 pins pipecat-ai[daily]==0.0.97; installing it gives the older 0.0.1 instead |
 | [Giggy](https://docs.pipecat.ai/api-reference/server/services/stt/giggy) | Speech-to-Text | 📌 needs older pipecat | 📌 needs older pipecat | pins pipecat-ai[silero]==1.12.0; pipecat-ai==1.12.0; pipecat-ai==1.12.0. — but it imports and constructs on this pipecat; only the pin blocks it |
 | [Giggy](https://docs.pipecat.ai/api-reference/server/services/tts/giggy) | Text-to-Speech | 📌 needs older pipecat | 📌 needs older pipecat | pins pipecat-ai[silero]==1.12.0; pipecat-ai==1.12.0; pipecat-ai==1.12.0. — but it imports and constructs on this pipecat; only the pin blocks it |
@@ -70,7 +71,7 @@ per plugin, with its history and a README badge.
 | [bitHuman](https://docs.pipecat.ai/api-reference/server/services/video/bithuman) | Video | ✅ works | ✅ works |  |
 | [Bodhan](https://docs.pipecat.ai/api-reference/server/services/stt/bodhan) | Speech-to-Text | ✅ works | ✅ works |  |
 | [Bodhan](https://docs.pipecat.ai/api-reference/server/services/tts/bodhan) | Text-to-Speech | ✅ works | ✅ works |  |
-| [Boson Higgs Realtime](https://docs.pipecat.ai/api-reference/server/services/s2s/boson) | Realtime LLM | ✅ works | ✅ works |  |
+| [Boson Higgs Realtime](https://docs.pipecat.ai/api-reference/server/services/s2s/boson) | Realtime LLM, Text-to-Speech | ✅ works | ✅ works |  |
 | [Chariot](https://docs.pipecat.ai/api-reference/server/services/stt/chariot) | Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
 | [ChatFX Avatar](https://docs.pipecat.ai/api-reference/server/services/video/chatfx) | Video | ✅ works | ✅ works |  |
 | [ConvoZen](https://docs.pipecat.ai/api-reference/server/services/stt/convozen) | Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
@@ -78,6 +79,7 @@ per plugin, with its history and a README badge.
 | [Deepdub](https://docs.pipecat.ai/api-reference/server/services/stt/deepdub) | Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
 | [didlogic](https://docs.pipecat.ai/api-reference/server/services/serializers/didlogic) | Serializers | ✅ works | ✅ works |  |
 | [DuplexJev Turn Analyzer](https://docs.pipecat.ai/api-reference/server/extensions/pipecat-duplexjev) | Extensions | ✅ works | ✅ works |  |
+| [DuplexTurn](https://docs.pipecat.ai/api-reference/server/extensions/duplexturn) | Extensions | ✅ works | ✅ works |  |
 | [EmotiSense](https://docs.pipecat.ai/api-reference/server/services/vision/emotisense) | Vision | ✅ works | ✅ works |  |
 | [Familiar-1](https://docs.pipecat.ai/api-reference/server/services/s2s/familiar) | Realtime LLM | ✅ works | ✅ works |  |
 | [Finchvox](https://docs.pipecat.ai/api-reference/server/services/analytics/finchvox) | Analytics & Monitoring | ✅ works | ✅ works |  |
@@ -90,6 +92,7 @@ per plugin, with its history and a README badge.
 | [GMI Cloud](https://docs.pipecat.ai/api-reference/server/services/tts/gmicloud) | Text-to-Speech | ✅ works | ✅ works |  |
 | [Gnani](https://docs.pipecat.ai/api-reference/server/services/stt/gnani) | Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
 | [Harny](https://docs.pipecat.ai/api-reference/server/services/memory/harny) | Memory | ✅ works | ✅ works |  |
+| [hotato](https://docs.pipecat.ai/pipecat/evals/platforms/hotato) | Analytics & Monitoring | ✅ works | ✅ works |  |
 | [Kalpa](https://docs.pipecat.ai/api-reference/server/services/tts/kalpa) | Text-to-Speech | ✅ works | ✅ works |  |
 | [Lokutor](https://docs.pipecat.ai/api-reference/server/services/stt/lokutor) | Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
 | [Marimba](https://docs.pipecat.ai/api-reference/server/utilities/turn-detection/marimba-turn) | Turn Detection | ✅ works | ✅ works |  |
@@ -109,6 +112,7 @@ per plugin, with its history and a README badge.
 | [Pipecat TTS Cache](https://docs.pipecat.ai/api-reference/server/services/tts/tts-cache) | Text-to-Speech | ✅ works | ✅ works |  |
 | [pipecat-effects](https://docs.pipecat.ai/api-reference/server/services/audio-filters/pipecat-effects) | Audio Filters | ✅ works | ✅ works |  |
 | [PolyAI Dialog-RSN-1](https://docs.pipecat.ai/api-reference/server/services/s2s/polyai) | Realtime LLM | ✅ works | ✅ works | no separate package: uses pipecat-ai's built-in services |
+| [Pronunciada](https://docs.pipecat.ai/api-reference/server/extensions/pipecat-pronunciada) | Extensions | ✅ works | ✅ works |  |
 | [Protoface](https://docs.pipecat.ai/api-reference/server/services/video/protoface) | Video | ✅ works | ✅ works |  |
 | [PyAI Hear](https://docs.pipecat.ai/api-reference/server/services/stt/pyai) | Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
 | [Quickdial](https://docs.pipecat.ai/api-reference/server/services/stt/quickdial) | Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
@@ -136,6 +140,7 @@ per plugin, with its history and a README badge.
 | [Vartaloop](https://docs.pipecat.ai/api-reference/server/services/tts/vartaloop) | Text-to-Speech | ✅ works | ✅ works |  |
 | [Vobiz](https://docs.pipecat.ai/api-reference/server/services/serializers/vobiz) | Serializers | ✅ works | ✅ works |  |
 | [VoxLock](https://docs.pipecat.ai/api-reference/server/services/audio-filters/voxlock) | Audio Filters | ✅ works | ✅ works |  |
+| [WikiVectors](https://docs.pipecat.ai/api-reference/server/services/knowledge-retrieval/wikivectors) | Knowledge Retrieval | ✅ works | ✅ works |  |
 | [XTTS-vLLM](https://docs.pipecat.ai/api-reference/server/services/tts/xtts-vllm) | Text-to-Speech | ✅ works | ✅ works |  |
 
 ## What the statuses mean

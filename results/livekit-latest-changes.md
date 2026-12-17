@@ -1,0 +1,1 @@
+- **livekit-plugins-duplexjev-detectors**: ok → broken (import livekit.plugins.duplexjev_detectors: ImportError: cannot import name '_AgentSpeechEndedSentinel' from 'livekit.agents.inference.interruption')
