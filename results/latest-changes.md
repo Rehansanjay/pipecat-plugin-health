@@ -1,5 +1,3 @@
-- **ZONOS3** is new in the docs: broken
-- **DuplexTurn** is new in the docs: ok
-- **hotato** is new in the docs: ok
-- **Pronunciada** is new in the docs: ok
-- **WikiVectors** is new in the docs: ok
+- **Boson Higgs Realtime**: ok → pinned (0.3.1 pins pipecat-ai>=1.4.0,<1.19; installing it gives the older 0.1.3 instead)
+- **Voicefinder** is new in the docs: ok
+- **Voicemaker** is new in the docs: ok

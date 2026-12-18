@@ -1,1 +1,2 @@
-- **livekit-plugins-duplexjev-detectors**: ok → broken (import livekit.plugins.duplexjev_detectors: ImportError: cannot import name '_AgentSpeechEndedSentinel' from 'livekit.agents.inference.interruption')
+- **livekit-any-sfu** is new on PyPI: ok
+- **livekit-plugins-duplexjev-detectors**: broken → ok
