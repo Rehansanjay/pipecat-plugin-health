@@ -1,2 +1,0 @@
-- **livekit-any-sfu** is new on PyPI: ok
-- **livekit-plugins-duplexjev-detectors**: broken → ok

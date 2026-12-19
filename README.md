@@ -27,10 +27,10 @@ per plugin, with its history and a README badge.
 
 ## Status
 
-- **pipecat-ai 1.19.0** (2026-12-18): 89 works, 10 broken, 9 needs older pipecat, 3 can't install, 1 needs a licensed SDK
-- **pipecat-ai main@a354ccace** (2026-12-18): 89 works, 10 broken, 9 needs older pipecat, 3 can't install, 1 needs a licensed SDK
+- **pipecat-ai 1.19.0** (2026-12-19): 91 works, 10 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
+- **pipecat-ai main@a5dc0dd47** (2026-12-19): 91 works, 10 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
 
-| Plugin | Category | pipecat 1.19.0 | pipecat main@a354ccace | Why |
+| Plugin | Category | pipecat 1.19.0 | pipecat main@a5dc0dd47 | Why |
 |---|---|---|---|---|
 | [AwaazAI](https://docs.pipecat.ai/api-reference/server/services/serializers/awaazai) | Serializers | ❌ broken | ❌ broken | import pipecat_awaazai: ImportError: cannot import name 'StartInterruptionFrame' from 'pipecat.frames.frames' |
 | [FIRE RED VAD](https://docs.pipecat.ai/api-reference/server/services/vad/fire-vad) | VAD | ❌ broken | ❌ broken | import pipecat_firered_vad: ModuleNotFoundError: FireRedVAD is not installed. |
@@ -48,7 +48,6 @@ per plugin, with its history and a README badge.
 | [Giggy](https://docs.pipecat.ai/api-reference/server/services/tts/giggy) | Text-to-Speech | 📌 needs older pipecat | 📌 needs older pipecat | pins pipecat-ai[silero]==1.12.0; pipecat-ai==1.12.0; pipecat-ai==1.12.0. — but it imports and constructs on this pipecat; only the pin blocks it |
 | [Maya](https://docs.pipecat.ai/api-reference/server/services/tts/maya) | Text-to-Speech | 📌 needs older pipecat | 📌 needs older pipecat | pins pipecat-ai==1.8.1; pipecat-ai==1.8.1. — but it imports and constructs on this pipecat; only the pin blocks it |
 | [Memcode](https://docs.pipecat.ai/api-reference/server/services/memory/memcode) | Memory | 📌 needs older pipecat | 📌 needs older pipecat | pins pipecat-ai>=1.10,<1.11 — but it imports and constructs on this pipecat; only the pin blocks it |
-| [Mirai](https://docs.pipecat.ai/api-reference/server/services/tts/mirai) | Text-to-Speech | 📌 needs older pipecat | 📌 needs older pipecat | 0.6.2 pins pipecat-ai>=1.8.1,<1.13; installing it gives the older 0.6.0 instead — but it imports and constructs on this pipecat; only the pin blocks it |
 | [Oruk](https://docs.pipecat.ai/api-reference/server/services/stt/oruk) | Speech-to-Text | 📌 needs older pipecat | 📌 needs older pipecat | pins pipecat-ai>=1.8.1,<1.9 — but it imports and constructs on this pipecat; only the pin blocks it |
 | [Wavix](https://docs.pipecat.ai/api-reference/server/services/serializers/wavix) | Serializers | 📌 needs older pipecat | 📌 needs older pipecat | pins pipecat-ai[deepgram]==0.0.105; pipecat-ai==0.0.105.; pipecat-ai[deepgram]==1.17.0 — but it imports and constructs on this pipecat; only the pin blocks it |
 | [Hakim](https://docs.pipecat.ai/api-reference/server/services/stt/hakim) | Speech-to-Text, Text-to-Speech | ⛔ can't install | ⛔ can't install | `<checkout> does not appear to be a Python project, as neither `pyproject.toml` nor `setup.py` are present in the directory — its repository has no pyproject.to |
@@ -99,6 +98,7 @@ per plugin, with its history and a README badge.
 | [MCP](https://docs.pipecat.ai/api-reference/server/services/transport/mcp) | Transports | ✅ works | ✅ works |  |
 | [MemorySync](https://docs.pipecat.ai/api-reference/server/services/memory/memorysync) | Memory | ✅ works | ✅ works |  |
 | [MeshLite](https://docs.pipecat.ai/api-reference/server/services/video/meshlite) | Video | ✅ works | ✅ works |  |
+| [Mirai](https://docs.pipecat.ai/api-reference/server/services/tts/mirai) | Text-to-Speech | ✅ works | ✅ works |  |
 | [MLflow](https://docs.pipecat.ai/api-reference/server/services/analytics/mlflow) | Analytics & Monitoring | ✅ works | ✅ works |  |
 | [Moss](https://docs.pipecat.ai/api-reference/server/services/knowledge-retrieval/moss) | Knowledge Retrieval | ✅ works | ✅ works |  |
 | [Murf AI](https://docs.pipecat.ai/api-reference/server/services/tts/murf) | Text-to-Speech | ✅ works | ✅ works |  |
@@ -136,6 +136,7 @@ per plugin, with its history and a README badge.
 | [ThunderPhone](https://docs.pipecat.ai/api-reference/server/services/s2s/thunderphone) | Realtime LLM | ✅ works | ✅ works |  |
 | [Turn Blend](https://docs.pipecat.ai/api-reference/server/extensions/pipecat-turn-blend) | Extensions | ✅ works | ✅ works |  |
 | [turn-1-mini](https://docs.pipecat.ai/api-reference/server/utilities/turn-detection/turn-1-mini) | Turn Detection | ✅ works | ✅ works |  |
+| [uRun Voice Agent](https://docs.pipecat.ai/api-reference/server/services/s2s/urun) | Realtime LLM | ✅ works | ✅ works |  |
 | [Vakyam AI](https://docs.pipecat.ai/api-reference/server/services/tts/vakyam) | Text-to-Speech | ✅ works | ✅ works |  |
 | [Vartaloop](https://docs.pipecat.ai/api-reference/server/services/tts/vartaloop) | Text-to-Speech | ✅ works | ✅ works |  |
 | [Vobiz](https://docs.pipecat.ai/api-reference/server/services/serializers/vobiz) | Serializers | ✅ works | ✅ works |  |

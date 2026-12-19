@@ -1,3 +1,3 @@
-- **Boson Higgs Realtime**: ok → pinned (0.3.1 pins pipecat-ai>=1.4.0,<1.19; installing it gives the older 0.1.3 instead)
-- **Voicefinder** is new in the docs: ok
-- **Voicemaker** is new in the docs: ok
+- **Mirai**: pinned → ok
+- **PyAI Hear** is new in the docs: ok
+- **uRun Voice Agent** is new in the docs: ok
