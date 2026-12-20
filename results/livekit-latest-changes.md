@@ -1,0 +1,2 @@
+- **livekit-plugins-euphon-vad-r** is new on PyPI: ok
+- **livekit-plugins-klassifier** is new on PyPI: ok

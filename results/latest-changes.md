@@ -1,3 +1,0 @@
-- **Mirai**: pinned → ok
-- **PyAI Hear** is new in the docs: ok
-- **uRun Voice Agent** is new in the docs: ok
