@@ -27,10 +27,10 @@ per plugin, with its history and a README badge.
 
 ## Status
 
-- **pipecat-ai 1.19.0** (2026-12-21): 91 works, 10 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
-- **pipecat-ai main@f5ebf3e39** (2026-12-21): 91 works, 10 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
+- **pipecat-ai 1.19.0** (2026-12-22): 97 works, 10 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
+- **pipecat-ai main@ae2f25c39** (2026-12-22): 97 works, 10 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
 
-| Plugin | Category | pipecat 1.19.0 | pipecat main@f5ebf3e39 | Why |
+| Plugin | Category | pipecat 1.19.0 | pipecat main@ae2f25c39 | Why |
 |---|---|---|---|---|
 | [AwaazAI](https://docs.pipecat.ai/api-reference/server/services/serializers/awaazai) | Serializers | ❌ broken | ❌ broken | import pipecat_awaazai: ImportError: cannot import name 'StartInterruptionFrame' from 'pipecat.frames.frames' |
 | [FIRE RED VAD](https://docs.pipecat.ai/api-reference/server/services/vad/fire-vad) | VAD | ❌ broken | ❌ broken | import pipecat_firered_vad: ModuleNotFoundError: FireRedVAD is not installed. |
@@ -80,19 +80,23 @@ per plugin, with its history and a README badge.
 | [DuplexJev Turn Analyzer](https://docs.pipecat.ai/api-reference/server/extensions/pipecat-duplexjev) | Extensions | ✅ works | ✅ works |  |
 | [DuplexTurn](https://docs.pipecat.ai/api-reference/server/extensions/duplexturn) | Extensions | ✅ works | ✅ works |  |
 | [EmotiSense](https://docs.pipecat.ai/api-reference/server/services/vision/emotisense) | Vision | ✅ works | ✅ works |  |
+| [Euphon VAD-R](https://docs.pipecat.ai/api-reference/server/utilities/turn-detection/euphon-vad-r) | Turn Detection, VAD | ✅ works | ✅ works |  |
 | [Familiar-1](https://docs.pipecat.ai/api-reference/server/services/s2s/familiar) | Realtime LLM | ✅ works | ✅ works |  |
 | [Finchvox](https://docs.pipecat.ai/api-reference/server/services/analytics/finchvox) | Analytics & Monitoring | ✅ works | ✅ works |  |
 | [Floe](https://docs.pipecat.ai/api-reference/server/services/llm/floe) | Large Language Models, Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
 | [floe-guard](https://docs.pipecat.ai/api-reference/server/services/analytics/floe) | Analytics & Monitoring | ✅ works | ✅ works |  |
+| [Fonada](https://docs.pipecat.ai/api-reference/server/services/stt/fonada) | Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
 | [FreeSWITCH](https://docs.pipecat.ai/api-reference/server/services/serializers/freeswitch) | Serializers | ✅ works | ✅ works |  |
 | [Future AGI](https://docs.pipecat.ai/api-reference/server/services/analytics/future-agi) | Analytics & Monitoring | ✅ works | ✅ works |  |
 | [Gandr](https://docs.pipecat.ai/api-reference/server/services/tts/gandr) | Text-to-Speech | ✅ works | ✅ works |  |
+| [GMI Cloud](https://docs.pipecat.ai/api-reference/server/services/image-generation/gmicloud) | Image Generation | ✅ works | ✅ works |  |
 | [GMI Cloud](https://docs.pipecat.ai/api-reference/server/services/llm/gmicloud) | Large Language Models | ✅ works | ✅ works |  |
 | [GMI Cloud](https://docs.pipecat.ai/api-reference/server/services/tts/gmicloud) | Text-to-Speech | ✅ works | ✅ works |  |
 | [Gnani](https://docs.pipecat.ai/api-reference/server/services/stt/gnani) | Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
 | [Harny](https://docs.pipecat.ai/api-reference/server/services/memory/harny) | Memory | ✅ works | ✅ works |  |
 | [hotato](https://docs.pipecat.ai/pipecat/evals/platforms/hotato) | Analytics & Monitoring | ✅ works | ✅ works |  |
 | [Kalpa](https://docs.pipecat.ai/api-reference/server/services/tts/kalpa) | Text-to-Speech | ✅ works | ✅ works |  |
+| [Klyvo](https://docs.pipecat.ai/api-reference/server/services/video/klyvo) | Video | ✅ works | ✅ works |  |
 | [Lokutor](https://docs.pipecat.ai/api-reference/server/services/stt/lokutor) | Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
 | [Marimba](https://docs.pipecat.ai/api-reference/server/utilities/turn-detection/marimba-turn) | Turn Detection | ✅ works | ✅ works |  |
 | [MCP](https://docs.pipecat.ai/api-reference/server/services/transport/mcp) | Transports | ✅ works | ✅ works |  |
@@ -130,10 +134,12 @@ per plugin, with its history and a README badge.
 | [SpatialReal](https://docs.pipecat.ai/api-reference/server/services/video/spatialreal) | Video | ✅ works | ✅ works |  |
 | [Sprag](https://docs.pipecat.ai/api-reference/server/services/llm/sprag) | Large Language Models, Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
 | [Stork Live](https://docs.pipecat.ai/api-reference/server/services/video/stork) | Video | ✅ works | ✅ works |  |
+| [Suprsonic](https://docs.pipecat.ai/api-reference/server/services/knowledge-retrieval/suprsonic) | Knowledge Retrieval, Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
 | [Synap](https://docs.pipecat.ai/api-reference/server/services/memory/synap) | Memory | ✅ works | ✅ works |  |
 | [Talksign](https://docs.pipecat.ai/api-reference/server/services/video/talksign) | Video | ✅ works | ✅ works |  |
 | [TEN VAD](https://docs.pipecat.ai/api-reference/server/services/vad/ten-vad) | VAD | ✅ works | ✅ works |  |
 | [ThunderPhone](https://docs.pipecat.ai/api-reference/server/services/s2s/thunderphone) | Realtime LLM | ✅ works | ✅ works |  |
+| [Trelis](https://docs.pipecat.ai/api-reference/server/services/s2s/trelis) | Realtime LLM, Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
 | [Turn Blend](https://docs.pipecat.ai/api-reference/server/extensions/pipecat-turn-blend) | Extensions | ✅ works | ✅ works |  |
 | [turn-1-mini](https://docs.pipecat.ai/api-reference/server/utilities/turn-detection/turn-1-mini) | Turn Detection | ✅ works | ✅ works |  |
 | [uRun Voice Agent](https://docs.pipecat.ai/api-reference/server/services/s2s/urun) | Realtime LLM | ✅ works | ✅ works |  |

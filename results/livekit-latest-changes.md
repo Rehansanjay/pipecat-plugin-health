@@ -1,1 +1,2 @@
-- **livekit-plugins-limops** is new on PyPI: ok
+- **livekit-plugins-lingospeak**: pinned → ok
+- **livekit-plugins-trelis** is new on PyPI: ok
