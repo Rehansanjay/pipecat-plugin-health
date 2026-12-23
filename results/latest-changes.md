@@ -1,6 +1,3 @@
-- **Euphon VAD-R** is new in the docs: ok
-- **Fonada** is new in the docs: ok
-- **GMI Cloud** is new in the docs: ok
-- **Klyvo** is new in the docs: ok
-- **Suprsonic** is new in the docs: ok
-- **Trelis** is new in the docs: ok
+- **Aniwaffle** is new in the docs: ok
+- **FonadaLabs** is new in the docs: ok
+- **Telegram** is new in the docs: ok

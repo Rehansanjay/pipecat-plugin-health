@@ -27,10 +27,10 @@ per plugin, with its history and a README badge.
 
 ## Status
 
-- **pipecat-ai 1.19.0** (2026-12-22): 97 works, 10 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
-- **pipecat-ai main@ae2f25c39** (2026-12-22): 97 works, 10 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
+- **pipecat-ai 1.19.0** (2026-12-23): 99 works, 10 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
+- **pipecat-ai main@79d4974f2** (2026-12-23): 99 works, 10 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
 
-| Plugin | Category | pipecat 1.19.0 | pipecat main@ae2f25c39 | Why |
+| Plugin | Category | pipecat 1.19.0 | pipecat main@79d4974f2 | Why |
 |---|---|---|---|---|
 | [AwaazAI](https://docs.pipecat.ai/api-reference/server/services/serializers/awaazai) | Serializers | ❌ broken | ❌ broken | import pipecat_awaazai: ImportError: cannot import name 'StartInterruptionFrame' from 'pipecat.frames.frames' |
 | [FIRE RED VAD](https://docs.pipecat.ai/api-reference/server/services/vad/fire-vad) | VAD | ❌ broken | ❌ broken | import pipecat_firered_vad: ModuleNotFoundError: FireRedVAD is not installed. |
@@ -63,6 +63,7 @@ per plugin, with its history and a README badge.
 | [Alkove](https://docs.pipecat.ai/api-reference/server/services/audio-filters/alkove) | Audio Filters, Turn Detection, VAD | ✅ works | ✅ works |  |
 | [Anam](https://docs.pipecat.ai/api-reference/server/services/video/anam) | Video | ✅ works | ✅ works |  |
 | [Anannas AI](https://docs.pipecat.ai/api-reference/server/services/llm/anannas) | Large Language Models | ✅ works | ✅ works |  |
+| [Aniwaffle](https://docs.pipecat.ai/api-reference/server/services/tts/aniwaffle) | Text-to-Speech | ✅ works | ✅ works |  |
 | [Arctan](https://docs.pipecat.ai/api-reference/server/services/audio-filters/arctan) | Audio Filters | ✅ works | ✅ works |  |
 | [Arize](https://docs.pipecat.ai/pipecat/evals/platforms/arize) | Analytics & Monitoring | ✅ works | ✅ works |  |
 | [Asterisk](https://docs.pipecat.ai/api-reference/server/services/serializers/asterisk) | Serializers | ✅ works | ✅ works |  |
@@ -85,7 +86,7 @@ per plugin, with its history and a README badge.
 | [Finchvox](https://docs.pipecat.ai/api-reference/server/services/analytics/finchvox) | Analytics & Monitoring | ✅ works | ✅ works |  |
 | [Floe](https://docs.pipecat.ai/api-reference/server/services/llm/floe) | Large Language Models, Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
 | [floe-guard](https://docs.pipecat.ai/api-reference/server/services/analytics/floe) | Analytics & Monitoring | ✅ works | ✅ works |  |
-| [Fonada](https://docs.pipecat.ai/api-reference/server/services/stt/fonada) | Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
+| [FonadaLabs](https://docs.pipecat.ai/api-reference/server/services/stt/fonadalabs) | Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
 | [FreeSWITCH](https://docs.pipecat.ai/api-reference/server/services/serializers/freeswitch) | Serializers | ✅ works | ✅ works |  |
 | [Future AGI](https://docs.pipecat.ai/api-reference/server/services/analytics/future-agi) | Analytics & Monitoring | ✅ works | ✅ works |  |
 | [Gandr](https://docs.pipecat.ai/api-reference/server/services/tts/gandr) | Text-to-Speech | ✅ works | ✅ works |  |
@@ -137,6 +138,7 @@ per plugin, with its history and a README badge.
 | [Suprsonic](https://docs.pipecat.ai/api-reference/server/services/knowledge-retrieval/suprsonic) | Knowledge Retrieval, Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
 | [Synap](https://docs.pipecat.ai/api-reference/server/services/memory/synap) | Memory | ✅ works | ✅ works |  |
 | [Talksign](https://docs.pipecat.ai/api-reference/server/services/video/talksign) | Video | ✅ works | ✅ works |  |
+| [Telegram](https://docs.pipecat.ai/api-reference/server/services/transport/telegram) | Transports | ✅ works | ✅ works |  |
 | [TEN VAD](https://docs.pipecat.ai/api-reference/server/services/vad/ten-vad) | VAD | ✅ works | ✅ works |  |
 | [ThunderPhone](https://docs.pipecat.ai/api-reference/server/services/s2s/thunderphone) | Realtime LLM | ✅ works | ✅ works |  |
 | [Trelis](https://docs.pipecat.ai/api-reference/server/services/s2s/trelis) | Realtime LLM, Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |

@@ -1,2 +1,2 @@
-- **livekit-plugins-lingospeak**: pinned → ok
-- **livekit-plugins-trelis** is new on PyPI: ok
+- **livekit-plugins-olign** is new on PyPI: ok
+- **livekit-plugins-selviaai** is new on PyPI: ok
