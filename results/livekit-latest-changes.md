@@ -1,2 +1,1 @@
-- **livekit-plugins-olign** is new on PyPI: ok
-- **livekit-plugins-selviaai** is new on PyPI: ok
+- **livekit-plugins-packethush** is new on PyPI: ok

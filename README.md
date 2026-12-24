@@ -27,10 +27,10 @@ per plugin, with its history and a README badge.
 
 ## Status
 
-- **pipecat-ai 1.19.0** (2026-12-23): 99 works, 10 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
-- **pipecat-ai main@79d4974f2** (2026-12-23): 99 works, 10 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
+- **pipecat-ai 1.19.0** (2026-12-24): 101 works, 10 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
+- **pipecat-ai main@a27f2ce49** (2026-12-24): 101 works, 10 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
 
-| Plugin | Category | pipecat 1.19.0 | pipecat main@79d4974f2 | Why |
+| Plugin | Category | pipecat 1.19.0 | pipecat main@a27f2ce49 | Why |
 |---|---|---|---|---|
 | [AwaazAI](https://docs.pipecat.ai/api-reference/server/services/serializers/awaazai) | Serializers | ❌ broken | ❌ broken | import pipecat_awaazai: ImportError: cannot import name 'StartInterruptionFrame' from 'pipecat.frames.frames' |
 | [FIRE RED VAD](https://docs.pipecat.ai/api-reference/server/services/vad/fire-vad) | VAD | ❌ broken | ❌ broken | import pipecat_firered_vad: ModuleNotFoundError: FireRedVAD is not installed. |
@@ -111,6 +111,7 @@ per plugin, with its history and a README badge.
 | [Ojin](https://docs.pipecat.ai/api-reference/server/services/video/ojin) | Video | ✅ works | ✅ works |  |
 | [OpenInference](https://docs.pipecat.ai/api-reference/server/services/analytics/openinference) | Analytics & Monitoring | ✅ works | ✅ works |  |
 | [Ormem](https://docs.pipecat.ai/api-reference/server/services/memory/ormem) | Memory | ✅ works | ✅ works |  |
+| [packethush](https://docs.pipecat.ai/api-reference/server/services/audio-filters/packethush) | Audio Filters | ✅ works | ✅ works |  |
 | [Pinch](https://docs.pipecat.ai/api-reference/server/services/translation/pinch) | Translation | ✅ works | ✅ works |  |
 | [Pipecat Backchannel](https://docs.pipecat.ai/api-reference/server/extensions/pipecat-backchannel) | Extensions | ✅ works | ✅ works |  |
 | [Pipecat Guardrails](https://docs.pipecat.ai/api-reference/server/extensions/pipecat-guardrails) | Extensions | ✅ works | ✅ works |  |
@@ -149,6 +150,7 @@ per plugin, with its history and a README badge.
 | [Vartaloop](https://docs.pipecat.ai/api-reference/server/services/tts/vartaloop) | Text-to-Speech | ✅ works | ✅ works |  |
 | [Vobiz](https://docs.pipecat.ai/api-reference/server/services/serializers/vobiz) | Serializers | ✅ works | ✅ works |  |
 | [Voicefinder](https://docs.pipecat.ai/api-reference/server/services/tts/voicefinder) | Text-to-Speech | ✅ works | ✅ works |  |
+| [Voiceitt](https://docs.pipecat.ai/api-reference/server/services/stt/voiceitt) | Speech-to-Text | ✅ works | ✅ works |  |
 | [Voicemaker](https://docs.pipecat.ai/api-reference/server/services/tts/voicemaker) | Text-to-Speech | ✅ works | ✅ works |  |
 | [VoxLock](https://docs.pipecat.ai/api-reference/server/services/audio-filters/voxlock) | Audio Filters | ✅ works | ✅ works |  |
 | [WikiVectors](https://docs.pipecat.ai/api-reference/server/services/knowledge-retrieval/wikivectors) | Knowledge Retrieval | ✅ works | ✅ works |  |
