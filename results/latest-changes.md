@@ -1,3 +1,0 @@
-- **FonadaLabs** is new in the docs: ok
-- **packethush** is new in the docs: ok
-- **Voiceitt** is new in the docs: ok

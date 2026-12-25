@@ -1,1 +1,1 @@
-- **livekit-plugins-packethush** is new on PyPI: ok
+- **livekit-plugins-accelvoice** is new on PyPI: ok
