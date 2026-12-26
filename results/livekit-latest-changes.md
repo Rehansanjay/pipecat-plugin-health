@@ -1,1 +1,2 @@
-- **livekit-plugins-accelvoice** is new on PyPI: ok
+- **icosia-livekit-agent** is new on PyPI: ok
+- **livekit-plugins-giggy** is new on PyPI: ok
