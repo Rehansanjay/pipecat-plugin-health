@@ -1,2 +1,0 @@
-- **icosia-livekit-agent** is new on PyPI: ok
-- **livekit-plugins-giggy** is new on PyPI: ok
