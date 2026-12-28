@@ -27,8 +27,8 @@ per plugin, with its history and a README badge.
 
 ## Status
 
-- **pipecat-ai 1.19.0** (2026-12-27): 101 works, 10 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
-- **pipecat-ai main@7d96b5112** (2026-12-27): 101 works, 10 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
+- **pipecat-ai 1.19.0** (2026-12-28): 105 works, 10 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
+- **pipecat-ai main@7d96b5112** (2026-12-28): 105 works, 10 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
 
 | Plugin | Category | pipecat 1.19.0 | pipecat main@7d96b5112 | Why |
 |---|---|---|---|---|
@@ -92,8 +92,12 @@ per plugin, with its history and a README badge.
 | [Gandr](https://docs.pipecat.ai/api-reference/server/services/tts/gandr) | Text-to-Speech | ✅ works | ✅ works |  |
 | [GMI Cloud](https://docs.pipecat.ai/api-reference/server/services/image-generation/gmicloud) | Image Generation | ✅ works | ✅ works |  |
 | [GMI Cloud](https://docs.pipecat.ai/api-reference/server/services/llm/gmicloud) | Large Language Models | ✅ works | ✅ works |  |
+| [GMI Cloud](https://docs.pipecat.ai/api-reference/server/services/stt/gmicloud) | Speech-to-Text | ✅ works | ✅ works |  |
 | [GMI Cloud](https://docs.pipecat.ai/api-reference/server/services/tts/gmicloud) | Text-to-Speech | ✅ works | ✅ works |  |
+| [GMI Cloud](https://docs.pipecat.ai/api-reference/server/services/translation/gmicloud) | Translation | ✅ works | ✅ works |  |
+| [GMI Cloud](https://docs.pipecat.ai/api-reference/server/services/vision/gmicloud) | Vision | ✅ works | ✅ works |  |
 | [Gnani](https://docs.pipecat.ai/api-reference/server/services/stt/gnani) | Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
+| [GreenPT](https://docs.pipecat.ai/api-reference/server/services/llm/greenpt) | Large Language Models | ✅ works | ✅ works |  |
 | [Harny](https://docs.pipecat.ai/api-reference/server/services/memory/harny) | Memory | ✅ works | ✅ works |  |
 | [hotato](https://docs.pipecat.ai/pipecat/evals/platforms/hotato) | Analytics & Monitoring | ✅ works | ✅ works |  |
 | [Kalpa](https://docs.pipecat.ai/api-reference/server/services/tts/kalpa) | Text-to-Speech | ✅ works | ✅ works |  |

@@ -1,9 +1,9 @@
 {
   "target": "latest",
   "livekit_agents": "1.9.7",
-  "checked_at": "2026-12-27T07:37:52Z",
+  "checked_at": "2026-12-28T08:38:14Z",
   "python": "3.13.18",
-  "seconds": 249,
+  "seconds": 259,
   "plugins": [
     {
       "name": "fireworks-livekit",
@@ -33,7 +33,7 @@
       "kinds": [],
       "status": "broken",
       "reason": "import fireworks_livekit: ModuleNotFoundError: No module named 'dotenv'",
-      "seconds": 12.2
+      "seconds": 13.2
     },
     {
       "name": "fireworks-livekit-voice-agent",
@@ -63,7 +63,7 @@
       "kinds": [],
       "status": "broken",
       "reason": "import fireworks_livekit_voice_agent: ModuleNotFoundError: No module named 'dotenv'",
-      "seconds": 12.7
+      "seconds": 11.5
     },
     {
       "name": "livekit-plugins-alicloud",
@@ -93,7 +93,7 @@
       "kinds": [],
       "status": "broken",
       "reason": "import livekit.plugins.aliyun: ModuleNotFoundError: No module named 'httpx'",
-      "seconds": 10.6
+      "seconds": 10.3
     },
     {
       "name": "livekit-plugins-dify",
@@ -128,7 +128,7 @@
       "kinds": [],
       "status": "broken",
       "reason": "import livekit.plugins.dify: ModuleNotFoundError: No module named 'httpx'",
-      "seconds": 9.5
+      "seconds": 10.2
     },
     {
       "name": "livekit-plugins-directai",
@@ -163,7 +163,7 @@
       "kinds": [],
       "status": "broken",
       "reason": "import livekit.plugins.directai: TypeError: Plugin.__init__() missing 1 required positional argument: 'package'",
-      "seconds": 10.6
+      "seconds": 11.9
     },
     {
       "name": "livekit-plugins-floe-v1",
@@ -197,7 +197,7 @@
       "kinds": [],
       "status": "broken",
       "reason": "import livekit.plugins.floe: ModuleNotFoundError: No module named 'httpx'",
-      "seconds": 12.0
+      "seconds": 11.9
     },
     {
       "name": "livekit-plugins-lehui",
@@ -235,7 +235,7 @@
       ],
       "status": "broken",
       "reason": "import livekit.plugins.aliyun: ModuleNotFoundError: No module named 'httpx'",
-      "seconds": 11.7
+      "seconds": 11.5
     },
     {
       "name": "livekit-plugins-nextevi",
@@ -281,7 +281,7 @@
       ],
       "status": "broken",
       "reason": "livekit_nextevi.nextevi_stt.NextEVISTTStream cannot be created, missing: _run",
-      "seconds": 10.1
+      "seconds": 10.3
     },
     {
       "name": "livekit-plugins-volcenginee",
@@ -311,7 +311,7 @@
       "kinds": [],
       "status": "broken",
       "reason": "import livekit.plugins.volcengine: ModuleNotFoundError: No module named 'httpx'",
-      "seconds": 10.1
+      "seconds": 11.5
     },
     {
       "name": "lampgo-livekit-agent-sdk",
@@ -324,7 +324,7 @@
       "reason": "Because all versions of lampgo-livekit-agent-sdk depend on livekit-api>=1.0.7,<2 and livekit-agents==1.9.7 depends on livekit-api>=2.1.0,<3, we can conclude that all versions of lampgo-livekit-agent-sdk and livekit-agents==1.9.7 are incompatible.",
       "pin": "unknown",
       "pin_reason": "would not install even with the livekit-agents pin lifted",
-      "seconds": 0.8
+      "seconds": 0.9
     },
     {
       "name": "livekit-ai-note-taker",
@@ -340,7 +340,7 @@
       "reason": "Because livekit-ai-note-taker>=0.1.8 depends on opentelemetry-sdk>=1.34.1,<1.39 and livekit-agents==1.9.7 depends on opentelemetry-sdk>=1.45,<1.46, we can conclude that livekit-agents==1.9.7 and livekit-ai-note-taker>=0.1.8 are incompatible.",
       "pin": "unknown",
       "pin_reason": "would not install even with the livekit-agents pin lifted",
-      "seconds": 0.8
+      "seconds": 1.2
     },
     {
       "name": "livekit-plugins-baidu",
@@ -353,7 +353,7 @@
       "reason": "requires livekit-agents==1.2.9",
       "pin": "compatible",
       "pin_reason": "imports and creates its classes; only the version range blocks it",
-      "seconds": 9.4
+      "seconds": 12.1
     },
     {
       "name": "livekit-plugins-chinese",
@@ -366,7 +366,7 @@
       "reason": "requires livekit-agents==1.1.2",
       "pin": "unknown",
       "pin_reason": "could not tell: import publish: ModuleNotFoundError: No module named 'dotenv'",
-      "seconds": 9.6
+      "seconds": 12.1
     },
     {
       "name": "livekit-plugins-llama-index",
@@ -384,7 +384,7 @@
       "reason": "requires livekit-agents>=0.12.20,<1.0.0",
       "pin": "unknown",
       "pin_reason": "could not tell: import livekit.plugins.llama_index: ModuleNotFoundError: No module named 'llama_index'",
-      "seconds": 12.1
+      "seconds": 12.9
     },
     {
       "name": "livekit-plugins-satham",
@@ -399,7 +399,7 @@
       "reason": "requires livekit-agents>=1.8.12,<1.9.dev0",
       "pin": "compatible",
       "pin_reason": "imports and creates its classes; only the version range blocks it",
-      "seconds": 11.8
+      "seconds": 12.6
     },
     {
       "name": "livekit-plugins-tencent",
@@ -412,7 +412,7 @@
       "reason": "requires livekit-agents==1.2.9",
       "pin": "compatible",
       "pin_reason": "imports and creates its classes; only the version range blocks it",
-      "seconds": 11.7
+      "seconds": 10.9
     },
     {
       "name": "livekit-plugins-tenms",
@@ -428,7 +428,7 @@
       "reason": "requires livekit-agents>=1.8,<1.9",
       "pin": "compatible",
       "pin_reason": "imports and creates its classes; only the version range blocks it",
-      "seconds": 10.2
+      "seconds": 12.6
     },
     {
       "name": "livekit-plugins-voicemem",
@@ -446,7 +446,7 @@
       "reason": "requires livekit-agents>=1.6.0,<1.8",
       "pin": "compatible",
       "pin_reason": "imports and creates its classes; only the version range blocks it",
-      "seconds": 11.8
+      "seconds": 13.1
     },
     {
       "name": "livekit-plugins-wuba",
@@ -459,7 +459,7 @@
       "reason": "requires livekit-agents==1.2.9",
       "pin": "compatible",
       "pin_reason": "imports and creates its classes; only the version range blocks it",
-      "seconds": 13.3
+      "seconds": 11.7
     },
     {
       "name": "livekit-plugins-xunfei",
@@ -472,7 +472,7 @@
       "reason": "requires livekit-agents==1.2.9",
       "pin": "compatible",
       "pin_reason": "imports and creates its classes; only the version range blocks it",
-      "seconds": 11.0
+      "seconds": 11.2
     },
     {
       "name": "livekit-plugins-zhipu",
@@ -485,7 +485,7 @@
       "reason": "requires livekit-agents==1.2.9",
       "pin": "unknown",
       "pin_reason": "could not tell: import livekit.plugins.zhipu: ModuleNotFoundError: No module named 'httpx'",
-      "seconds": 11.0
+      "seconds": 8.7
     },
     {
       "name": "livekit_openai_agents",
@@ -501,24 +501,24 @@
       "reason": "requires livekit-agents==1.1.3",
       "pin": "compatible",
       "pin_reason": "imports and creates its classes; only the version range blocks it",
-      "seconds": 14.1
+      "seconds": 16.3
     },
     {
       "name": "meshagent-livekit",
-      "version": "0.62.0",
+      "version": "0.63.0",
       "summary": "Livekit support for Meshagent",
       "requirement": "livekit-agents~=1.3",
-      "released": "2026-12-18",
+      "released": "2026-12-28",
       "links": {
         "Documentation": "https://docs.meshagent.com",
         "Source": "https://www.meshagent.com",
         "Website": "https://www.meshagent.com"
       },
       "status": "pinned",
-      "reason": "Because meshagent-livekit>=0.62.0 depends on livekit-api>=1.1,<2.dev0 and livekit-agents==1.9.7 depends on livekit-api>=2.1.0,<3, we can conclude that livekit-agents==1.9.7 and meshagent-livekit>=0.62.0 are incompatible.",
+      "reason": "Because meshagent-livekit>=0.63.0 depends on livekit-api>=1.1,<2.dev0 and livekit-agents==1.9.7 depends on livekit-api>=2.1.0,<3, we can conclude that livekit-agents==1.9.7 and meshagent-livekit>=0.63.0 are incompatible.",
       "pin": "unknown",
       "pin_reason": "would not install even with the livekit-agents pin lifted",
-      "seconds": 0.8
+      "seconds": 0.9
     },
     {
       "name": "tw-livekit",
@@ -531,7 +531,7 @@
       "reason": "requires livekit-agents==1.8.1",
       "pin": "compatible",
       "pin_reason": "imports and creates its classes; only the version range blocks it",
-      "seconds": 10.0
+      "seconds": 11.7
     },
     {
       "name": "urun-livekit",
@@ -550,7 +550,7 @@
       "reason": "requires livekit-agents==1.8.13",
       "pin": "compatible",
       "pin_reason": "imports and creates its classes; only the version range blocks it",
-      "seconds": 8.9
+      "seconds": 10.4
     },
     {
       "name": "livekit-lkscaler",
@@ -565,7 +565,7 @@
       },
       "status": "uninstallable",
       "reason": "Because lkscaler-core was not found in the package registry and all versions of livekit-lkscaler depend on lkscaler-core>=0.1.0, we can conclude that all versions of livekit-lkscaler cannot be used.",
-      "seconds": 0.5
+      "seconds": 0.8
     },
     {
       "name": "livekit-plugins-realtimestt",
@@ -576,7 +576,7 @@
       "links": {},
       "status": "uninstallable",
       "reason": "`pyaudio` (v0.2.14) was included because `livekit-plugins-realtimestt` (v0.1.1) depends on `realtimestt` (v1.2.0) which depends on `pyaudio`",
-      "seconds": 5.5
+      "seconds": 4.4
     },
     {
       "name": "ai-coustics-livekit-extras",
@@ -607,7 +607,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 13.1
+      "seconds": 14.1
     },
     {
       "name": "ai-coustics-livekit-plugin",
@@ -638,7 +638,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 13.1
+      "seconds": 13.8
     },
     {
       "name": "alexein-livekit",
@@ -667,7 +667,33 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 14.2
+      "seconds": 12.8
+    },
+    {
+      "name": "audiolabtools-livekit",
+      "version": "0.1.1",
+      "summary": "Watch the caller and the agent in a LiveKit Agents session (Python) with the AudioLab live monitor: gaps, clipping, level drops, dead air, hum. The audio stays on your machine.",
+      "requirement": "livekit-agents>=1.9",
+      "released": "2026-12-28",
+      "links": {
+        "Homepage": "https://audiolab.tools/docs/voicelab/livekit-agent-hears-a-broken-call"
+      },
+      "probe": {
+        "livekit_agents": "1.9.7",
+        "distribution": "audiolabtools-livekit==0.1.1",
+        "packages": [
+          "audiolab_livekit"
+        ],
+        "top_level_errors": [],
+        "submodule_errors": [],
+        "kinds": [],
+        "classes": [],
+        "abstract_classes": []
+      },
+      "kinds": [],
+      "status": "ok",
+      "reason": "",
+      "seconds": 9.9
     },
     {
       "name": "callva-livekit",
@@ -694,7 +720,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 13.0
+      "seconds": 13.9
     },
     {
       "name": "dataspike-livekit-plugins",
@@ -722,7 +748,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 13.7
+      "seconds": 12.7
     },
     {
       "name": "deepslate-livekit",
@@ -757,7 +783,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 12.9
+      "seconds": 12.4
     },
     {
       "name": "hindsight-livekit",
@@ -786,7 +812,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 14.7
+      "seconds": 15.0
     },
     {
       "name": "icosia-livekit-agent",
@@ -815,7 +841,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.5
+      "seconds": 11.5
     },
     {
       "name": "laidline-livekit",
@@ -843,7 +869,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 18.7
+      "seconds": 21.6
     },
     {
       "name": "livekit-agents-adapter",
@@ -878,7 +904,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.2
+      "seconds": 11.1
     },
     {
       "name": "livekit-agents-datacircle",
@@ -906,7 +932,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 11.1
+      "seconds": 11.9
     },
     {
       "name": "livekit-ai-switchboard",
@@ -940,7 +966,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.4
+      "seconds": 11.3
     },
     {
       "name": "livekit-akapulu",
@@ -968,7 +994,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 11.4
+      "seconds": 10.0
     },
     {
       "name": "livekit-any-sfu",
@@ -999,7 +1025,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 12.2
+      "seconds": 11.7
     },
     {
       "name": "livekit-blynt",
@@ -1030,7 +1056,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.0
+      "seconds": 8.6
     },
     {
       "name": "livekit-browser",
@@ -1058,7 +1084,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.3
+      "seconds": 9.8
     },
     {
       "name": "livekit-evals",
@@ -1087,7 +1113,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.1
+      "seconds": 14.5
     },
     {
       "name": "livekit-flows",
@@ -1114,7 +1140,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 11.3
+      "seconds": 12.6
     },
     {
       "name": "livekit-gmicloud",
@@ -1145,7 +1171,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.8
+      "seconds": 13.8
     },
     {
       "name": "livekit-memorysync",
@@ -1173,7 +1199,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 14.5
+      "seconds": 14.8
     },
     {
       "name": "livekit-murf",
@@ -1212,7 +1238,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 12.0
+      "seconds": 10.2
     },
     {
       "name": "livekit-piopiy",
@@ -1240,7 +1266,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.2
+      "seconds": 12.1
     },
     {
       "name": "livekit-plugins-accelvoice",
@@ -1275,7 +1301,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.1
+      "seconds": 10.6
     },
     {
       "name": "livekit-plugins-addisai",
@@ -1315,7 +1341,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 12.2
+      "seconds": 11.7
     },
     {
       "name": "livekit-plugins-ai-coustics",
@@ -1346,7 +1372,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.2
+      "seconds": 11.0
     },
     {
       "name": "livekit-plugins-aliyun",
@@ -1393,7 +1419,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.7
+      "seconds": 13.6
     },
     {
       "name": "livekit-plugins-alkove",
@@ -1427,7 +1453,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.3
+      "seconds": 10.5
     },
     {
       "name": "livekit-plugins-anva",
@@ -1455,7 +1481,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.5
+      "seconds": 9.4
     },
     {
       "name": "livekit-plugins-autessa",
@@ -1481,7 +1507,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 12.7
+      "seconds": 12.2
     },
     {
       "name": "livekit-plugins-avarole",
@@ -1509,7 +1535,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.3
+      "seconds": 11.7
     },
     {
       "name": "livekit-plugins-avatarioai",
@@ -1537,7 +1563,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.2
+      "seconds": 10.6
     },
     {
       "name": "livekit-plugins-bakbak",
@@ -1579,7 +1605,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.9
+      "seconds": 10.1
     },
     {
       "name": "livekit-plugins-bodhi",
@@ -1642,7 +1668,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.7
+      "seconds": 12.9
     },
     {
       "name": "livekit-plugins-browser",
@@ -1670,7 +1696,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 9.9
+      "seconds": 10.1
     },
     {
       "name": "livekit-plugins-bytedance",
@@ -1709,7 +1735,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.5
+      "seconds": 10.9
     },
     {
       "name": "livekit-plugins-callyourai",
@@ -1738,7 +1764,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.5
+      "seconds": 13.1
     },
     {
       "name": "livekit-plugins-chariot",
@@ -1779,7 +1805,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.6
+      "seconds": 10.8
     },
     {
       "name": "livekit-plugins-chatfx",
@@ -1806,7 +1832,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 11.8
+      "seconds": 10.9
     },
     {
       "name": "livekit-plugins-clevrlabs",
@@ -1839,7 +1865,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 19.9
+      "seconds": 18.5
     },
     {
       "name": "livekit-plugins-deepgram-flux-multi",
@@ -1881,7 +1907,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.1
+      "seconds": 12.4
     },
     {
       "name": "livekit-plugins-denoise",
@@ -1909,7 +1935,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.3
+      "seconds": 10.7
     },
     {
       "name": "livekit-plugins-difyai",
@@ -1940,7 +1966,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.8
+      "seconds": 12.2
     },
     {
       "name": "livekit-plugins-dtln",
@@ -1969,7 +1995,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.7
+      "seconds": 8.9
     },
     {
       "name": "livekit-plugins-duplexjev",
@@ -1997,7 +2023,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 12.0
+      "seconds": 9.8
     },
     {
       "name": "livekit-plugins-duplexjev-detectors",
@@ -2021,7 +2047,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.5
+      "seconds": 9.8
     },
     {
       "name": "livekit-plugins-engram",
@@ -2050,7 +2076,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.8
+      "seconds": 11.2
     },
     {
       "name": "livekit-plugins-euphon-vad-r",
@@ -2085,7 +2111,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.4
+      "seconds": 11.7
     },
     {
       "name": "livekit-plugins-external-turn-detector",
@@ -2113,7 +2139,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 11.4
+      "seconds": 13.3
     },
     {
       "name": "livekit-plugins-facemode",
@@ -2140,7 +2166,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 13.5
+      "seconds": 10.5
     },
     {
       "name": "livekit-plugins-fanar",
@@ -2181,7 +2207,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 13.5
+      "seconds": 16.0
     },
     {
       "name": "livekit-plugins-faseeh",
@@ -2219,7 +2245,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 12.4
+      "seconds": 12.6
     },
     {
       "name": "livekit-plugins-firered-vad",
@@ -2251,7 +2277,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 14.5
+      "seconds": 15.7
     },
     {
       "name": "livekit-plugins-flashtts",
@@ -2282,7 +2308,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.4
+      "seconds": 13.9
     },
     {
       "name": "livekit-plugins-fsmn-vad",
@@ -2313,7 +2339,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 13.2
+      "seconds": 12.9
     },
     {
       "name": "livekit-plugins-gandr",
@@ -2348,7 +2374,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.8
+      "seconds": 11.4
     },
     {
       "name": "livekit-plugins-giggy",
@@ -2387,7 +2413,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.1
+      "seconds": 10.1
     },
     {
       "name": "livekit-plugins-google-extended",
@@ -2439,7 +2465,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 22.3
+      "seconds": 26.6
     },
     {
       "name": "livekit-plugins-gradium-upgrade",
@@ -2478,7 +2504,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.4
+      "seconds": 11.2
     },
     {
       "name": "livekit-plugins-hedra",
@@ -2506,7 +2532,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 11.3
+      "seconds": 9.8
     },
     {
       "name": "livekit-plugins-hg",
@@ -2534,7 +2560,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.1
+      "seconds": 12.3
     },
     {
       "name": "livekit-plugins-hgl",
@@ -2562,7 +2588,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 9.4
+      "seconds": 11.5
     },
     {
       "name": "livekit-plugins-humanlike",
@@ -2589,7 +2615,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 7.7
+      "seconds": 10.4
     },
     {
       "name": "livekit-plugins-hush",
@@ -2617,7 +2643,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.4
+      "seconds": 11.7
     },
     {
       "name": "livekit-plugins-induslabs",
@@ -2669,7 +2695,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.0
+      "seconds": 12.0
     },
     {
       "name": "livekit-plugins-klassifier",
@@ -2708,7 +2734,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 12.5
+      "seconds": 9.7
     },
     {
       "name": "livekit-plugins-klyvo",
@@ -2737,7 +2763,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.3
+      "seconds": 10.2
     },
     {
       "name": "livekit-plugins-knowlithic",
@@ -2769,7 +2795,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.8
+      "seconds": 10.4
     },
     {
       "name": "livekit-plugins-kyutai-lasuite",
@@ -2804,7 +2830,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.3
+      "seconds": 13.6
     },
     {
       "name": "livekit-plugins-langgraph",
@@ -2840,7 +2866,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 14.8
+      "seconds": 17.3
     },
     {
       "name": "livekit-plugins-limops",
@@ -2874,7 +2900,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 14.6
+      "seconds": 13.8
     },
     {
       "name": "livekit-plugins-lingospeak",
@@ -2901,7 +2927,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 11.1
+      "seconds": 11.4
     },
     {
       "name": "livekit-plugins-marbert",
@@ -2927,7 +2953,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 37.6
+      "seconds": 36.7
     },
     {
       "name": "livekit-plugins-meshlite",
@@ -2956,7 +2982,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.7
+      "seconds": 10.1
     },
     {
       "name": "livekit-plugins-minimax-ai",
@@ -2992,7 +3018,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.4
+      "seconds": 10.2
     },
     {
       "name": "livekit-plugins-moses",
@@ -3034,7 +3060,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.7
+      "seconds": 8.9
     },
     {
       "name": "livekit-plugins-munsit",
@@ -3077,7 +3103,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.0
+      "seconds": 10.6
     },
     {
       "name": "livekit-plugins-murf-bvc",
@@ -3101,7 +3127,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 13.9
+      "seconds": 14.9
     },
     {
       "name": "livekit-plugins-n8n",
@@ -3137,7 +3163,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.1
+      "seconds": 12.0
     },
     {
       "name": "livekit-plugins-namo-turn-detector",
@@ -3165,7 +3191,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 12.7
+      "seconds": 10.3
     },
     {
       "name": "livekit-plugins-olign",
@@ -3198,7 +3224,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.9
+      "seconds": 8.8
     },
     {
       "name": "livekit-plugins-oogam",
@@ -3239,7 +3265,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 13.2
+      "seconds": 15.3
     },
     {
       "name": "livekit-plugins-openai-sse",
@@ -3275,7 +3301,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 8.7
+      "seconds": 9.6
     },
     {
       "name": "livekit-plugins-openai-sse-tts",
@@ -3311,7 +3337,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.9
+      "seconds": 10.6
     },
     {
       "name": "livekit-plugins-packethush",
@@ -3341,7 +3367,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.6
+      "seconds": 10.2
     },
     {
       "name": "livekit-plugins-pinch",
@@ -3370,7 +3396,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 8.8
+      "seconds": 12.6
     },
     {
       "name": "livekit-plugins-piper-tts",
@@ -3406,7 +3432,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 12.1
+      "seconds": 11.0
     },
     {
       "name": "livekit-plugins-playai",
@@ -3442,7 +3468,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 12.8
+      "seconds": 12.2
     },
     {
       "name": "livekit-plugins-plotweaver",
@@ -3481,7 +3507,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.7
+      "seconds": 9.5
     },
     {
       "name": "livekit-plugins-pocket",
@@ -3516,7 +3542,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.1
+      "seconds": 10.4
     },
     {
       "name": "livekit-plugins-pyai",
@@ -3556,7 +3582,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.8
+      "seconds": 12.3
     },
     {
       "name": "livekit-plugins-quickdial",
@@ -3596,7 +3622,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 8.8
+      "seconds": 10.9
     },
     {
       "name": "livekit-plugins-rabel",
@@ -3630,7 +3656,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.6
+      "seconds": 10.3
     },
     {
       "name": "livekit-plugins-rag",
@@ -3658,7 +3684,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.2
+      "seconds": 9.0
     },
     {
       "name": "livekit-plugins-readaloud",
@@ -3693,7 +3719,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.5
+      "seconds": 11.6
     },
     {
       "name": "livekit-plugins-realtimevad",
@@ -3733,7 +3759,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 12.2
+      "seconds": 11.8
     },
     {
       "name": "livekit-plugins-relay-speech",
@@ -3765,7 +3791,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.3
+      "seconds": 12.3
     },
     {
       "name": "livekit-plugins-reverie",
@@ -3800,7 +3826,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.5
+      "seconds": 8.8
     },
     {
       "name": "livekit-plugins-rumik",
@@ -3837,7 +3863,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 9.7
+      "seconds": 8.9
     },
     {
       "name": "livekit-plugins-rumik-ai",
@@ -3909,7 +3935,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.0
+      "seconds": 9.2
     },
     {
       "name": "livekit-plugins-selviaai",
@@ -3936,7 +3962,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.1
+      "seconds": 9.9
     },
     {
       "name": "livekit-plugins-shunyalabs",
@@ -3975,7 +4001,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.0
+      "seconds": 12.3
     },
     {
       "name": "livekit-plugins-shunyalabsai",
@@ -4014,7 +4040,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.7
+      "seconds": 11.9
     },
     {
       "name": "livekit-plugins-slng",
@@ -4054,7 +4080,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.5
+      "seconds": 10.8
     },
     {
       "name": "livekit-plugins-sonex",
@@ -4090,7 +4116,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.1
+      "seconds": 10.8
     },
     {
       "name": "livekit-plugins-sophon",
@@ -4123,7 +4149,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 15.6
+      "seconds": 13.6
     },
     {
       "name": "livekit-plugins-stork",
@@ -4151,7 +4177,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.0
+      "seconds": 9.0
     },
     {
       "name": "livekit-plugins-sub200",
@@ -4186,7 +4212,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.5
+      "seconds": 9.4
     },
     {
       "name": "livekit-plugins-talkingavatar",
@@ -4215,7 +4241,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 9.8
+      "seconds": 10.9
     },
     {
       "name": "livekit-plugins-talklabs",
@@ -4255,7 +4281,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.9
+      "seconds": 11.3
     },
     {
       "name": "livekit-plugins-talksign",
@@ -4285,7 +4311,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 11.7
+      "seconds": 11.8
     },
     {
       "name": "livekit-plugins-tenvad",
@@ -4363,7 +4389,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 12.2
+      "seconds": 11.2
     },
     {
       "name": "livekit-plugins-truebar-telephony",
@@ -4400,7 +4426,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.8
+      "seconds": 10.6
     },
     {
       "name": "livekit-plugins-truefan",
@@ -4426,7 +4452,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 11.0
+      "seconds": 10.1
     },
     {
       "name": "livekit-plugins-trugen",
@@ -4454,7 +4480,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 9.5
+      "seconds": 8.3
     },
     {
       "name": "livekit-plugins-tts-cache-router",
@@ -4490,7 +4516,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.0
+      "seconds": 9.0
     },
     {
       "name": "livekit-plugins-turn-detection",
@@ -4518,7 +4544,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 19.5
+      "seconds": 22.6
     },
     {
       "name": "livekit-plugins-uplift",
@@ -4592,7 +4618,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.0
+      "seconds": 10.1
     },
     {
       "name": "livekit-plugins-valenceai",
@@ -4627,7 +4653,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.2
+      "seconds": 9.5
     },
     {
       "name": "livekit-plugins-voho",
@@ -4668,7 +4694,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.2
+      "seconds": 10.2
     },
     {
       "name": "livekit-plugins-voicefilter-lite",
@@ -4701,7 +4727,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.6
+      "seconds": 14.6
     },
     {
       "name": "livekit-plugins-volcengine",
@@ -4750,7 +4776,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 11.3
+      "seconds": 11.6
     },
     {
       "name": "livekit-plugins-voxist",
@@ -4792,7 +4818,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 10.9
+      "seconds": 10.3
     },
     {
       "name": "livekit-streaming-tts",
@@ -4839,7 +4865,7 @@
       ],
       "status": "ok",
       "reason": "",
-      "seconds": 16.0
+      "seconds": 15.1
     },
     {
       "name": "livekit-wakeword-bench",
@@ -4867,7 +4893,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 17.0
+      "seconds": 17.7
     },
     {
       "name": "maximem-synap-livekit-agents",
@@ -4891,7 +4917,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 11.3
+      "seconds": 15.3
     },
     {
       "name": "memoair-livekit",
@@ -4920,7 +4946,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 14.4
+      "seconds": 13.3
     },
     {
       "name": "parlot-instrumentation-livekit",
@@ -4950,7 +4976,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 12.7
+      "seconds": 12.3
     },
     {
       "name": "prefactor-livekit",
@@ -4974,7 +5000,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.1
+      "seconds": 11.3
     },
     {
       "name": "recall-livekit",
@@ -5003,7 +5029,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 11.0
+      "seconds": 13.2
     },
     {
       "name": "relaymessenger-livekit",
@@ -5030,7 +5056,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 13.8
+      "seconds": 11.3
     },
     {
       "name": "respan-instrumentation-livekit",
@@ -5054,7 +5080,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 12.2
+      "seconds": 15.3
     },
     {
       "name": "roark-analytics-python-livekit",
@@ -5083,7 +5109,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 13.1
+      "seconds": 15.2
     },
     {
       "name": "saa-livekit-client",
@@ -5113,7 +5139,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.7
+      "seconds": 14.2
     },
     {
       "name": "supermemory-livekit",
@@ -5141,7 +5167,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 10.8
+      "seconds": 13.9
     },
     {
       "name": "tuner-livekit-sdk",
@@ -5168,7 +5194,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 11.0
+      "seconds": 13.7
     },
     {
       "name": "zep-livekit",
@@ -5198,7 +5224,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 6.9
+      "seconds": 11.3
     },
     {
       "name": "zizkadb-livekit",
@@ -5227,7 +5253,7 @@
       "kinds": [],
       "status": "ok",
       "reason": "",
-      "seconds": 7.0
+      "seconds": 5.5
     }
   ]
 }
