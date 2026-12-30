@@ -19,11 +19,10 @@ import importlib
 import importlib.metadata as md
 import inspect
 import json
-import re
 import sys
 import warnings
 
-from probe import _canon, _error, installed_modules
+from probe import _canon, _error, installed_modules, unfinished_classes
 
 # (module, class, label): the bases a plugin implements. Missing ones are skipped, so
 # the probe still runs on older and newer livekit-agents.
@@ -103,10 +102,8 @@ def main(out_path: str, project: str) -> None:
                 qual = f"{obj.__module__}.{obj.__qualname__}"
                 result["classes"].append(qual)
                 kinds.update(labels)
-                # Classes named Base*/Abstract* (or private) are meant to be subclassed.
-                if inspect.isabstract(obj) and not re.match(r"_*(Base|Abstract)", obj.__name__):
-                    result["abstract_classes"].append({"class": qual, "missing": sorted(obj.__abstractmethods__)})
         result["kinds"] = sorted(kinds)
+        result["abstract_classes"] = unfinished_classes(seen)
     except BaseException as exc:  # noqa: BLE001
         result["top_level_errors"].append(_error("<probe>", exc))
 

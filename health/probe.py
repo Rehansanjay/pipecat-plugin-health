@@ -108,6 +108,22 @@ def _error(module: str, exc: BaseException) -> dict:
     }
 
 
+def unfinished_classes(classes) -> list[dict]:
+    """Classes that can't be created, leaving out the ones that are only there to be subclassed.
+
+    A shared base is abstract on purpose. It is recognised by its name (Base*, Abstract*)
+    or by a class in the same package that completes it: pipecat-zonos3 keeps the common
+    code in ``_Zonos3TTSBase`` and implements ``run_tts`` in the two services users import.
+    """
+    return [
+        {"class": f"{c.__module__}.{c.__qualname__}", "missing": sorted(c.__abstractmethods__)}
+        for c in sorted(classes, key=lambda c: (c.__module__, c.__qualname__))
+        if inspect.isabstract(c)
+        and not re.match(r"_*(Base|Abstract)", c.__name__)
+        and not any(issubclass(other, c) and not inspect.isabstract(other) for other in classes)
+    ]
+
+
 # Methods pipecat itself calls on a plugin's class, by the base class that declares them.
 # It passes every argument by position, so the base method's own signature is the contract.
 CALLED_BY_PIPECAT = [
@@ -207,12 +223,10 @@ def main(out_path: str, specs: list[str]) -> None:
                 seen.add(obj)
                 qual = f"{obj.__module__}.{obj.__qualname__}"
                 result["services"].append(qual)
-                # Classes named Base*/Abstract* are meant to be subclassed.
-                if inspect.isabstract(obj) and not re.match(r"_?(Base|Abstract)", obj.__name__):
-                    result["abstract_services"].append({"class": qual, "missing": sorted(obj.__abstractmethods__)})
                 for base, method in contracts:
                     if issubclass(obj, base) and (mismatch := signature_mismatch(obj, base, method)):
                         result["signature_errors"].append(mismatch)
+        result["abstract_services"] = unfinished_classes(seen)
     except BaseException as exc:  # noqa: BLE001
         result["top_level_errors"].append(_error("<probe>", exc))
 

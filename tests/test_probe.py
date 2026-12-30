@@ -1,8 +1,9 @@
+import abc
 import functools
 
 import pytest
 
-from health.probe import installed_modules, signature_mismatch
+from health.probe import installed_modules, signature_mismatch, unfinished_classes
 
 
 class FakeDist:
@@ -82,3 +83,34 @@ def test_method_pipecat_cannot_call_is_reported(cls):
 @pytest.mark.parametrize("cls", [Renamed, Variadic, Optional, Inherits])
 def test_method_pipecat_can_call_is_not_reported(cls):
     assert signature_mismatch(cls, Base, "run_tts") is None
+
+
+class _SharedTTSBase(abc.ABC):
+    @abc.abstractmethod
+    async def run_tts(self, text, context_id): ...
+
+
+class FinishedTTS(_SharedTTSBase):
+    async def run_tts(self, text, context_id): ...
+
+
+class UnfinishedTTS(_SharedTTSBase):
+    pass
+
+
+def _names(classes):
+    return [c["class"].rsplit(".", 1)[-1] for c in unfinished_classes(classes)]
+
+
+def test_a_shared_base_that_a_service_completes_is_not_a_fault():
+    # pipecat-zonos3 was reported broken for its _Zonos3TTSBase.
+    assert _names({_SharedTTSBase, FinishedTTS}) == []
+
+
+def test_a_service_missing_a_method_is_still_reported():
+    assert _names({_SharedTTSBase, FinishedTTS, UnfinishedTTS}) == ["UnfinishedTTS"]
+
+
+def test_a_base_that_nothing_completes_is_still_reported():
+    assert _names({_SharedTTSBase, UnfinishedTTS}) == ["UnfinishedTTS", "_SharedTTSBase"]
+    assert unfinished_classes({UnfinishedTTS})[0]["missing"] == ["run_tts"]
