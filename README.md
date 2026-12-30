@@ -27,8 +27,8 @@ per plugin, with its history and a README badge.
 
 ## Status
 
-- **pipecat-ai 1.19.0** (2026-12-29): 105 works, 10 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
-- **pipecat-ai main@7d96b5112** (2026-12-29): 105 works, 10 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
+- **pipecat-ai 1.19.0** (2026-12-30): 107 works, 10 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
+- **pipecat-ai main@7d96b5112** (2026-12-30): 107 works, 10 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
 
 | Plugin | Category | pipecat 1.19.0 | pipecat main@7d96b5112 | Why |
 |---|---|---|---|---|
@@ -84,7 +84,6 @@ per plugin, with its history and a README badge.
 | [Euphon VAD-R](https://docs.pipecat.ai/api-reference/server/utilities/turn-detection/euphon-vad-r) | Turn Detection, VAD | ✅ works | ✅ works |  |
 | [Familiar-1](https://docs.pipecat.ai/api-reference/server/services/s2s/familiar) | Realtime LLM | ✅ works | ✅ works |  |
 | [Finchvox](https://docs.pipecat.ai/api-reference/server/services/analytics/finchvox) | Analytics & Monitoring | ✅ works | ✅ works |  |
-| [Floe](https://docs.pipecat.ai/api-reference/server/services/llm/floe) | Large Language Models, Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
 | [floe-guard](https://docs.pipecat.ai/api-reference/server/services/analytics/floe) | Analytics & Monitoring | ✅ works | ✅ works |  |
 | [FonadaLabs](https://docs.pipecat.ai/api-reference/server/services/stt/fonadalabs) | Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
 | [FreeSWITCH](https://docs.pipecat.ai/api-reference/server/services/serializers/freeswitch) | Serializers | ✅ works | ✅ works |  |
@@ -113,9 +112,11 @@ per plugin, with its history and a README badge.
 | [Murf AI](https://docs.pipecat.ai/api-reference/server/services/tts/murf) | Text-to-Speech | ✅ works | ✅ works |  |
 | [Noveum Trace](https://docs.pipecat.ai/api-reference/server/services/analytics/noveum-trace) | Analytics & Monitoring | ✅ works | ✅ works |  |
 | [Ojin](https://docs.pipecat.ai/api-reference/server/services/video/ojin) | Video | ✅ works | ✅ works |  |
+| [Oogam](https://docs.pipecat.ai/api-reference/server/services/stt/oogam) | Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
 | [OpenInference](https://docs.pipecat.ai/api-reference/server/services/analytics/openinference) | Analytics & Monitoring | ✅ works | ✅ works |  |
 | [Ormem](https://docs.pipecat.ai/api-reference/server/services/memory/ormem) | Memory | ✅ works | ✅ works |  |
 | [packethush](https://docs.pipecat.ai/api-reference/server/services/audio-filters/packethush) | Audio Filters | ✅ works | ✅ works |  |
+| [Par](https://docs.pipecat.ai/api-reference/server/services/memory/par) | Memory | ✅ works | ✅ works |  |
 | [Pinch](https://docs.pipecat.ai/api-reference/server/services/translation/pinch) | Translation | ✅ works | ✅ works |  |
 | [Pipecat Backchannel](https://docs.pipecat.ai/api-reference/server/extensions/pipecat-backchannel) | Extensions | ✅ works | ✅ works |  |
 | [Pipecat Guardrails](https://docs.pipecat.ai/api-reference/server/extensions/pipecat-guardrails) | Extensions | ✅ works | ✅ works |  |
@@ -133,6 +134,7 @@ per plugin, with its history and a README badge.
 | [Roark](https://docs.pipecat.ai/api-reference/server/services/analytics/roark) | Analytics & Monitoring | ✅ works | ✅ works |  |
 | [RTZR](https://docs.pipecat.ai/api-reference/server/services/stt/rtzr) | Speech-to-Text | ✅ works | ✅ works |  |
 | [Saidwire](https://docs.pipecat.ai/api-reference/server/services/stt/saidwire) | Speech-to-Text | ✅ works | ✅ works |  |
+| [Selvia AI](https://docs.pipecat.ai/api-reference/server/services/video/selviaai) | Video | ✅ works | ✅ works |  |
 | [SILMA AI](https://docs.pipecat.ai/api-reference/server/services/tts/silma) | Text-to-Speech | ✅ works | ✅ works |  |
 | [SIPhon](https://docs.pipecat.ai/api-reference/server/services/serializers/siphon) | Serializers | ✅ works | ✅ works |  |
 | [SLNG](https://docs.pipecat.ai/api-reference/server/services/stt/slng) | Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |

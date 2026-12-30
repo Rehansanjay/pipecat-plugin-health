@@ -1,0 +1,3 @@
+- **Oogam** is new in the docs: ok
+- **Par** is new in the docs: ok
+- **Selvia AI** is new in the docs: ok
