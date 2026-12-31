@@ -1,3 +1,3 @@
-- **Oogam** is new in the docs: ok
-- **Par** is new in the docs: ok
-- **Selvia AI** is new in the docs: ok
+- **Automatio** is new in the docs: ok
+- **Vocal Cues** is new in the docs: ok
+- **ZONOS3**: broken → ok

@@ -1,1 +1,1 @@
-- **livekit-plugins-lookalike** is new on PyPI: ok
+- **koetaba-livekit-agents** is new on PyPI: ok
