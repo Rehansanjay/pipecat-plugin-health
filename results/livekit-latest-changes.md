@@ -1,1 +1,2 @@
-- **koetaba-livekit-agents** is new on PyPI: ok
+- **koetaba-livekit-agents**: ok → pinned (requires livekit-agents>=1.9.6,<=1.9.7)
+- **livekit-plugins-tinyasr** is new on PyPI: ok

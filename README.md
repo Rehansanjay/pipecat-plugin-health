@@ -27,8 +27,8 @@ per plugin, with its history and a README badge.
 
 ## Status
 
-- **pipecat-ai 1.19.0** (2026-12-31): 110 works, 9 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
-- **pipecat-ai main@efd3772d3** (2026-12-31): 110 works, 9 broken, 8 needs older pipecat, 3 can't install, 1 needs a licensed SDK
+- **pipecat-ai 1.19.0** (2027-01-01): 109 works, 9 broken, 9 needs older pipecat, 3 can't install, 1 needs a licensed SDK
+- **pipecat-ai main@efd3772d3** (2027-01-01): 109 works, 9 broken, 9 needs older pipecat, 3 can't install, 1 needs a licensed SDK
 
 | Plugin | Category | pipecat 1.19.0 | pipecat main@efd3772d3 | Why |
 |---|---|---|---|---|
@@ -41,6 +41,7 @@ per plugin, with its history and a README badge.
 | [Typecast](https://docs.pipecat.ai/api-reference/server/services/tts/typecast) | Text-to-Speech | ❌ broken | ❌ broken | pipecat_typecast.tts.TypecastTTSService.run_tts(text) fails when pipecat calls it with (text, context_id) |
 | [Uplift AI](https://docs.pipecat.ai/api-reference/server/services/tts/upliftai) | Text-to-Speech | ❌ broken | ❌ broken | pipecat_upliftai.tts.UpliftHttpTTSService.run_tts(text) fails when pipecat calls it with (text, context_id) |
 | [Voice.ai](https://docs.pipecat.ai/api-reference/server/services/tts/voiceai) | Text-to-Speech | ❌ broken | ❌ broken | pipecat_voice_ai.tts.VoiceAiTTSService.run_tts(text) fails when pipecat calls it with (text, context_id) |
+| [Asterisk](https://docs.pipecat.ai/api-reference/server/services/serializers/asterisk) | Serializers | 📌 needs older pipecat | 📌 needs older pipecat | 0.1.6 pins pipecat-ai>=1.1.0,<1.19; installing it gives the older 0.1.4 instead — but it imports and constructs on this pipecat; only the pin blocks it |
 | [Beyond Presence](https://docs.pipecat.ai/api-reference/server/services/transport/beyond-presence) | Transports | 📌 needs older pipecat | 📌 needs older pipecat | 0.0.4 pins pipecat-ai[daily]==0.0.97; installing it gives the older 0.0.1 instead |
 | [Boson Higgs Realtime](https://docs.pipecat.ai/api-reference/server/services/s2s/boson) | Realtime LLM, Text-to-Speech | 📌 needs older pipecat | 📌 needs older pipecat | 0.3.1 pins pipecat-ai>=1.4.0,<1.19; installing it gives the older 0.1.3 instead — but it imports and constructs on this pipecat; only the pin blocks it |
 | [Giggy](https://docs.pipecat.ai/api-reference/server/services/stt/giggy) | Speech-to-Text | 📌 needs older pipecat | 📌 needs older pipecat | pins pipecat-ai[silero]==1.12.0; pipecat-ai==1.12.0; pipecat-ai==1.12.0. — but it imports and constructs on this pipecat; only the pin blocks it |
@@ -65,7 +66,6 @@ per plugin, with its history and a README badge.
 | [Aniwaffle](https://docs.pipecat.ai/api-reference/server/services/tts/aniwaffle) | Text-to-Speech | ✅ works | ✅ works |  |
 | [Arctan](https://docs.pipecat.ai/api-reference/server/services/audio-filters/arctan) | Audio Filters | ✅ works | ✅ works |  |
 | [Arize](https://docs.pipecat.ai/pipecat/evals/platforms/arize) | Analytics & Monitoring | ✅ works | ✅ works |  |
-| [Asterisk](https://docs.pipecat.ai/api-reference/server/services/serializers/asterisk) | Serializers | ✅ works | ✅ works |  |
 | [Audrey (p99lab)](https://docs.pipecat.ai/api-reference/server/services/stt/p99lab) | Speech-to-Text | ✅ works | ✅ works |  |
 | [Automatio](https://docs.pipecat.ai/api-reference/server/services/knowledge-retrieval/automatio) | Knowledge Retrieval | ✅ works | ✅ works |  |
 | [Bandwidth](https://docs.pipecat.ai/api-reference/server/services/serializers/bandwidth) | Serializers | ✅ works | ✅ works |  |
