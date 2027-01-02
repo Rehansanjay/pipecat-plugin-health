@@ -1,1 +1,3 @@
-- **Asterisk**: ok → pinned (0.1.6 pins pipecat-ai>=1.1.0,<1.19; installing it gives the older 0.1.4 instead)
+- **Giggy**: pinned → ok
+- **Giggy**: pinned → ok
+- **Koetaba** is new in the docs: ok

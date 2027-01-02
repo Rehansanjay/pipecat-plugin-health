@@ -27,8 +27,8 @@ per plugin, with its history and a README badge.
 
 ## Status
 
-- **pipecat-ai 1.19.0** (2027-01-01): 109 works, 9 broken, 9 needs older pipecat, 3 can't install, 1 needs a licensed SDK
-- **pipecat-ai main@efd3772d3** (2027-01-01): 109 works, 9 broken, 9 needs older pipecat, 3 can't install, 1 needs a licensed SDK
+- **pipecat-ai 1.19.0** (2027-01-02): 112 works, 9 broken, 7 needs older pipecat, 3 can't install, 1 needs a licensed SDK
+- **pipecat-ai main@efd3772d3** (2027-01-02): 112 works, 9 broken, 7 needs older pipecat, 3 can't install, 1 needs a licensed SDK
 
 | Plugin | Category | pipecat 1.19.0 | pipecat main@efd3772d3 | Why |
 |---|---|---|---|---|
@@ -44,8 +44,6 @@ per plugin, with its history and a README badge.
 | [Asterisk](https://docs.pipecat.ai/api-reference/server/services/serializers/asterisk) | Serializers | 📌 needs older pipecat | 📌 needs older pipecat | 0.1.6 pins pipecat-ai>=1.1.0,<1.19; installing it gives the older 0.1.4 instead — but it imports and constructs on this pipecat; only the pin blocks it |
 | [Beyond Presence](https://docs.pipecat.ai/api-reference/server/services/transport/beyond-presence) | Transports | 📌 needs older pipecat | 📌 needs older pipecat | 0.0.4 pins pipecat-ai[daily]==0.0.97; installing it gives the older 0.0.1 instead |
 | [Boson Higgs Realtime](https://docs.pipecat.ai/api-reference/server/services/s2s/boson) | Realtime LLM, Text-to-Speech | 📌 needs older pipecat | 📌 needs older pipecat | 0.3.1 pins pipecat-ai>=1.4.0,<1.19; installing it gives the older 0.1.3 instead — but it imports and constructs on this pipecat; only the pin blocks it |
-| [Giggy](https://docs.pipecat.ai/api-reference/server/services/stt/giggy) | Speech-to-Text | 📌 needs older pipecat | 📌 needs older pipecat | pins pipecat-ai[silero]==1.12.0; pipecat-ai==1.12.0; pipecat-ai==1.12.0. — but it imports and constructs on this pipecat; only the pin blocks it |
-| [Giggy](https://docs.pipecat.ai/api-reference/server/services/tts/giggy) | Text-to-Speech | 📌 needs older pipecat | 📌 needs older pipecat | pins pipecat-ai[silero]==1.12.0; pipecat-ai==1.12.0; pipecat-ai==1.12.0. — but it imports and constructs on this pipecat; only the pin blocks it |
 | [Maya](https://docs.pipecat.ai/api-reference/server/services/tts/maya) | Text-to-Speech | 📌 needs older pipecat | 📌 needs older pipecat | pins pipecat-ai==1.8.1; pipecat-ai==1.8.1. — but it imports and constructs on this pipecat; only the pin blocks it |
 | [Memcode](https://docs.pipecat.ai/api-reference/server/services/memory/memcode) | Memory | 📌 needs older pipecat | 📌 needs older pipecat | pins pipecat-ai>=1.10,<1.11 — but it imports and constructs on this pipecat; only the pin blocks it |
 | [Oruk](https://docs.pipecat.ai/api-reference/server/services/stt/oruk) | Speech-to-Text | 📌 needs older pipecat | 📌 needs older pipecat | pins pipecat-ai>=1.8.1,<1.9 — but it imports and constructs on this pipecat; only the pin blocks it |
@@ -89,6 +87,8 @@ per plugin, with its history and a README badge.
 | [FreeSWITCH](https://docs.pipecat.ai/api-reference/server/services/serializers/freeswitch) | Serializers | ✅ works | ✅ works |  |
 | [Future AGI](https://docs.pipecat.ai/api-reference/server/services/analytics/future-agi) | Analytics & Monitoring | ✅ works | ✅ works |  |
 | [Gandr](https://docs.pipecat.ai/api-reference/server/services/tts/gandr) | Text-to-Speech | ✅ works | ✅ works |  |
+| [Giggy](https://docs.pipecat.ai/api-reference/server/services/stt/giggy) | Speech-to-Text | ✅ works | ✅ works |  |
+| [Giggy](https://docs.pipecat.ai/api-reference/server/services/tts/giggy) | Text-to-Speech | ✅ works | ✅ works |  |
 | [GMI Cloud](https://docs.pipecat.ai/api-reference/server/services/image-generation/gmicloud) | Image Generation | ✅ works | ✅ works |  |
 | [GMI Cloud](https://docs.pipecat.ai/api-reference/server/services/llm/gmicloud) | Large Language Models | ✅ works | ✅ works |  |
 | [GMI Cloud](https://docs.pipecat.ai/api-reference/server/services/stt/gmicloud) | Speech-to-Text | ✅ works | ✅ works |  |
@@ -101,6 +101,7 @@ per plugin, with its history and a README badge.
 | [hotato](https://docs.pipecat.ai/pipecat/evals/platforms/hotato) | Analytics & Monitoring | ✅ works | ✅ works |  |
 | [Kalpa](https://docs.pipecat.ai/api-reference/server/services/tts/kalpa) | Text-to-Speech | ✅ works | ✅ works |  |
 | [Klyvo](https://docs.pipecat.ai/api-reference/server/services/video/klyvo) | Video | ✅ works | ✅ works |  |
+| [Koetaba](https://docs.pipecat.ai/api-reference/server/services/vad/koetaba) | VAD | ✅ works | ✅ works |  |
 | [Lokutor](https://docs.pipecat.ai/api-reference/server/services/stt/lokutor) | Speech-to-Text, Text-to-Speech | ✅ works | ✅ works |  |
 | [Marimba](https://docs.pipecat.ai/api-reference/server/utilities/turn-detection/marimba-turn) | Turn Detection | ✅ works | ✅ works |  |
 | [MCP](https://docs.pipecat.ai/api-reference/server/services/transport/mcp) | Transports | ✅ works | ✅ works |  |
